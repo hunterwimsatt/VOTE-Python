@@ -1,0 +1,238 @@
+{
+  "agent": [
+    {
+      "symbol": "AGENT2048",
+      "kind": "agent",
+      "name": "Buyer",
+      "importance": "C",
+      "preferences": [
+        {
+          "issue": "PRICE",
+          "polarity": "LOW",
+          "importance": "A",
+          "source": "AGENT2030",
+          "source_db": "AGENT"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "AGENT93",
+      "kind": "agent",
+      "name": "CEO.XYZ",
+      "preferences": [
+        {
+          "issue": "EXPENSES",
+          "polarity": "LOW",
+          "importance": "A",
+          "source": "AGENT92",
+          "source_db": "AGENT"
+        },
+        {
+          "issue": "R&D-EXPENSES",
+          "polarity": "HIGH",
+          "importance": "B",
+          "source": "AGENT92",
+          "source_db": "AGENT"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        6,
+        1,
+        1996
+      ]
+    },
+    {
+      "symbol": "AGENT1812",
+      "kind": "agent",
+      "name": "Dieter",
+      "importance": "C",
+      "preferences": [
+        {
+          "issue": "CALORIES",
+          "polarity": "LOW",
+          "importance": "A",
+          "source": "AGENT1794",
+          "source_db": "AGENT"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "AGENT1815",
+      "kind": "agent",
+      "name": "Investor",
+      "preferences": [
+        {
+          "issue": "RESERVES",
+          "polarity": "LOW",
+          "importance": "B",
+          "source": "AGENT1777",
+          "source_db": "AGENT"
+        },
+        {
+          "issue": "EARNINGS",
+          "polarity": "HIGH",
+          "importance": "A",
+          "source": "AGENT1777",
+          "source_db": "AGENT"
+        },
+        {
+          "issue": "ASSETS",
+          "polarity": "HIGH",
+          "importance": "C",
+          "source": "AGENT1777",
+          "source_db": "AGENT"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "AGENT1778",
+      "kind": "agent",
+      "name": "Jogger",
+      "importance": "C",
+      "preferences": [
+        {
+          "issue": "CALORIES",
+          "polarity": "HIGH",
+          "importance": "A",
+          "source": "AGENT1760",
+          "source_db": "AGENT"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "AGENT104",
+      "kind": "agent",
+      "name": "Prospective-creditor",
+      "english": "prospective creditors and money lending firms",
+      "preferences": [
+        {
+          "issue": "ASSETS",
+          "polarity": "HIGH",
+          "importance": "A",
+          "source": "AGENT103",
+          "source_db": "AGENT"
+        },
+        {
+          "issue": "CASH-POSITION",
+          "polarity": "HIGH",
+          "importance": "A",
+          "source": "AGENT103",
+          "source_db": "AGENT"
+        },
+        {
+          "issue": "DEBT/EQUITY",
+          "polarity": "LOW",
+          "importance": "B",
+          "source": "AGENT103",
+          "source_db": "AGENT"
+        },
+        {
+          "issue": "PROFITS-GROWTH-RATE",
+          "polarity": "HIGH",
+          "importance": "B",
+          "source": "AGENT103",
+          "source_db": "AGENT"
+        },
+        {
+          "issue": "SHORT-TERM-DEBT",
+          "polarity": "LOW",
+          "importance": "A",
+          "source": "AGENT103",
+          "source_db": "AGENT"
+        },
+        {
+          "issue": "LONG-TERM-DEBT",
+          "polarity": "LOW",
+          "importance": "A",
+          "source": "AGENT103",
+          "source_db": "AGENT"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        6,
+        1,
+        1996
+      ]
+    },
+    {
+      "symbol": "AGENT1849",
+      "kind": "agent",
+      "name": "Regulator",
+      "preferences": [
+        {
+          "issue": "ASSETS",
+          "polarity": "HIGH",
+          "importance": "B",
+          "source": "AGENT1849",
+          "source_db": "AGENT"
+        },
+        {
+          "issue": "RESERVES",
+          "polarity": "HIGH",
+          "importance": "A",
+          "source": "AGENT1831",
+          "source_db": "AGENT"
+        },
+        {
+          "issue": "REVENUES",
+          "polarity": "HIGH",
+          "importance": "C",
+          "source": "AGENT1849",
+          "source_db": "AGENT"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "AGENT2082",
+      "kind": "agent",
+      "name": "Seller",
+      "preferences": [
+        {
+          "issue": "PRICE",
+          "polarity": "HIGH",
+          "importance": "A",
+          "source": "AGENT2064",
+          "source_db": "AGENT"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    }
+  ]
+}

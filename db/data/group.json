@@ -1,0 +1,1953 @@
+{
+  "metadata": {
+    "description": "Political Groups and Lobbies Database"
+  },
+  "aliases": {
+    "AS": ["APPEND", "STANCES"],
+    "HC": ["HEADERS", "CURRENT"],
+    "N": ["STANCES"]
+  },
+  "groups": [
+    {
+      "symbol": "GROUP.2997",
+      "name": "AFL-CIO",
+      "english": "the AFL-CIO",
+      "con_english": "the AFL-CIO labor bosses",
+      "synonyms": ["AFLCIO"],
+      "isa": ["UNION"],
+      "status": "Active",
+      "date_open": [8, 26, 1988],
+      "keywords": ["COPE"]
+    },
+    {
+      "symbol": "GROUP.2429",
+      "name": "Aerospace Industry",
+      "english": "the aerospace industry",
+      "synonyms": ["AEROSPACE"],
+      "isa": ["INDUSTRY"],
+      "stances": [["DEFENSE", "PRO", "B", "AEROSPACE", "GROUP"]],
+      "norm": ["AEROSPACE", "PRO", "C", "GROUP.2429", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2419",
+      "name": "Agriculture Industry",
+      "english": "the agriculture industry",
+      "english_short": "agriculture",
+      "synonyms": ["AGRICULTURE"],
+      "isa": ["INDUSTRY"],
+      "stances": [["FARM", "PRO", "B", "AGRICULTURE", "GROUP"]],
+      "norm": ["AGRICULTURE", "PRO", "C", "GROUP.2419", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2430",
+      "name": "Airline Industry",
+      "english": "the airline industry",
+      "synonyms": ["AIRLINES"],
+      "isa": ["INDUSTRY"],
+      "issues": ["DEREGULATION"],
+      "stances": [["DEREGULATION", "PRO", "B", "AIRLINES", "GROUP"]],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.1913",
+      "name": "American Civil Liberties Union",
+      "english": "the American Civil Liberties Union",
+      "english_short": "the ACLU",
+      "pro_english": "the ACLU's strong defense of the Bill of Rights",
+      "con_english": "the ACLU's radical and subversive posture",
+      "synonyms": ["ACLU"],
+      "isa": ["LOBBY"],
+      "issues": ["CIVIL-LIBERTIES", "CONSTITUTION"],
+      "stances": [
+        ["CIVIL-LIBERTIES", "PRO", "B", "ACLU", "GROUP"],
+        ["PRIVACY", "PRO", "B", "ACLU", "GROUP"],
+        ["LEGAL-SERVICES", "PRO", "C", "ACLU", "GROUP"],
+        ["VOTING-RIGHTS", "PRO", "C", "ACLU", "GROUP"],
+        ["PRAYER", "CON", "C", "ACLU", "GROUP"],
+        ["CONSTITUTION", "PRO", "A", "ACLU", "GROUP"]
+      ],
+      "norm": ["ACLU", "CON", "C", "GROUP.1913", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.3057",
+      "name": "American Conservative Union",
+      "english": "the American Conservative Union",
+      "english_short": "the ACU",
+      "pro_english": "the ACU's conservative ideology",
+      "con_english": "the ACU's right-wing reactionism",
+      "synonyms": ["ACU"],
+      "isa": ["LOBBY"],
+      "issues": ["FOREIGN", "SOCIAL", "DEFICIT"],
+      "stances": [
+        ["CONTRA-AID", "PRO", "B", "ACU", "GROUP"],
+        ["DEFENSE", "PRO", "B", "ACU", "GROUP"],
+        ["BALANCED-BUDGET", "PRO", "B", "ACU", "GROUP"],
+        ["BORK", "PRO", "B", "ACU", "GROUP"],
+        ["ERA", "CON", "B", "ACU", "GROUP"],
+        ["GUN-CONTROL", "CON", "B", "ACU", "GROUP"],
+        ["LABOR", "CON", "C", "ACU", "GROUP"],
+        ["MANION", "PRO", "B", "ACU", "GROUP"],
+        ["PLANT-CLOSING", "CON", "B", "ACU", "GROUP"],
+        ["BUSSING", "CON", "B", "ACU", "GROUP"],
+        ["SOCIAL", "CON", "B", "ACU", "GROUP"],
+        ["SDI", "PRO", "B", "ACU", "GROUP"],
+        ["VOTING-RIGHTS", "CON", "B", "ACU", "GROUP"],
+        ["WOMENS-RIGHTS", "CON", "B", "ACU", "GROUP"]
+      ],
+      "keywords": ["CONSERVATIVE"],
+      "status": "Active",
+      "date_open": [9, 1, 1988]
+    },
+    {
+      "symbol": "GROUP.3000",
+      "name": "American Legion",
+      "english": "the American Legion",
+      "synonyms": ["AMERICAN-LEGION"],
+      "isa": ["VETERANS"],
+      "stances": [
+        ["DEFENSE", "PRO", "B", "AMERICAN-LEGION", "GROUP"],
+        ["VETERANS", "PRO", "B", "AMERICAN-LEGION", "GROUP"]
+      ],
+      "norm": ["AMERICAN-LEGION", "PRO", "C", "GROUP.3000", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 26, 1988]
+    },
+    {
+      "symbol": "GROUP.3062",
+      "name": "Americans for Constitutional Action",
+      "english": "the Americans for Constitutional Action",
+      "english_short": "the ACA",
+      "synonyms": ["ACA"],
+      "isa": ["LOBBY"],
+      "stances": [
+        ["MX-MISSILE", "PRO", "C", "ACA", "GROUP"],
+        ["BALANCED-BUDGET", "PRO", "C", "ACA", "GROUP"],
+        ["BUSSING", "CON", "C", "ACA", "GROUP"],
+        ["NUCLEAR-FREEZE", "CON", "C", "ACA", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [5, 4, 1989]
+    },
+    {
+      "symbol": "GROUP.3053",
+      "name": "Americans for Democratic Action",
+      "english": "the Americans for Democratic Action",
+      "english_short": "the ADA",
+      "pro_english": "the ADA as a proponent of basic American values",
+      "con_english": "the left-wing pinko ADA",
+      "number": "PLUR",
+      "synonyms": ["ADA"],
+      "isa": ["LOBBY"],
+      "issues": ["EQUALITY", "DEFENSE-SPENDING", "CIVIL-LIBERTIES", "HUMAN-RIGHTS"],
+      "stances": [
+        ["CONTRA-AID", "CON", "B", "ADA", "GROUP"],
+        ["APARTHEID", "CON", "B", "ADA", "GROUP"],
+        ["ARMS-CONTROL", "PRO", "B", "ADA", "GROUP"],
+        ["SOCIAL", "PRO", "B", "ADA", "GROUP"],
+        ["BORK", "CON", "B", "ADA", "GROUP"],
+        ["CAPITAL-PUNISHMENT", "CON", "B", "ADA", "GROUP"],
+        ["CIVIL-RIGHTS", "PRO", "B", "ADA", "GROUP"],
+        ["CONSTRUCTIVE-ENGAGEMENT", "CON", "B", "ADA", "GROUP"],
+        ["CREATIONISM", "CON", "B", "ADA", "GROUP"],
+        ["ERA", "PRO", "B", "ADA", "GROUP"],
+        ["GUN-CONTROL", "PRO", "A", "ADA", "GROUP"],
+        ["HOUSING", "PRO", "B", "ADA", "GROUP"],
+        ["HUMAN-RIGHTS", "PRO", "B", "ADA", "GROUP"],
+        ["LABOR", "PRO", "B", "ADA", "GROUP"],
+        ["MANION", "CON", "B", "ADA", "GROUP"],
+        ["NUCLEAR-FREEZE", "PRO", "B", "ADA", "GROUP"],
+        ["OPEN-HOUSING", "PRO", "B", "ADA", "GROUP"],
+        ["RACISM", "CON", "B", "ADA", "GROUP"],
+        ["BUSSING", "PRO", "B", "ADA", "GROUP"],
+        ["SDI", "CON", "B", "ADA", "GROUP"],
+        ["URBAN", "PRO", "B", "ADA", "GROUP"],
+        ["VOTING-RIGHTS", "PRO", "B", "ADA", "GROUP"],
+        ["WEAPONS", "CON", "B", "ADA", "GROUP"],
+        ["WOMENS-RIGHTS", "PRO", "B", "ADA", "GROUP"],
+        ["ABORTION", "PRO", "C", "ADA", "GROUP"],
+        ["BALANCED-BUDGET", "CON", "C", "ADA", "GROUP"],
+        ["MX", "CON", "C", "ADA", "GROUP"],
+        ["B-1", "CON", "C", "ADA", "GROUP"],
+        ["FOOD-STAMPS", "PRO", "B", "ADA", "GROUP"],
+        ["CLINCH-RIVER", "CON", "B", "ADA", "GROUP"]
+      ],
+      "keywords": ["LIBERAL"],
+      "status": "Active",
+      "date_open": [9, 1, 1988]
+    },
+    {
+      "symbol": "GROUP.2579",
+      "name": "Amnesty International",
+      "english": "Amnesty International",
+      "synonyms": ["AMNESTY-INTERNATIONAL"],
+      "norm": ["AMNESTY-INTERNATIONAL", "PRO", "B", "GROUP.2579", "GROUP"],
+      "status": "Active",
+      "date_open": [4, 16, 1989]
+    },
+    {
+      "symbol": "GROUP.169",
+      "name": "Asians",
+      "english": "Asian-Americans",
+      "english_short": "Asians",
+      "number": "PLUR",
+      "isa": ["ETHNIC"],
+      "issues": ["CIVIL-RIGHTS"],
+      "stances": [
+        ["CIVIL-RIGHTS", "PRO", "B", "ASIANS", "GROUP"]
+      ],
+      "norm": ["ASIANS", "PRO", "C", "GROUP.169", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.2424",
+      "name": "Automotive Industry",
+      "english": "the automobile industry",
+      "synonyms": ["CARS", "AUTOMOBILE", "AUTOMOTIVE", "AUTO"],
+      "isa": ["INDUSTRY"],
+      "issues": ["TRADE"],
+      "stances": [
+        ["TRADE-RESTRICTIONS", "PRO", "B", "CARS", "GROUP"],
+        ["AIR-POLLUTION-CONTROL", "CON", "C", "CARS", "GROUP"]
+      ],
+      "norm": ["CARS", "PRO", "C", "GROUP.2424", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2408",
+      "name": "Banking",
+      "english": "the banking industry",
+      "english_short": "banking",
+      "pro_english": "the common sense financial position of bankers",
+      "con_english": "the banking community's narrow financial interest",
+      "synonyms": ["BANKERS"],
+      "isa": ["INDUSTRY"],
+      "stances": [
+        ["DEREGULATION", "PRO", "B", "BANKING", "GROUP"]
+      ],
+      "norm": ["BANKING", "CON", "C", "GROUP.2408", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.166",
+      "name": "Blacks",
+      "english": "black Americans",
+      "english_short": "blacks",
+      "pro_english": "the legitimate concerns of black Americans",
+      "con_english": "the narrow special interests of blacks",
+      "number": "PLUR",
+      "isa": ["ETHNIC"],
+      "issues": ["RACISM", "SOUTH-AFRICA", "CIVIL-RIGHTS"],
+      "stances": [
+        ["RACISM", "CON", "B", "BLACKS", "GROUP"],
+        ["APARTHEID", "CON", "B", "BLACKS", "GROUP"],
+        ["CIVIL-RIGHTS", "PRO", "B", "BLACKS", "GROUP"],
+        ["HOUSING", "PRO", "B", "BLACKS", "GROUP"],
+        ["VOTING-RIGHTS", "PRO", "B", "BLACKS", "GROUP"],
+        ["AFFIRMATIVE-ACTION", "PRO", "B", "BLACKS", "GROUP"],
+        ["DESEGREGATION", "PRO", "B", "BLACKS", "GROUP"],
+        ["BUSSING", "PRO", "B", "BLACKS", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.159",
+      "name": "Business",
+      "english": "the business community",
+      "english_short": "business",
+      "pro_english": "the progressive outlook of business",
+      "con_english": "the narrow selfishness of the business community",
+      "synonyms": ["INDUSTRY", "COMPANIES"],
+      "isa": ["GROUP"],
+      "issues": ["TAXES"],
+      "stances": [
+        ["TAXES", "CON", "B", "BUSINESS", "GROUP"],
+        ["DEREGULATION", "PRO", "B", "BUSINESS", "GROUP"],
+        ["SPENDING", "CON", "B", "BUSINESS", "GROUP"],
+        ["BALANCED-BUDGET", "PRO", "B", "BUSINESS", "GROUP"],
+        ["PLANT-CLOSING", "CON", "B", "BUSINESS", "GROUP"],
+        ["LABOR", "CON", "B", "BUSINESS", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.171",
+      "name": "Catholics",
+      "english": "Catholics",
+      "number": "PLUR",
+      "isa": ["CHRISTIANS"],
+      "issues": ["ABORTION", "BIRTH-CONTROL"],
+      "stances": [
+        ["ABORTION", "CON", "B", "CATHOLICS", "GROUP"],
+        ["BIRTH-CONTROL", "CON", "B", "CATHOLICS", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.3135",
+      "name": "Central Intelligence Agency",
+      "english": "the Central Intelligence Agency",
+      "english_short": "the CIA",
+      "pro_english": "the strong and capable CIA",
+      "con_english": "the clandestine and amoral CIA",
+      "synonyms": ["CIA"],
+      "isa": ["US-AGENCY"],
+      "norm": ["CIA", "CON", "C", "GROUP.3135", "GROUP"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3060",
+      "name": "Chamber of Commerce of the United States",
+      "english": "the US Chamber of Commerce",
+      "english_short": "the Chamber of Commerce",
+      "pro_english": "the stabilizing influence of the Chamber of Commerce",
+      "con_english": "the narrow special interest of the Chamber of Commerce",
+      "synonyms": ["COC"],
+      "isa": ["LOBBY"],
+      "issues": ["ECONOMY"],
+      "stances": [
+        ["TAXES", "CON", "B", "COC", "GROUP"],
+        ["DEREGULATION", "PRO", "B", "COC", "GROUP"],
+        ["SPENDING", "CON", "B", "COC", "GROUP"],
+        ["BALANCED-BUDGET", "PRO", "B", "COC", "GROUP"],
+        ["PLANT-CLOSING", "CON", "B", "COC", "GROUP"],
+        ["LABOR", "CON", "B", "COC", "GROUP"],
+        ["CLINCH-RIVER", "PRO", "B", "COC", "GROUP"]
+      ],
+      "keywords": ["BUSINESS"],
+      "status": "Active",
+      "date_open": [9, 1, 1988]
+    },
+    {
+      "symbol": "GROUP.1600",
+      "name": "Christians",
+      "english": "christians",
+      "number": "PLUR",
+      "isa": ["RELIGION"],
+      "stances": [
+        ["PRAYER", "PRO", "B", "CHRISTIANS", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [8, 26, 1988]
+    },
+    {
+      "symbol": "GROUP.869",
+      "name": "Cigar Association of America",
+      "english": "the Cigar Association of America",
+      "english_short": "the Cigar Association",
+      "synonyms": ["CIGAR-ASSOCIATION"],
+      "isa": ["LOBBY"],
+      "issues": ["SMOKING-BAN", "SMOKING-WARNINGS"],
+      "status": "Active",
+      "date_open": [9, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.867",
+      "name": "Coal Industry",
+      "english": "the coal industry",
+      "synonyms": ["COAL"],
+      "isa": ["INDUSTRY"],
+      "status": "Active",
+      "date_open": [9, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.3054",
+      "name": "Committee on Political Education of the AFL-CIO",
+      "english": "the Committee on Political Education of the AFL-CIO",
+      "english_short": "COPE",
+      "pro_english": "the progressive agenda of COPE",
+      "con_english": "the COPE special interest agenda",
+      "synonyms": ["COPE"],
+      "isa": ["LOBBY"],
+      "issues": ["LABOR"],
+      "stances": [
+        ["LABOR", "PRO", "B", "COPE", "GROUP"],
+        ["PLANT-CLOSING", "PRO", "B", "COPE", "GROUP"],
+        ["CHILD-CARE", "PRO", "B", "COPE", "GROUP"],
+        ["SPENDING", "PRO", "B", "COPE", "GROUP"],
+        ["BORK", "CON", "B", "COPE", "GROUP"],
+        ["SOCIAL", "PRO", "B", "COPE", "GROUP"],
+        ["TRADE-RESTRICTIONS", "PRO", "B", "COPE", "GROUP"],
+        ["VOTING-RIGHTS", "PRO", "C", "COPE", "GROUP"],
+        ["BALANCED-BUDGET", "CON", "C", "COPE", "GROUP"],
+        ["FOOD-STAMPS", "PRO", "B", "COPE", "GROUP"]
+      ],
+      "norm": ["COPE", "CON", "C", "GROUP.3054", "GROUP"],
+      "status": "Active",
+      "date_open": [9, 1, 1988]
+    },
+    {
+      "symbol": "GROUP.1912",
+      "name": "Common Cause",
+      "english": "Common Cause",
+      "synonyms": ["COMMON-CAUSE"],
+      "isa": ["LOBBY"],
+      "issues": ["ELECTION-REFORM"],
+      "stances": [
+        ["ELECTION-REFORM", "PRO", "B", "COMMON-CAUSE", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.3001",
+      "name": "Communist Party",
+      "english": "the Communist Party",
+      "synonyms": ["COMMUNISTS"],
+      "isa": ["PARTY"],
+      "stances": [
+        ["COMMUNISM", "CON", "B", "COMMUNISTS", "GROUP"]
+      ],
+      "norm": ["COMMUNISTS", "CON", "B", "GROUP.3001", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 26, 1988]
+    },
+    {
+      "symbol": "GROUP.3061",
+      "name": "Competitive Enterprise Institute",
+      "english": "the Competitive Enterprise Institute",
+      "english_short": "the CEI",
+      "pro_english": "the sound business agenda of CEI",
+      "con_english": "the CEI business special interest lobby",
+      "synonyms": ["CEI"],
+      "isa": ["LOBBY"],
+      "issues": ["FREE-ENTERPRISE", "DEREGULATION", "PRIVATIZATION", "FREE-MARKET", "ANTI-TRUST-REFORM", "TRADE"],
+      "stances": [
+        ["DEREGULATION", "PRO", "B", "CEI", "GROUP"],
+        ["FREE-ENTERPRISE", "PRO", "B", "CEI", "GROUP"],
+        ["PRIVATIZATION", "PRO", "B", "CEI", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [9, 1, 1988]
+    },
+    {
+      "symbol": "GROUP.3055",
+      "name": "Consumer Federation of America",
+      "english": "the Consumer Federation of America",
+      "english_short": "the CFA",
+      "synonyms": ["CFA"],
+      "isa": ["LOBBY"],
+      "issues": ["CONSUMER", "HEALTH", "SAFETY"],
+      "stances": [
+        ["CONSUMER", "PRO", "B", "CFA", "GROUP"],
+        ["HEALTH", "PRO", "B", "CFA", "GROUP"],
+        ["SAFETY", "PRO", "B", "CFA", "GROUP"],
+        ["DEREGULATION", "CON", "B", "CFA", "GROUP"],
+        ["LEGAL-SERVICES", "PRO", "C", "CFA", "GROUP"],
+        ["FOOD-STAMPS", "PRO", "C", "CFA", "GROUP"]
+      ],
+      "norm": ["CFA", "PRO", "C", "GROUP.3055", "GROUP"],
+      "status": "Active",
+      "date_open": [9, 1, 1988]
+    },
+    {
+      "symbol": "GROUP.1382",
+      "name": "Consumers",
+      "english": "consumers",
+      "number": "PLUR",
+      "synonyms": ["CONSUMER"],
+      "isa": ["LOBBY"],
+      "issues": ["CONSUMER", "SAFETY"],
+      "stances": [
+        ["CONSUMER", "PRO", "B", "CONSUMERS", "GROUP"],
+        ["HEALTH", "PRO", "B", "CONSUMERS", "GROUP"],
+        ["SAFETY", "PRO", "B", "CONSUMERS", "GROUP"]
+      ],
+      "norm": ["CONSUMERS", "PRO", "C", "GROUP.1382", "GROUP"],
+      "status": "Active",
+      "date_open": [1, 22, 1989]
+    },
+    {
+      "symbol": "GROUP.409",
+      "name": "Country",
+      "english": "the country as a whole",
+      "english_short": "the country",
+      "synonyms": ["COUNTRY", "US"],
+      "stances": [
+        ["ARMS-CONTROL", "PRO", "B", "COUNTRY", "GROUP"],
+        ["BALANCED-BUDGET", "PRO", "C", "COUNTRY", "GROUP"],
+        ["INDUSTRY", "PRO", "C", "COUNTRY", "GROUP"],
+        ["CHILD-CARE", "PRO", "C", "COUNTRY", "GROUP"],
+        ["CIVIL-LIBERTIES", "PRO", "C", "COUNTRY", "GROUP"],
+        ["CIVIL-RIGHTS", "PRO", "C", "COUNTRY", "GROUP"],
+        ["CONSTITUTION", "PRO", "B", "COUNTRY", "GROUP"],
+        ["CONVENTIONAL-DEFENSE", "PRO", "C", "COUNTRY", "GROUP"],
+        ["DEFENSE", "PRO", "C", "COUNTRY", "GROUP"],
+        ["DEFICIT", "CON", "C", "COUNTRY", "GROUP"],
+        ["DEMOCRACY", "PRO", "B", "COUNTRY", "GROUP"],
+        ["ENERGY", "PRO", "C", "COUNTRY", "GROUP"],
+        ["EQUALITY", "PRO", "B", "COUNTRY", "GROUP"],
+        ["FAIRNESS", "PRO", "B", "COUNTRY", "GROUP"],
+        ["FREE-ENTERPRISE", "PRO", "C", "COUNTRY", "GROUP"],
+        ["FREEDOM", "PRO", "B", "COUNTRY", "GROUP"],
+        ["JOBS", "PRO", "C", "COUNTRY", "GROUP"],
+        ["HEALTH", "PRO", "B", "COUNTRY", "GROUP"],
+        ["HOUSING", "PRO", "C", "COUNTRY", "GROUP"],
+        ["HUMAN-RIGHTS", "PRO", "C", "COUNTRY", "GROUP"],
+        ["INFLATION", "PRO", "C", "COUNTRY", "GROUP"],
+        ["JUSTICE", "PRO", "C", "COUNTRY", "GROUP"],
+        ["LAW-AND-ORDER", "PRO", "C", "COUNTRY", "GROUP"],
+        ["EDUCATION-RIGHTS", "PRO", "C", "COUNTRY", "GROUP"],
+        ["SOCIAL-SECURITY", "PRO", "C", "COUNTRY", "GROUP"],
+        ["UNEMPLOYMENT-INSURANCE", "PRO", "C", "COUNTRY", "GROUP"],
+        ["VOTING-RIGHTS", "PRO", "B", "COUNTRY", "GROUP"],
+        ["WOMENS-RIGHTS", "PRO", "C", "COUNTRY", "GROUP"],
+        ["FUTURE", "PRO", "C", "COUNTRY", "GROUP"]
+      ],
+      "norm": ["COUNTRY", "PRO", "B", "GROUP.409", "GROUP"],
+      "status": "Active",
+      "date_open": [2, 7, 1990]
+    },
+    {
+      "symbol": "GROUP.175",
+      "name": "Defense Contractors",
+      "english": "defense contractors",
+      "number": "PLUR",
+      "synonyms": ["DEFENSE-CONTRACTORS"],
+      "isa": ["INDUSTRY"],
+      "stances": [
+        ["DEFENSE", "PRO", "B", "DEFENSE-CONTRACTORS", "GROUP"],
+        ["WEAPONS", "PRO", "B", "DEFENSE-CONTRACTORS", "GROUP"],
+        ["SPENDING", "PRO", "B", "DEFENSE-CONTRACTORS", "GROUP"]
+      ],
+      "norm": ["DEFENSE-CONTRACTORS", "CON", "C", "GROUP.175", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.1017",
+      "name": "Defense Industry",
+      "english": "the defense industry",
+      "synonyms": ["DEFENSE", "DEFENSE-INDUSTRY"],
+      "isa": ["INDUSTRY"],
+      "issues": ["DEFENSE", "SDI"],
+      "stances": [
+        ["DEFENSE", "PRO", "B", "DEFENSE", "GROUP"],
+        ["WEAPONS", "PRO", "B", "DEFENSE", "GROUP"],
+        ["SPENDING", "PRO", "B", "DEFENSE", "GROUP"],
+        ["SDI", "PRO", "B", "DEFENSE", "GROUP"]
+      ],
+      "norm": ["DEFENSE", "CON", "C", "GROUP.1017", "GROUP"],
+      "status": "Active",
+      "date_open": [2, 18, 1989]
+    },
+    {
+      "symbol": "GROUP.2991",
+      "name": "Democrats",
+      "english": "members of the Democratic party",
+      "pro_english": "progressive, compassionate Democrats",
+      "con_english": "tax-and-spend, liberal Democrats",
+      "french": "les membres du parti De'mocratique",
+      "number": "PLUR",
+      "isa": ["PARTY"],
+      "stances": [
+        ["AFFIRMATIVE-ACTION", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["FARM", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["CONTRA-AID", "CON", "B", "DEMOCRATS", "GROUP"],
+        ["AIR-POLLUTION-CONTROL", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["ANTI-SEMITISM", "CON", "B", "DEMOCRATS", "GROUP"],
+        ["APARTHEID", "CON", "B", "DEMOCRATS", "GROUP"],
+        ["ARMS-CONTROL", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["BORK", "CON", "B", "DEMOCRATS", "GROUP"],
+        ["TOWER", "CON", "B", "DEMOCRATS", "GROUP"],
+        ["CHILD-CARE", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["CIVIL-RIGHTS", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["CONSTRUCTIVE-ENGAGEMENT", "CON", "B", "DEMOCRATS", "GROUP"],
+        ["DOMESTIC", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["ERA", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["LABOR", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["MANION", "CON", "B", "DEMOCRATS", "GROUP"],
+        ["OPEN-HOUSING", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["PLANT-CLOSING", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["PUBLIC-WORKS", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["RURAL-ELECTRIC", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["DESEGREGATION", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["SOCIAL-SECURITY", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["TAX-REFORM", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["URBAN", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["VOTING-RIGHTS", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["WATER-POLLUTION-CONTROL", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["WOMENS-RIGHTS", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["WHISTLE-BLOWERS", "PRO", "B", "DEMOCRATS", "GROUP"],
+        ["DEATH-PENALTY", "PRO", "C", "DEMOCRATS", "GROUP"],
+        ["FLAG-BURNING", "CON", "C", "DEMOCRATS", "GROUP"],
+        ["SDI", "CON", "C", "DEMOCRATS", "GROUP"],
+        ["JOB-PROTECTION", "PRO", "C", "DEMOCRATS", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [8, 26, 1988]
+    },
+    {
+      "symbol": "GROUP.162",
+      "name": "Doves",
+      "english": "doves",
+      "number": "PLUR",
+      "isa": ["LOBBY"],
+      "issues": ["ARMS-CONTROL"],
+      "stances": [
+        ["ARMS-CONTROL", "PRO", "B", "DOVES", "GROUP"],
+        ["WEAPONS", "CON", "B", "DOVES", "GROUP"]
+      ],
+      "norm": ["DOVES", "CON", "C", "GROUP.162", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.158",
+      "name": "Elderly",
+      "english": "elderly Americans",
+      "english_short": "the elderly",
+      "pro_english": "the legitimate rights and concerns of elderly Americans",
+      "number": "PLUR",
+      "synonyms": ["AGED", "OLD"],
+      "isa": ["LOBBY"],
+      "issues": ["SOCIAL-SECURITY"],
+      "stances": [
+        ["SOCIAL-SECURITY", "PRO", "B", "ELDERLY", "GROUP"],
+        ["HEALTH", "PRO", "B", "ELDERLY", "GROUP"],
+        ["LAW-AND-ORDER", "PRO", "C", "ELDERLY", "GROUP"]
+      ],
+      "norm": ["ELDERLY", "PRO", "B", "GROUP.158", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.868",
+      "name": "Environmental Defense Fund",
+      "english": "the Environmental Defense Fund",
+      "english_short": "EDF",
+      "synonyms": ["ENVIRONMENTAL-DEFENSE-FUND"],
+      "isa": ["LOBBY"],
+      "issues": ["ENVIRONMENT", "CONSERVATION", "SMOKING-BAN"],
+      "stances": [
+        ["CLEAN-AIR", "PRO", "B", "ENVIRONMENTAL-DEFENSE-FUND", "GROUP"],
+        ["DEREGULATION", "CON", "B", "ENVIRONMENTAL-DEFENSE-FUND", "GROUP"],
+        ["ECOLOGY", "PRO", "B", "ENVIRONMENTAL-DEFENSE-FUND", "GROUP"],
+        ["ACID-RAIN-CONTROL", "PRO", "B", "ENVIRONMENTAL-DEFENSE-FUND", "GROUP"],
+        ["CLEAN-WATER", "PRO", "B", "ENVIRONMENTAL-DEFENSE-FUND", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [9, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.3136",
+      "name": "Environmental Protection Agency",
+      "english": "the Environmental Protection Agency",
+      "english_short": "EPA",
+      "synonyms": ["EPA"],
+      "isa": ["US-AGENCY"],
+      "issues": ["ENVIRONMENT"],
+      "norm": ["EPA", "PRO", "C", "GROUP.3136", "GROUP"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.1601",
+      "name": "Ethnic",
+      "english": "ethnics",
+      "number": "PLUR",
+      "isa": ["MINORITY"],
+      "stances": [
+        ["CIVIL-RIGHTS", "PRO", "B", "ETHNIC", "GROUP"],
+        ["OPEN-HOUSING", "PRO", "B", "ETHNIC", "GROUP"],
+        ["AFFIRMATIVE-ACTION", "PRO", "B", "ETHNIC", "GROUP"],
+        ["RACISM", "CON", "B", "ETHNIC", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [8, 26, 1988]
+    },
+    {
+      "symbol": "GROUP.172",
+      "name": "Evangelicals",
+      "english": "evangelicals",
+      "number": "PLUR",
+      "isa": ["CHRISTIANS"],
+      "issues": ["ABORTION", "CREATIONISM"],
+      "stances": [
+        ["ABORTION", "CON", "B", "EVANGELICALS", "GROUP"],
+        ["CREATIONISM", "PRO", "B", "EVANGELICALS", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.2407",
+      "name": "Farming",
+      "english": "the farming community",
+      "isa": ["INDUSTRY"],
+      "issues": ["AGRICULTURE"],
+      "stances": [
+        ["FARM", "PRO", "B", "FARMING", "GROUP"]
+      ],
+      "norm": ["FARMING", "PRO", "C", "GROUP.2407", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2426",
+      "name": "Fishing Industry",
+      "english": "the fishing industry",
+      "synonyms": ["FISHING"],
+      "isa": ["INDUSTRY"],
+      "norm": ["FISHING", "PRO", "C", "GROUP.2426", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.3130",
+      "name": "Foreign Groups",
+      "english": "foreign groups",
+      "number": "PLUR",
+      "synonyms": ["FOREIGN"],
+      "isa": ["LOBBY"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.2416",
+      "name": "Friends",
+      "english": "friends",
+      "number": "PLUR",
+      "synonyms": ["FRIEND"],
+      "isa": ["SUPPORTER"],
+      "norm": ["FRIENDS", "PRO", "B", "GROUP.2416", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.157",
+      "name": "Gays",
+      "english": "homosexuals",
+      "english_short": "gays",
+      "pro_english": "the legimate rights of gays",
+      "con_english": "immoral homosexuals",
+      "number": "PLUR",
+      "synonyms": ["LESBIANS", "HOMOSEXUALS"],
+      "isa": ["MINORITY"],
+      "issues": ["AIDS"],
+      "stances": [
+        ["AIDS", "PRO", "B", "GAYS", "GROUP"],
+        ["CIVIL-RIGHTS", "PRO", "B", "GAYS", "GROUP"]
+      ],
+      "norm": ["GAYS", "CON", "C", "GROUP.157", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.696",
+      "name": "Generic Group",
+      "synonyms": ["GROUP"],
+      "status": "Active",
+      "date_open": [1, 31, 1989]
+    },
+    {
+      "symbol": "GROUP.170",
+      "name": "Handicapped",
+      "english": "physically challenged Americans",
+      "english_short": "the handicapped",
+      "pro_english": "the legitimate rights and concerns of the handicapped",
+      "number": "PLUR",
+      "isa": ["MINORITY"],
+      "issues": ["CIVIL-RIGHTS"],
+      "stances": [
+        ["CIVIL-RIGHTS", "PRO", "B", "HANDICAPPED", "GROUP"]
+      ],
+      "norm": ["HANDICAPPED", "PRO", "C", "GROUP.170", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.161",
+      "name": "Hawks",
+      "english": "hawks",
+      "number": "PLUR",
+      "isa": ["LOBBY"],
+      "issues": ["CONTRA-AID"],
+      "stances": [
+        ["CONTRA-AID", "PRO", "B", "HAWKS", "GROUP"],
+        ["WEAPONS", "PRO", "B", "HAWKS", "GROUP"],
+        ["DEFENSE", "PRO", "B", "HAWKS", "GROUP"]
+      ],
+      "norm": ["HAWKS", "CON", "C", "GROUP.161", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.167",
+      "name": "Hispanics",
+      "english": "Hispanic-Americans",
+      "english_short": "hispanics",
+      "number": "PLUR",
+      "isa": ["ETHNIC"],
+      "issues": ["CIVIL-RIGHTS"],
+      "stances": [
+        ["CIVIL-RIGHTS", "PRO", "B", "HISPANICS", "GROUP"],
+        ["RACISM", "CON", "B", "HISPANICS", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.3172",
+      "name": "House Administration Committee",
+      "synonyms": ["HOUSE-ADMINISTRATION"],
+      "isa": ["HOUSE"],
+      "issues": ["CAMPAIGN-FINANCE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3170",
+      "name": "House Agriculture Committee",
+      "synonyms": ["HOUSE-AGRICULTURE"],
+      "isa": ["HOUSE"],
+      "issues": ["FARM"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3162",
+      "name": "House Appropriations Committee",
+      "synonyms": ["HOUSE-APPROPRIATIONS"],
+      "isa": ["HOUSE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3169",
+      "name": "House Armed Services Committee",
+      "synonyms": ["HOUSE-ARMED-SERVICES"],
+      "isa": ["HOUSE"],
+      "issues": ["DEFENSE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3171",
+      "name": "House Banking, Finance, and Urban Affairs",
+      "synonyms": ["HOUSE-BANKING"],
+      "isa": ["HOUSE"],
+      "issues": ["BANKING"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3159",
+      "name": "House Budget Committee",
+      "synonyms": ["HOUSE-BUDGET"],
+      "isa": ["HOUSE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3176",
+      "name": "House Democratic Caucus",
+      "synonyms": ["HOUSE-DEMOCRATIC-CAUCUS"],
+      "isa": ["HOUSE"],
+      "status": "Active",
+      "date_open": [9, 6, 1988]
+    },
+    {
+      "symbol": "GROUP.1080",
+      "name": "House District of Columbia Committee",
+      "synonyms": ["HOUSE-DC"],
+      "isa": ["HOUSE"],
+      "status": "Active",
+      "date_open": [9, 19, 1989]
+    },
+    {
+      "symbol": "GROUP.3166",
+      "name": "House Education and Labor Committee",
+      "synonyms": ["HOUSE-EDUCATION"],
+      "isa": ["HOUSE"],
+      "issues": ["EDUCATION"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3161",
+      "name": "House Energy and Commerce Committee",
+      "synonyms": ["HOUSE-ENERGY"],
+      "isa": ["HOUSE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3167",
+      "name": "House Foreign Affairs Committee",
+      "synonyms": ["HOUSE-FOREIGN"],
+      "isa": ["HOUSE"],
+      "issues": ["FOREIGN"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.1057",
+      "name": "House Government Operations Committee",
+      "synonyms": ["HOUSE-GOVERNMENT-OPERATIONS"],
+      "isa": ["HOUSE"],
+      "status": "Active",
+      "date_open": [9, 19, 1989]
+    },
+    {
+      "symbol": "GROUP.3165",
+      "name": "House Interior Committee",
+      "synonyms": ["HOUSE-INTERIOR"],
+      "isa": ["HOUSE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3164",
+      "name": "House Judiciary Committee",
+      "synonyms": ["HOUSE-JUDICIARY"],
+      "isa": ["HOUSE"],
+      "issues": ["ABORTION", "PRAYER", "DEATH-PENALTY", "GUN-CONTROL", "LAW-AND-ORDER", "BUSING"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3173",
+      "name": "House Majority Leader",
+      "synonyms": ["HOUSE-MAJORITY-LEADER"],
+      "isa": ["HOUSE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3174",
+      "name": "House Majority Whip",
+      "synonyms": ["HOUSE-MAJORITY-WHIP"],
+      "isa": ["HOUSE"],
+      "status": "Active",
+      "date_open": [9, 6, 1988]
+    },
+    {
+      "symbol": "GROUP.1070",
+      "name": "House Merchant Marine and Fisheries Committee",
+      "synonyms": ["HOUSE-MERCHANT-MARINE"],
+      "isa": ["HOUSE"],
+      "issues": ["FISHING", "BOATING"],
+      "status": "Active",
+      "date_open": [9, 19, 1989]
+    },
+    {
+      "symbol": "GROUP.3175",
+      "name": "House Minority Leader",
+      "synonyms": ["HOUSE-MINORITY-LEADER"],
+      "isa": ["HOUSE"],
+      "status": "Active",
+      "date_open": [9, 6, 1988]
+    },
+    {
+      "symbol": "GROUP.1083",
+      "name": "House Permanent Select Committee on Intelligence",
+      "synonyms": ["HOUSE-INTELLIGENCE"],
+      "isa": ["HOUSE"],
+      "issues": ["INTELLIGENCE"],
+      "status": "Active",
+      "date_open": [9, 19, 1989]
+    },
+    {
+      "symbol": "GROUP.3168",
+      "name": "House Public Works and Transportation",
+      "synonyms": ["HOUSE-PUBLIC-WORKS"],
+      "isa": ["HOUSE"],
+      "issues": ["PUBLIC-WORKS", "TRANSPORTATION"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3177",
+      "name": "House Republican Policy Caucus",
+      "synonyms": ["HOUSE-REPUBLICAN-CAUCUS"],
+      "isa": ["HOUSE"],
+      "status": "Active",
+      "date_open": [9, 6, 1988]
+    },
+    {
+      "symbol": "GROUP.3163",
+      "name": "House Rules Committee",
+      "synonyms": ["HOUSE-RULES"],
+      "isa": ["HOUSE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.1071",
+      "name": "House Science Space and Technology Committee",
+      "synonyms": ["HOUSE-SCIENCE"],
+      "isa": ["HOUSE"],
+      "issues": ["SCIENCE", "SPACE", "TECHNOLOGY"],
+      "status": "Active",
+      "date_open": [9, 19, 1989]
+    },
+    {
+      "symbol": "GROUP.1072",
+      "name": "House Select Committee on Aging",
+      "synonyms": ["HOUSE-AGING"],
+      "isa": ["HOUSE"],
+      "issues": ["AGING", "ELDERLY"],
+      "status": "Active",
+      "date_open": [9, 19, 1989]
+    },
+    {
+      "symbol": "GROUP.1085",
+      "name": "House Small Business Committee",
+      "synonyms": ["HOUSE-SMALL-BUSINESS"],
+      "isa": ["HOUSE"],
+      "issues": ["BUSINESS"],
+      "status": "Active",
+      "date_open": [9, 19, 1989]
+    },
+    {
+      "symbol": "GROUP.1015",
+      "name": "House Veterans Affairs Committee",
+      "synonyms": ["HOUSE-VETERANS-AFFAIRS"],
+      "isa": ["HOUSE"],
+      "issues": ["VETERANS"],
+      "status": "Active",
+      "date_open": [2, 18, 1989]
+    },
+    {
+      "symbol": "GROUP.3160",
+      "name": "House Ways and Means Committee",
+      "synonyms": ["HOUSE-WAYS"],
+      "isa": ["HOUSE"],
+      "issues": ["TAXES", "TRADE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.2425",
+      "name": "Insurance Industry",
+      "english": "the insurance industry",
+      "synonyms": ["INSURANCE"],
+      "isa": ["INDUSTRY"],
+      "issues": ["DEREGULATION"],
+      "stances": [
+        ["DEREGULATION", "PRO", "B", "INSURANCE", "GROUP"]
+      ],
+      "norm": ["INSURANCE", "CON", "C", "GROUP.2425", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2583",
+      "name": "International Monetary Fund",
+      "english": "the International Monetary Fund",
+      "english_short": "the IMF",
+      "synonyms": ["IMF"],
+      "issues": ["THIRD-WORLD-DEBT"],
+      "norm": ["IMF", "PRO", "C", "GROUP.2583", "GROUP"],
+      "status": "Active",
+      "date_open": [4, 16, 1989]
+    },
+    {
+      "symbol": "GROUP.2580",
+      "name": "International Red Cross",
+      "english_short": "the Red Cross",
+      "synonyms": ["RED-CROSS"],
+      "isa": ["RELIEF-AGENCY"],
+      "norm": ["RED-CROSS", "PRO", "C", "GROUP.2580", "GROUP"],
+      "status": "Active",
+      "date_open": [4, 16, 1989]
+    },
+    {
+      "symbol": "GROUP.165",
+      "name": "Jews",
+      "english": "Jewish Americans",
+      "english_short": "Jews",
+      "pro_english": "the legitimate rights and concerns of Jewish Americans",
+      "con_english": "the narrow pro-Israel Jewish interests",
+      "number": "PLUR",
+      "synonyms": ["JEW", "JEWISH"],
+      "isa": ["RELIGION"],
+      "issues": ["ISRAEL", "ANTI-SEMITISM"],
+      "stances": [
+        ["ISRAEL", "PRO", "B", "JEWS", "GROUP"],
+        ["ANTI-SEMITISM", "CON", "B", "JEWS", "GROUP"],
+        ["SOVIET-JEWS", "PRO", "B", "JEWS", "GROUP"],
+        ["RACISM", "CON", "B", "JEWS", "GROUP"],
+        ["PRAYER", "CON", "B", "JEWS", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.2413",
+      "name": "Journalists",
+      "english": "journalists",
+      "number": "PLUR",
+      "isa": ["MEDIA"],
+      "stances": [
+        ["CIVIL-LIBERTIES", "PRO", "B", "JOURNALIST", "GROUP"]
+      ],
+      "norm": ["JOURNALIST", "PRO", "C", "GROUP.2413", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.160",
+      "name": "Labor Unions",
+      "english": "labor unions",
+      "english_short": "unions",
+      "pro_english": "hardworking union members",
+      "con_english": "labor bosses",
+      "number": "PLUR",
+      "synonyms": ["LABOR", "UNIONS", "UNION"],
+      "isa": ["LOBBY"],
+      "issues": ["HEALTH-CARE", "SOCIAL-SECURITY"],
+      "stances": [
+        ["LABOR", "PRO", "B", "LABOR", "GROUP"],
+        ["HEALTH", "PRO", "B", "LABOR", "GROUP"],
+        ["SOCIAL-SECURITY", "PRO", "B", "LABOR", "GROUP"],
+        ["PLANT-CLOSING", "PRO", "B", "LABOR", "GROUP"],
+        ["SAFETY", "PRO", "B", "LABOR", "GROUP"]
+      ],
+      "norm": ["LABOR", "CON", "C", "GROUP.160", "GROUP"],
+      "keywords": ["NEA", "AFLCIO", "TEAMSTERS"],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.3056",
+      "name": "League of Conservation Voters",
+      "english": "the League of Conservation Voters",
+      "english_short": "the LCV",
+      "synonyms": ["LCV"],
+      "isa": ["LOBBY"],
+      "issues": ["ENVIRONMENT", "CONSERVATION"],
+      "stances": [
+        ["ENERGY", "PRO", "B", "LCV", "GROUP"],
+        ["ENVIRONMENT", "PRO", "B", "LCV", "GROUP"],
+        ["CLEAN-WATER", "PRO", "B", "LCV", "GROUP"],
+        ["CLEAN-AIR", "PRO", "B", "LCV", "GROUP"],
+        ["SUPERFUND", "PRO", "B", "LCV", "GROUP"],
+        ["CLINCH-RIVER", "CON", "B", "LCV", "GROUP"]
+      ],
+      "norm": ["LCV", "PRO", "C", "GROUP.3056", "GROUP"],
+      "status": "Active",
+      "date_open": [9, 1, 1988]
+    },
+    {
+      "symbol": "GROUP.3219",
+      "name": "League of Women Voters",
+      "english": "the League of Women Voters",
+      "english_short": "LWV",
+      "synonyms": ["LWV"],
+      "isa": ["LOBBY"],
+      "norm": ["LWV", "PRO", "C", "GROUP.3219", "GROUP"],
+      "status": "Active",
+      "date_open": [5, 4, 1989]
+    },
+    {
+      "symbol": "GROUP.1406",
+      "name": "Legal Services",
+      "english": "Legal Services",
+      "pro_english": "Legal Service's pursuit of justice for the poor",
+      "con_english": "the liberal agenda of Legal Services",
+      "synonyms": ["LEGAL-AID", "LEGAL-SERVICES"],
+      "isa": ["LOBBY"],
+      "issues": ["JUSTICE"],
+      "stances": [
+        ["CIVIL-LIBERTIES", "PRO", "B", "LEGAL-AID", "GROUP"],
+        ["POVERTY", "PRO", "B", "LEGAL-AID", "GROUP"]
+      ],
+      "norm": ["LEGAL-AID", "CON", "C", "GROUP.1406", "GROUP"],
+      "status": "Active",
+      "date_open": [11, 1, 1988]
+    },
+    {
+      "symbol": "GROUP.3052",
+      "name": "Lobbyist",
+      "english": "lobbyists",
+      "number": "PLUR",
+      "synonyms": ["LOBBY"],
+      "isa": ["GROUP"],
+      "norm": ["LOBBYIST", "CON", "C", "GROUP.3052", "GROUP"],
+      "status": "Active",
+      "date_open": [9, 1, 1988]
+    },
+    {
+      "symbol": "GROUP.2422",
+      "name": "Mining Industry",
+      "english": "the mining industry",
+      "synonyms": ["MINING", "MINERALS"],
+      "isa": ["INDUSTRY"],
+      "stances": [
+        ["ENVIRONMENT", "CON", "B", "MINING", "GROUP"]
+      ],
+      "norm": ["MINING", "PRO", "C", "GROUP.2422", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2996",
+      "name": "Minority Groups",
+      "english": "minority groups",
+      "english_short": "minorities",
+      "number": "PLUR",
+      "synonyms": ["MINORITY"],
+      "isa": ["LOBBY"],
+      "stances": [
+        ["CIVIL-RIGHTS", "PRO", "B", "MINORITY", "GROUP"],
+        ["OPEN-HOUSING", "PRO", "B", "MINORITY", "GROUP"],
+        ["AFFIRMATIVE-ACTION", "PRO", "B", "MINORITY", "GROUP"],
+        ["RACISM", "CON", "B", "MINORITY", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [8, 26, 1988]
+    },
+    {
+      "symbol": "GROUP.2410",
+      "name": "Municipal Officials",
+      "english": "municipalities",
+      "english_short": "cities",
+      "pro_english": "our great urban centers",
+      "con_english": "crime-infested cities",
+      "number": "PLUR",
+      "synonyms": ["MUNICIPALITIES"],
+      "isa": ["STATE-AND-LOCAL"],
+      "issues": ["POVERTY", "HOUSING", "BOND-TAXATION"],
+      "stances": [
+        ["POVERTY", "PRO", "B", "MUNICIPALITIES", "GROUP"],
+        ["HOUSING", "PRO", "B", "MUNICIPALITIES", "GROUP"],
+        ["LAW-AND-ORDER", "PRO", "B", "MUNICIPALITIES", "GROUP"]
+      ],
+      "norm": ["MUNICIPALITIES", "PRO", "C", "GROUP.2410", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.174",
+      "name": "National Association for the Advancement of Colored People",
+      "english": "the NAACP",
+      "english_short": "the NAACP",
+      "pro_english": "the NAACP's courageous pursuit of civil rights",
+      "con_english": "the narrow special interest agenda of the NAACP",
+      "synonyms": ["NAACP"],
+      "isa": ["BLACKS"],
+      "issues": ["CIVIL-RIGHTS"],
+      "norm": ["NAACP", "PRO", "C", "GROUP.174", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.456",
+      "name": "National Education Association",
+      "english": "the National Education Association",
+      "english_short": "the NEA",
+      "synonyms": ["NEA"],
+      "isa": ["LABOR"],
+      "issues": ["EDUCATION", "CHILD-CARE", "HEALTH"],
+      "stances": [
+        ["EDUCATION", "PRO", "B", "NEA", "GROUP"],
+        ["LABOR", "PRO", "B", "NEA", "GROUP"],
+        ["CHILD-CARE", "PRO", "B", "NEA", "GROUP"],
+        ["HEALTH", "PRO", "C", "NEA", "GROUP"]
+      ],
+      "norm": ["NEA", "PRO", "C", "GROUP.456", "GROUP"],
+      "status": "Active",
+      "date_open": [5, 29, 1990]
+    },
+    {
+      "symbol": "GROUP.2994",
+      "name": "National Organization of Women",
+      "english": "the National Organization of Women",
+      "english_short": "NOW",
+      "pro_english": "NOW's defense of the basic rights of women",
+      "con_english": "NOW's radical feminist agenda",
+      "synonyms": ["NOW"],
+      "isa": ["WOMEN"],
+      "norm": ["NOW", "CON", "C", "GROUP.2994", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 26, 1988]
+    },
+    {
+      "symbol": "GROUP.173",
+      "name": "National Rifle Association",
+      "english": "the National Rifle Association",
+      "english_short": "the NRA",
+      "pro_english": "the patriotic philosophy of the NRA",
+      "con_english": "the reactionary NRA gun lobby",
+      "synonyms": ["NRA"],
+      "isa": ["LOBBY"],
+      "issues": ["GUN-CONTROL"],
+      "stances": [
+        ["GUN-CONTROL", "CON", "A", "NRA", "GROUP"],
+        ["BILL-OF-RIGHTS", "PRO", "B", "NRA", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.3059",
+      "name": "National Security Index of the American Security Council",
+      "english": "the American Security Council",
+      "english_short": "the NSI",
+      "pro_english": "the sound defense posture of the NSI",
+      "con_english": "the NSI as an example of the radical right",
+      "synonyms": ["NSI"],
+      "isa": ["LOBBY"],
+      "issues": ["FOREIGN", "DEFENSE", "WEAPONS"],
+      "stances": [
+        ["DEFENSE", "PRO", "B", "NSI", "GROUP"],
+        ["MX", "PRO", "B", "NSI", "GROUP"],
+        ["B-1", "PRO", "B", "NSI", "GROUP"],
+        ["EL-SALVADOR", "PRO", "B", "NSI", "GROUP"],
+        ["NUCLEAR-FREEZE", "CON", "C", "NSI", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [9, 1, 1988]
+    },
+    {
+      "symbol": "GROUP.3058",
+      "name": "National Taxpayers Union",
+      "english": "the National Taxpayers Union",
+      "english_short": "the NTU",
+      "pro_english": "the NTU -- the taxpayer's lobbyist",
+      "synonyms": ["NTU"],
+      "isa": ["LOBBY"],
+      "issues": ["TAXES", "SPENDING", "WASTE"],
+      "stances": [
+        ["TAXES", "CON", "B", "NTU", "GROUP"],
+        ["TAX-REFORM", "PRO", "B", "NTU", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [9, 1, 1988]
+    },
+    {
+      "symbol": "GROUP.168",
+      "name": "Native Americans",
+      "english": "native Americans",
+      "english_short": "indians",
+      "number": "PLUR",
+      "synonyms": ["INDIANS"],
+      "isa": ["ETHNIC"],
+      "issues": ["CIVIL-RIGHTS"],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.1914",
+      "name": "News Media",
+      "english": "the news media",
+      "synonyms": ["NEWS", "MEDIA"],
+      "isa": ["GROUP"],
+      "issues": ["FREEDOM-OF-THE-PRESS"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2412",
+      "name": "Newspaper Editors",
+      "english": "newspaper editors",
+      "number": "PLUR",
+      "synonyms": ["EDITOR"],
+      "isa": ["JOURNALIST"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.1915",
+      "name": "Newspapers",
+      "english": "newspapers",
+      "number": "PLUR",
+      "isa": ["MEDIA"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2582",
+      "name": "Occupational Health and Safety Administration",
+      "english": "the Occupational Health and Safety Administration",
+      "english_short": "OSHA",
+      "synonyms": ["OSHA"],
+      "isa": ["US-AGENCY"],
+      "issues": ["SAFETY", "HEALTH"],
+      "norm": ["OSHA", "CON", "C", "GROUP.2582", "GROUP"],
+      "status": "Active",
+      "date_open": [4, 16, 1989]
+    },
+    {
+      "symbol": "GROUP.2420",
+      "name": "Oil Industry",
+      "english": "the oil industry",
+      "synonyms": ["OIL"],
+      "isa": ["INDUSTRY"],
+      "stances": [
+        ["DEREGULATION", "PRO", "B", "OIL", "GROUP"],
+        ["ENVIRONMENT", "CON", "B", "OIL", "GROUP"]
+      ],
+      "norm": ["OIL", "CON", "C", "GROUP.2420", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2417",
+      "name": "Opponents",
+      "number": "PLUR",
+      "synonyms": ["OPPONENT", "OPPOSITION"],
+      "isa": ["GROUP"],
+      "norm": ["OPPONENTS", "CON", "B", "GROUP.2417", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.3131",
+      "name": "Palestine Liberation Organization",
+      "english": "the Palestine Liberation Organization",
+      "english_short": "the PLO",
+      "pro_english": "the PLO as a legitimate representative of the interests of Palestinians",
+      "con_english": "the terrorist PLO",
+      "synonyms": ["PLO"],
+      "isa": ["FOREIGN"],
+      "stances": [
+        ["ISRAEL", "CON", "B", "PLO", "GROUP"]
+      ],
+      "norm": ["PLO", "CON", "B", "GROUP.3131", "GROUP"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.2414",
+      "name": "Party Activists",
+      "english": "party activists",
+      "number": "PLUR",
+      "synonyms": ["POL", "POLS"],
+      "isa": ["SUPPORTER"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2411",
+      "name": "Political Contributors",
+      "english": "political contributors",
+      "number": "PLUR",
+      "synonyms": ["CONTRIBUTORS"],
+      "isa": ["SUPPORTER"],
+      "norm": ["CONTRIBUTORS", "PRO", "C", "GROUP.2411", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2993",
+      "name": "Political Party",
+      "synonyms": ["PARTY"],
+      "isa": ["GROUP"],
+      "status": "Active",
+      "date_open": [8, 26, 1988]
+    },
+    {
+      "symbol": "GROUP.1917",
+      "name": "Radio",
+      "isa": ["MEDIA"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.1381",
+      "name": "Ralph Nader",
+      "english": "Ralph Nader",
+      "english_short": "Nader",
+      "gender": "MALE",
+      "synonyms": ["NADER"],
+      "isa": ["CONSUMERS"],
+      "stances": [
+        ["CONSUMER", "PRO", "C", "NADER", "GROUP"],
+        ["DEREGULATION", "CON", "B", "NADER", "GROUP"],
+        ["POVERTY", "PRO", "B", "NADER", "GROUP"]
+      ],
+      "norm": ["NADER", "PRO", "C", "GROUP.1381", "GROUP"],
+      "status": "Active",
+      "date_open": [1, 22, 1989]
+    },
+    {
+      "symbol": "GROUP.2581",
+      "name": "Relief Agency",
+      "synonyms": ["RELIEF-AGENCY"],
+      "norm": ["RELIEF-AGENCY", "PRO", "C", "GROUP.2581", "GROUP"],
+      "status": "Active",
+      "date_open": [4, 16, 1989]
+    },
+    {
+      "symbol": "GROUP.2995",
+      "name": "Religious Organizations",
+      "english": "religious organizations",
+      "number": "PLUR",
+      "synonyms": ["RELIGION"],
+      "isa": ["LOBBY"],
+      "norm": ["RELIGION", "PRO", "C", "GROUP.2995", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 26, 1988]
+    },
+    {
+      "symbol": "GROUP.2992",
+      "name": "Republicans",
+      "english": "Republicans",
+      "pro_english": "conservative and fiscally responsible Republicans",
+      "con_english": "heartless and reactionary Republicans",
+      "number": "PLUR",
+      "synonyms": ["GOP"],
+      "isa": ["PARTY"],
+      "stances": [
+        ["ABORTION", "CON", "B", "REPUBLICANS", "GROUP"],
+        ["CONTRA-AID", "PRO", "B", "REPUBLICANS", "GROUP"],
+        ["BORK", "PRO", "B", "REPUBLICANS", "GROUP"],
+        ["VETERANS", "PRO", "B", "REPUBLICANS", "GROUP"],
+        ["CENTRAL-AMERICAN-PEACE-PLAN", "CON", "B", "REPUBLICANS", "GROUP"],
+        ["COMMUNISM", "CON", "B", "REPUBLICANS", "GROUP"],
+        ["CONSTRUCTIVE-ENGAGEMENT", "PRO", "B", "REPUBLICANS", "GROUP"],
+        ["DEFENSE", "PRO", "B", "REPUBLICANS", "GROUP"],
+        ["DEREGULATION", "PRO", "B", "REPUBLICANS", "GROUP"],
+        ["DRUGS", "PRO", "B", "REPUBLICANS", "GROUP"],
+        ["ERA", "CON", "B", "REPUBLICANS", "GROUP"],
+        ["GUN-CONTROL", "CON", "B", "REPUBLICANS", "GROUP"],
+        ["NUCLEAR-FREEZE", "CON", "B", "REPUBLICANS", "GROUP"],
+        ["PATRIOTISM", "PRO", "B", "REPUBLICANS", "GROUP"],
+        ["PLANT-CLOSING", "CON", "B", "REPUBLICANS", "GROUP"],
+        ["PLEDGE", "PRO", "B", "REPUBLICANS", "GROUP"],
+        ["FURLOUGHS", "CON", "B", "REPUBLICANS", "GROUP"],
+        ["PRAYER", "PRO", "B", "REPUBLICANS", "GROUP"],
+        ["TAXES", "CON", "B", "REPUBLICANS", "GROUP"],
+        ["TOWER", "PRO", "B", "REPUBLICANS", "GROUP"],
+        ["FISCAL-RESPONSIBILITY", "PRO", "C", "REPUBLICANS", "GROUP"],
+        ["GAY-RIGHTS", "CON", "C", "REPUBLICANS", "GROUP"],
+        ["SPUR-INVESTMENT", "PRO", "B", "REPUBLICANS", "GROUP"],
+        ["CAPITAL-GAINS-TAX-CUT", "PRO", "C", "REPUBLICANS", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [8, 26, 1988]
+    },
+    {
+      "symbol": "GROUP.3151",
+      "name": "Senate Agriculture, Nutrition, and Forestry Committee",
+      "synonyms": ["SEN-AGRICULTURE"],
+      "isa": ["SENATE"],
+      "issues": ["FARM"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3143",
+      "name": "Senate Appropriations Committee",
+      "synonyms": ["SEN-APPROPRIATIONS"],
+      "isa": ["SENATE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3144",
+      "name": "Senate Armed Services Committee",
+      "synonyms": ["SEN-ARMED-SERVICES"],
+      "isa": ["SENATE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3153",
+      "name": "Senate Banking, Housing, and Urban Affairs Committee",
+      "synonyms": ["SEN-BANKING"],
+      "isa": ["SENATE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3141",
+      "name": "Senate Budget Committee",
+      "synonyms": ["SEN-BUDGET"],
+      "isa": ["SENATE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3147",
+      "name": "Senate Commerce, Science, and Transportation Committee",
+      "synonyms": ["SEN-COMMERCE"],
+      "isa": ["SENATE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3152",
+      "name": "Senate Energy and Natural Resources Committee",
+      "synonyms": ["SEN-ENERGY"],
+      "isa": ["SENATE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3149",
+      "name": "Senate Environment and Public Works Committee",
+      "synonyms": ["SEN-ENVIRONMENT"],
+      "isa": ["SENATE"],
+      "issues": ["ENVIRONMENT", "PUBLIC-WORKS"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3142",
+      "name": "Senate Finance Committee",
+      "synonyms": ["SEN-FINANCE"],
+      "isa": ["SENATE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3145",
+      "name": "Senate Foreign Relations Committee",
+      "synonyms": ["SEN-FOREIGN"],
+      "isa": ["SENATE"],
+      "issues": ["FOREIGN"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3154",
+      "name": "Senate Governmental Affairs Committee",
+      "synonyms": ["SEN-GOVERNMENTAL"],
+      "isa": ["SENATE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3148",
+      "name": "Senate Judiciary Committee",
+      "synonyms": ["SEN-JUDICIARY"],
+      "isa": ["SENATE"],
+      "issues": ["ABORTION", "PRAYER", "DEATH-PENALTY", "GUN-CONTROL", "LAW-AND-ORDER", "BUSING"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3150",
+      "name": "Senate Labor and Human Resources Committee",
+      "synonyms": ["SEN-LABOR"],
+      "isa": ["SENATE"],
+      "issues": ["LABOR"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3140",
+      "name": "Senate Majority Leader",
+      "gender": "MALE",
+      "synonyms": ["SENATE-MAJORITY-LEADER"],
+      "isa": ["SENATE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3156",
+      "name": "Senate Majority Whip",
+      "gender": "MALE",
+      "synonyms": ["SEN-MAJORITY-WHIP"],
+      "isa": ["SENATE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3157",
+      "name": "Senate Minority Leader",
+      "gender": "MALE",
+      "synonyms": ["SEN-MINORITY-LEADER"],
+      "isa": ["SENATE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3146",
+      "name": "Senate Select Committee on Intelligence",
+      "synonyms": ["SEN-INTELLIGENCE"],
+      "isa": ["SENATE"],
+      "issues": ["INTELLIGENCE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3155",
+      "name": "Senate Veterans Affairs Committee",
+      "synonyms": ["SEN-VETERANS"],
+      "isa": ["SENATE"],
+      "issues": ["VETERANS"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.2428",
+      "name": "Ship Building",
+      "english": "the ship building industry",
+      "synonyms": ["SHIPS"],
+      "isa": ["INDUSTRY"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2427",
+      "name": "Shipping Industry",
+      "english": "the shipping industry",
+      "english_short": "shipping",
+      "synonyms": ["SHIPPING"],
+      "isa": ["INDUSTRY"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2421",
+      "name": "Shoe Industry",
+      "english": "the shoe industry",
+      "synonyms": ["SHOE", "SHOES"],
+      "isa": ["INDUSTRY"],
+      "issues": ["TRADE"],
+      "stances": [
+        ["TRADE-RESTRICTIONS", "PRO", "B", "SHOE", "GROUP"]
+      ],
+      "norm": ["SHOE", "PRO", "C", "GROUP.2421", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.3158",
+      "name": "Speaker of the House",
+      "english": "the Speaker of the House",
+      "english_short": "the Speaker",
+      "gender": "MALE",
+      "synonyms": ["SPEAKER"],
+      "isa": ["HOUSE"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.2409",
+      "name": "State and Local Government",
+      "synonyms": ["STATE-AND-LOCAL"],
+      "isa": ["GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2423",
+      "name": "Steel Industry",
+      "english": "the steel industry",
+      "english_short": "steel",
+      "synonyms": ["STEEL"],
+      "isa": ["INDUSTRY"],
+      "issues": ["TRADE"],
+      "stances": [
+        ["TRADE-RESTRICTIONS", "PRO", "B", "STEEL", "GROUP"],
+        ["CLEAN-AIR", "CON", "B", "STEEL", "GROUP"],
+        ["CLEAN-WATER", "CON", "B", "STEEL", "GROUP"]
+      ],
+      "norm": ["STEEL", "PRO", "C", "GROUP.2423", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2415",
+      "name": "Supporters",
+      "english": "supporters",
+      "number": "PLUR",
+      "synonyms": ["SUPPORTER"],
+      "isa": ["GROUP"],
+      "norm": ["SUPPORTERS", "PRO", "B", "GROUP.2415", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2998",
+      "name": "Teamsters",
+      "english": "the Teamsters",
+      "english_short": "Teamsters",
+      "con_english": "Teamster hoods and bosses",
+      "synonyms": ["TEAMSTERS"],
+      "isa": ["UNION"],
+      "stances": [
+        ["LABOR", "PRO", "B", "TEAMSTERS", "GROUP"]
+      ],
+      "norm": ["TEAMSTERS", "CON", "C", "GROUP.2998", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 26, 1988]
+    },
+    {
+      "symbol": "GROUP.1916",
+      "name": "Television",
+      "synonyms": ["TV"],
+      "isa": ["MEDIA"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.3063",
+      "name": "The Committee for the Survival of a Free Congress",
+      "english": "the Committee for the Survival of a Free Congress",
+      "english_short": "the CSFC",
+      "synonyms": ["CSFC"],
+      "isa": ["LOBBY"],
+      "stances": [
+        ["PRAYER", "PRO", "C", "CSFC", "GROUP"],
+        ["EL-SALVADOR", "PRO", "C", "CSFC", "GROUP"],
+        ["TAX-CUTS", "PRO", "C", "CSFC", "GROUP"],
+        ["LEGAL-SERVICES", "CON", "C", "CSFC", "GROUP"],
+        ["HOUSING", "CON", "C", "CSFC", "GROUP"],
+        ["ABORTION", "CON", "C", "CSFC", "GROUP"]
+      ],
+      "status": "Active",
+      "date_open": [5, 4, 1989]
+    },
+    {
+      "symbol": "GROUP.2418",
+      "name": "Tobacco Industry",
+      "english": "the tobacco industry",
+      "english_short": "tobacco",
+      "synonyms": ["TOBACCO"],
+      "isa": ["INDUSTRY"],
+      "stances": [
+        ["TOBACCO-PRICE-SUPPORTS", "PRO", "B", "TOBACCO", "GROUP"]
+      ],
+      "norm": ["TOBACCO", "CON", "C", "GROUP.2418", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 28, 1988]
+    },
+    {
+      "symbol": "GROUP.2578",
+      "name": "UNITA",
+      "english": "UNITA",
+      "status": "Active",
+      "date_open": [4, 16, 1989]
+    },
+    {
+      "symbol": "GROUP.3137",
+      "name": "US Congress",
+      "english": "the US Congress",
+      "english_short": "Congress",
+      "synonyms": ["CONGRESS"],
+      "isa": ["USA"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3133",
+      "name": "US Government",
+      "english": "the United States government",
+      "english_short": "the US government",
+      "synonyms": ["USA"],
+      "isa": ["GROUP"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3134",
+      "name": "US Government Agencies",
+      "synonyms": ["US-AGENCY"],
+      "isa": ["USA"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3139",
+      "name": "US House of Representatives",
+      "english": "the US House of Representatives",
+      "english_short": "the House",
+      "synonyms": ["HOUSE"],
+      "isa": ["CONGRESS"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3138",
+      "name": "US Senate",
+      "english": "the US Senate",
+      "english_short": "the Senate",
+      "synonyms": ["SENATE"],
+      "isa": ["CONGRESS"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.3132",
+      "name": "United Nations",
+      "english": "the United Nations",
+      "english_short": "the UN",
+      "synonyms": ["UN"],
+      "isa": ["FOREIGN"],
+      "status": "Active",
+      "date_open": [9, 5, 1988]
+    },
+    {
+      "symbol": "GROUP.163",
+      "name": "Veterans Groups",
+      "english": "veterans groups",
+      "english_short": "veterans",
+      "pro_english": "brave and patriotic American veterans",
+      "con_english": "the narrow selfish interests of veterans",
+      "number": "PLUR",
+      "synonyms": ["VETERAN", "VETERANS"],
+      "isa": ["LOBBY"],
+      "issues": ["VETERANS-BENEFITS", "PATRIOTISM"],
+      "stances": [
+        ["VETERANS", "PRO", "B", "VETERAN", "GROUP"],
+        ["DEFENSE", "PRO", "B", "VETERAN", "GROUP"],
+        ["CABINET-VETERANS", "PRO", "B", "VETERAN", "GROUP"]
+      ],
+      "norm": ["VETERAN", "PRO", "C", "GROUP.163", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.2999",
+      "name": "Veterans of Foreign Wars",
+      "english": "the Veterans of Foreign Wars",
+      "english_short": "the VFW",
+      "synonyms": ["VFW"],
+      "isa": ["VETERANS"],
+      "norm": ["VFW", "PRO", "C", "GROUP.2999", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 26, 1988]
+    },
+    {
+      "symbol": "GROUP.164",
+      "name": "Womens Groups",
+      "english": "women's groups",
+      "english_short": "women",
+      "pro_english": "women's legitimate aspirations for equality and respect",
+      "con_english": "radical feminists",
+      "number": "PLUR",
+      "synonyms": ["WOMEN"],
+      "isa": ["LOBBY"],
+      "issues": ["ERA", "ABORTION", "CHILD-CARE"],
+      "stances": [
+        ["ERA", "PRO", "B", "WOMEN", "GROUP"],
+        ["AFFIRMATIVE-ACTION", "PRO", "B", "WOMEN", "GROUP"],
+        ["ABORTION", "PRO", "B", "WOMEN", "GROUP"],
+        ["CHILD-CARE", "PRO", "B", "WOMEN", "GROUP"],
+        ["WOMENS-RIGHTS", "PRO", "B", "WOMEN", "GROUP"]
+      ],
+      "norm": ["WOMEN", "CON", "C", "GROUP.164", "GROUP"],
+      "status": "Active",
+      "date_open": [8, 25, 1988]
+    },
+    {
+      "symbol": "GROUP.2584",
+      "name": "World Bank",
+      "english": "the World Bank",
+      "synonyms": ["WORLD-BANK"],
+      "issues": ["THIRD-WORLD-DEBT"],
+      "status": "Active",
+      "date_open": [4, 16, 1989]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "vps": [
+    {
+      "symbol": "VP.153",
+      "status": "Active",
+      "date_open": [
+        7,
+        19,
+        1990
+      ],
+      "side": "PRO",
+      "importance": "A",
+      "type": "PERSON",
+      "index_key": "PERSON-PRO-A",
+      "phrase": "~A unwavering in ~A support of",
+      "infinitive": "be",
+      "tense": "PRESENT",
+      "pronouns": [
+        "POSS"
+      ]
+    },
+    {
+      "symbol": "VP.277",
+      "status": "Active",
+      "date_open": [
+        7,
+        19,
+        1990
+      ],
+      "side": "PRO",
+      "importance": "A",
+      "type": "PERSON",
+      "index_key": "PERSON-PRO-A",
+      "phrase": "~A ~A long-standing support of",
+      "infinitive": "stress",
+      "tense": "PRESENT",
+      "pronouns": [
+        "POSS"
+      ]
+    },
+    {
+      "symbol": "VP.55",
+      "status": "Active",
+      "date_open": [
+        7,
+        19,
+        1990
+      ],
+      "side": "PRO",
+      "importance": "C",
+      "type": "PERSON",
+      "index_key": "PERSON-PRO-C",
+      "phrase": "strongly ~A",
+      "infinitive": "support",
+      "tense": "PRESENT"
+    },
+    {
+      "symbol": "VP.64",
+      "status": "Active",
+      "date_open": [
+        7,
+        20,
+        1990
+      ],
+      "side": "PRO",
+      "importance": "C",
+      "type": "PERSON",
+      "index_key": "PERSON-PRO-C",
+      "phrase": "~A by",
+      "infinitive": "encourage",
+      "tense": "PRESENT",
+      "passive": true
+    }
+  ],
+  "source": {
+    "datafile": "lisp/votedata/vp",
+    "datafile0": "lisp/votedata/vp0",
+    "updatefile": "lisp/votedata/vp.upd",
+    "loadfile": "lisp/votedata/vp.load",
+    "load_target": "~/t/db/pol/data/vp0"
+  },
+  "compile_date": [
+    7,
+    20,
+    1990
+  ],
+  "counts": {
+    "base": 3,
+    "base0": 3,
+    "final": 4
+  }
+}

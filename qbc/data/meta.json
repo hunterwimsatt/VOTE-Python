@@ -1,0 +1,8 @@
+{
+  "source": "lisp/qbc/data",
+  "counts": {
+    "quantity": 42,
+    "option": 6,
+    "agent": 8
+  }
+}

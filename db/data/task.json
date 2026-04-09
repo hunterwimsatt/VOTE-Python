@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "description": "System tasks and diagnostic test database."
+  },
+  "tasks": [
+    {
+      "symbol": "TASK138",
+      "subject": "test 5",
+      "status": "Active",
+      "date_open": [10, 20, 1993],
+      "date_due": [5, 5, 1955]
+    },
+    {
+      "symbol": "TASK238",
+      "subject": "test 1",
+      "status": "Active",
+      "date_open": [10, 13, 1993],
+      "date_due": [5, 5, 1955]
+    },
+    {
+      "symbol": "TASK239",
+      "subject": "test 2",
+      "status": "Active",
+      "date_open": [10, 13, 1993],
+      "date_due": [6, 6, 1966]
+    }
+  ]
+}

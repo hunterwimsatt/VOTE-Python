@@ -1,0 +1,274 @@
+{
+  "districts": [
+    {
+      "symbol": "AL-1",
+      "status": "Active",
+      "date_open": [
+        8,
+        31,
+        1988
+      ],
+      "state": "AL",
+      "number": "1",
+      "name": "AL-1",
+      "synonyms": [
+        "MOBILE"
+      ],
+      "incumbent": "H.L. (Sonny) Callahan",
+      "party": "R"
+    },
+    {
+      "symbol": "AL-2",
+      "status": "Active",
+      "date_open": [
+        8,
+        31,
+        1988
+      ],
+      "state": "AL",
+      "number": "2",
+      "name": "AL-2",
+      "synonyms": [
+        "MONTGOMERY",
+        "DOTHAN"
+      ],
+      "incumbent": "William L. Dickinson",
+      "party": "R"
+    },
+    {
+      "symbol": "AL-3",
+      "status": "Active",
+      "date_open": [
+        8,
+        31,
+        1988
+      ],
+      "state": "AL",
+      "number": "3",
+      "name": "AL-3",
+      "synonyms": [
+        "ANNISTON",
+        "AUBURN"
+      ],
+      "incumbent": "Bill Nichols",
+      "party": "D"
+    },
+    {
+      "symbol": "AL-4",
+      "status": "Active",
+      "date_open": [
+        8,
+        31,
+        1988
+      ],
+      "state": "AL",
+      "number": "4",
+      "name": "AL-4",
+      "synonyms": [
+        "GADSDEN"
+      ],
+      "incumbent": "Tom Bevill",
+      "party": "D"
+    },
+    {
+      "symbol": "AL-5",
+      "status": "Active",
+      "date_open": [
+        8,
+        31,
+        1988
+      ],
+      "state": "AL",
+      "number": "5",
+      "name": "AL-5",
+      "synonyms": [
+        "HUNTSVILLE"
+      ],
+      "incumbent": "Ronnie G. Flippo",
+      "party": "D",
+      "issues": [
+        "PUBLIC-WORKS"
+      ]
+    },
+    {
+      "symbol": "AL-6",
+      "status": "Active",
+      "date_open": [
+        8,
+        31,
+        1988
+      ],
+      "state": "AL",
+      "number": "6",
+      "name": "AL-6",
+      "synonyms": [
+        "BIRMINGHAM"
+      ],
+      "incumbent": "Ben Erdreich",
+      "party": "D",
+      "groups": [
+        "BLACKS"
+      ]
+    },
+    {
+      "symbol": "AL-7",
+      "status": "Active",
+      "date_open": [
+        8,
+        31,
+        1988
+      ],
+      "state": "AL",
+      "number": "7",
+      "name": "AL-7",
+      "synonyms": [
+        "SELMA"
+      ],
+      "incumbent": "Claude Harris, Jr.",
+      "party": "D",
+      "groups": [
+        "BLACKS"
+      ]
+    },
+    {
+      "symbol": "CT-1",
+      "status": "Active",
+      "date_open": [
+        9,
+        22,
+        1988
+      ],
+      "state": "CT",
+      "number": "1",
+      "name": "CT-1",
+      "synonyms": [
+        "HARTFORD"
+      ],
+      "incumbent": "Barbara Kennelly",
+      "party": "D",
+      "groups": [
+        "INSURANCE",
+        "UNITED-TECHNOLOGIES",
+        "BLACKS",
+        "HISPANICS",
+        "BANKING"
+      ]
+    },
+    {
+      "symbol": "CT-2",
+      "status": "Active",
+      "date_open": [
+        9,
+        22,
+        1988
+      ],
+      "state": "CT",
+      "number": "2",
+      "name": "CT-2",
+      "synonyms": [
+        "NEW-LONDON"
+      ],
+      "incumbent": "Samuel Gejdenson",
+      "party": "D",
+      "groups": [
+        "GENERAL-DYNAMICS"
+      ]
+    },
+    {
+      "symbol": "CT-3",
+      "status": "Active",
+      "date_open": [
+        9,
+        22,
+        1988
+      ],
+      "state": "CT",
+      "number": "3",
+      "name": "CT-3",
+      "synonyms": [
+        "NEW-HAVEN"
+      ],
+      "incumbent": "Bruce Morrison",
+      "party": "D",
+      "groups": [
+        "BLACKS",
+        "CATHOLICS"
+      ]
+    },
+    {
+      "symbol": "CT-4",
+      "status": "Active",
+      "date_open": [
+        9,
+        22,
+        1988
+      ],
+      "state": "CT",
+      "number": "4",
+      "name": "CT-4",
+      "synonyms": [
+        "STAMFORD"
+      ],
+      "incumbent": "Christopher Shays",
+      "party": "R"
+    },
+    {
+      "symbol": "CT-5",
+      "status": "Active",
+      "date_open": [
+        9,
+        22,
+        1988
+      ],
+      "state": "CT",
+      "number": "5",
+      "name": "CT-5",
+      "synonyms": [
+        "WATERBURY"
+      ],
+      "incumbent": "John Rowland",
+      "party": "R",
+      "groups": [
+        "UNION-CARBIDE"
+      ]
+    },
+    {
+      "symbol": "CT-6",
+      "status": "Active",
+      "date_open": [
+        3,
+        24,
+        1989
+      ],
+      "state": "CT",
+      "number": "6",
+      "name": "CT-6",
+      "synonyms": [
+        "LITCHFIELD",
+        "ENFIELD"
+      ],
+      "incumbent": "Nancy Johnson",
+      "party": "R",
+      "groups": [
+        "UNITED-TECHNOLOGIES"
+      ]
+    }
+  ],
+  "source": {
+    "datafile": "lisp/votedata/district",
+    "datafile0": "lisp/votedata/district0",
+    "updatefile": "lisp/votedata/district.upd",
+    "loadfile": "lisp/votedata/district.load",
+    "load_target": "~/t/db/pol/data/district0"
+  },
+  "compile_date": [
+    11,
+    16,
+    1989
+  ],
+  "counts": {
+    "base": 13,
+    "base0": 13,
+    "final": 13
+  }
+}

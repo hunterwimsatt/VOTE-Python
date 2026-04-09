@@ -1,0 +1,182 @@
+{
+  "option": [
+    {
+      "symbol": "OPTION1652",
+      "kind": "option",
+      "name": "Pasta",
+      "importance": "C",
+      "data": [
+        {
+          "issue": "CALORIES",
+          "value": 500,
+          "source": "OPTION1636",
+          "source_db": "OPTION"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "OPTION1620",
+      "kind": "option",
+      "name": "Salad",
+      "importance": "C",
+      "data": [
+        {
+          "issue": "CALORIES",
+          "value": 100,
+          "source": "OPTION1604",
+          "source_db": "OPTION"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "OPTION1706",
+      "kind": "option",
+      "name": "bank1",
+      "importance": "C",
+      "data": [
+        {
+          "issue": "ROA",
+          "value": 1.5,
+          "source": "OPTION1690",
+          "source_db": "OPTION"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "OPTION1738",
+      "kind": "option",
+      "name": "bank2",
+      "importance": "C",
+      "data": [
+        {
+          "issue": "ROA",
+          "value": 0.4,
+          "source": "OPTION1722",
+          "source_db": "OPTION"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "OPTION118",
+      "kind": "option",
+      "name": "credit1",
+      "data": [
+        {
+          "issue": "ASSETS",
+          "value": 100,
+          "source": "OPTION117",
+          "source_db": "OPTION"
+        },
+        {
+          "issue": "CASH-POSITION",
+          "value": 100,
+          "source": "OPTION117",
+          "source_db": "OPTION"
+        },
+        {
+          "issue": "DEBT/EQUITY",
+          "value": 1,
+          "source": "OPTION117",
+          "source_db": "OPTION"
+        },
+        {
+          "issue": "PROFITS-GROWTH-RATE",
+          "value": 1,
+          "source": "OPTION117",
+          "source_db": "OPTION"
+        },
+        {
+          "issue": "SHORT-TERM-DEBT",
+          "value": 100,
+          "source": "OPTION117",
+          "source_db": "OPTION"
+        },
+        {
+          "issue": "LONG-TERM-DEBT",
+          "value": 100,
+          "source": "OPTION117",
+          "source_db": "OPTION"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        6,
+        1,
+        1996
+      ]
+    },
+    {
+      "symbol": "OPTION126",
+      "kind": "option",
+      "name": "credit2",
+      "data": [
+        {
+          "issue": "ASSETS",
+          "value": 200,
+          "source": "OPTION125",
+          "source_db": "OPTION"
+        },
+        {
+          "issue": "CASH-POSITION",
+          "value": 200,
+          "source": "OPTION125",
+          "source_db": "OPTION"
+        },
+        {
+          "issue": "DEBT/EQUITY",
+          "value": 1,
+          "source": "OPTION125",
+          "source_db": "OPTION"
+        },
+        {
+          "issue": "PROFITS-GROWTH-RATE",
+          "value": 2,
+          "source": "OPTION125",
+          "source_db": "OPTION"
+        },
+        {
+          "issue": "SHORT-TERM-DEBT",
+          "value": 200,
+          "source": "OPTION125",
+          "source_db": "OPTION"
+        },
+        {
+          "issue": "LONG-TERM-DEBT",
+          "value": 200,
+          "source": "OPTION125",
+          "source_db": "OPTION"
+        }
+      ],
+      "status": "Active",
+      "date_open": [
+        6,
+        1,
+        1996
+      ]
+    }
+  ]
+}

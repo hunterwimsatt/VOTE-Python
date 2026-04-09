@@ -1,0 +1,35 @@
+{
+  "source": "lisp/votedata",
+  "datasets": [
+    {
+      "dataset": "district",
+      "db_name": "DISTRICT",
+      "output": "C:\\Users\\hunte\\OneDrive\\Desktop\\AllCode\\Github\\VOTE-Python\\db\\data\\district.json",
+      "counts": {
+        "base": 13,
+        "base0": 13,
+        "final": 13
+      },
+      "compile_date": [
+        11,
+        16,
+        1989
+      ]
+    },
+    {
+      "dataset": "vp",
+      "db_name": "VP",
+      "output": "C:\\Users\\hunte\\OneDrive\\Desktop\\AllCode\\Github\\VOTE-Python\\db\\data\\vp.json",
+      "counts": {
+        "base": 3,
+        "base0": 3,
+        "final": 4
+      },
+      "compile_date": [
+        7,
+        20,
+        1990
+      ]
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "metadata": {
+    "description": "Decision strategies and explanation protocols for the VOTE system."
+  },
+  "aliases": {
+    "HC": ["HEADER", "CURRENT"],
+    "PPP": "PREAMBLE"
+  },
+  "strategies": [
+    {
+      "symbol": "STRATEGY.2683",
+      "name": "Popular decision",
+      "synonyms": ["POPULAR"],
+      "rank": "A",
+      "test": [
+        "All stances are on one side of the bill. There is either no opposition",
+        "or no support for the given measure. This vote is a clear case."
+      ],
+      "test_code": "STRAT-POPULAR",
+      "preamble": "PREAMBLE-POPULAR",
+      "protocol": "PROTOCOL-POPULAR",
+      "quotes": [
+        "I just try to vote my district.",
+        "I was sent to Washington to represent the way people back home feel.",
+        "This is what the vast majority want.",
+        "I owe it to my constiuents if they feel that strongly about it. [Delegate stance]"
+      ],
+      "example": ["VOTE", "BRUCE", "PLANT-CLOSING"],
+      "status": "Active",
+      "date_open": [4, 16, 1989],
+      "remarks": ["Vote is consistent with all constituencies."]
+    },
+    {
+      "symbol": "STRATEGY.3154",
+      "name": "Non-partisan decision",
+      "synonyms": ["NON-PARTISAN"],
+      "rank": "B",
+      "test": [
+        "The member's own beliefs are in conflict with the party position on the bill.",
+        "The most important credo stance is an A, and the member's political party",
+        "has a stance supporting the opposing side."
+      ],
+      "test_code": "STRAT-NON-PARTISAN",
+      "preamble": "PREAMBLE-NON-PARTISAN",
+      "protocol": "PROTOCOL-NON-PARTISAN",
+      "quotes": ["Sometimes party loyalty demands too much. (JFK)"],
+      "example": ["VOTE", "MORRISON", "X3"],
+      "status": "Active",
+      "date_open": [4, 16, 1989],
+      "remarks": ["Vote of conscience or credo that violates party line. Not a district vote."]
+    },
+    {
+      "symbol": "STRATEGY.1344",
+      "name": "Not constitutional",
+      "synonyms": ["NOT-CONSTITUTIONAL"],
+      "rank": "B",
+      "test": [
+        "There is a consensus opposing the measure. One issue among the",
+        "opposing stances is the Constitution."
+      ],
+      "test_code": "STRAT-NOT-CONSTITUTIONAL",
+      "preamble": "PREAMBLE-NOT-CONSTITUTIONAL",
+      "protocol": "PROTOCOL-NOT-CONSTITUTIONAL",
+      "status": "Active",
+      "date_open": [4, 24, 1989],
+      "remarks": ["Vote against a measure that would be struck down by the Supreme Court."]
+    },
+    {
+      "symbol": "STRATEGY.681",
+      "name": "Unimportant Bill",
+      "synonyms": ["UNIMPORTANT-BILL"],
+      "rank": "B",
+      "test": ["There is a consensus on the bill. The importance level of the bill is C."],
+      "test_code": "STRAT-UNIMPORTANT-BILL",
+      "preamble": "PREAMBLE-UNIMPORTANT-BILL",
+      "protocol": "PROTOCOL-UNIMPORTANT-BILL",
+      "quotes": [
+        "... some things that are close calls are not treated",
+        "as close calls because they're not important enough. I mean",
+        "its very different if there's enough riding -- either substantively",
+        "or politically -- on a vote. You might have exactly the same",
+        "tensions among the various priorities if you were to pull ",
+        "this up, but it might be about how you spend $100,000 and you",
+        "say, who cares."
+      ],
+      "status": "Active",
+      "date_open": [5, 22, 1989],
+      "remarks": ["Not much riding on this bill."]
+    },
+    {
+      "symbol": "STRATEGY.1018",
+      "name": "Simple consensus",
+      "synonyms": ["SIMPLE-CONSENSUS"],
+      "rank": "C",
+      "test": [
+        "There is a consensus of opinion on the issues. That is, all the ",
+        "most important stances fall on one side of the bill."
+      ],
+      "test_code": "STRAT-SIMPLE-CONSENSUS",
+      "preamble": "PREAMBLE-SIMPLE-CONSENSUS",
+      "protocol": "PROTOCOL-SIMPLE-CONSENSUS",
+      "status": "Active",
+      "date_open": [5, 11, 1989],
+      "remarks": ["The most important issues/groups/norms etc. concur."]
+    },
+    {
+      "symbol": "STRATEGY.1423",
+      "name": "Minimize adverse effects",
+      "synonyms": ["MINIMIZE-ADVERSE-EFFECTS"],
+      "rank": "C",
+      "test": [
+        "There is a majority opinion. The importance level of the stances",
+        "in support of the majority is greater than the importance level of",
+        "the other side."
+      ],
+      "test_code": "STRAT-MINIMIZE-ADVERSE-EFFECTS",
+      "preamble": "PREAMBLE-MINIMIZE-ADVERSE-EFFECTS",
+      "protocol": "PROTOCOL-MINIMIZE-ADVERSE-EFFECTS",
+      "quotes": ["Nothing's perfect. You have to break a few eggs to make omelets."],
+      "status": "Active",
+      "date_open": [5, 3, 1989],
+      "remarks": ["Adverse effects are less important than the benefits of the vote."]
+    },
+    {
+      "symbol": "STRATEGY.3153",
+      "name": "Partisan Decision",
+      "synonyms": ["PARTISAN"],
+      "rank": "C",
+      "test": [
+        "There is a majority opinion on the bill. The member's political opponents",
+        "favor the opposite result. The most important majority stance is less",
+        "important than the most important opposition stance. Thus, the member",
+        "is voting to deny something wanted by the opposition.",
+        "In this case, the opposition is any group with which the member has a CON relationship."
+      ],
+      "test_code": "STRAT-PARTISAN",
+      "preamble": "PREAMBLE-PARTISAN",
+      "protocol": "PROTOCOL-PARTISAN",
+      "quotes": [
+        "I could not let those rich Republicans tear this country apart.",
+        "I am not going to let those Democrats have their special interests tell me what to do."
+      ],
+      "status": "Active",
+      "date_open": [4, 16, 1989],
+      "remarks": ["Counter-planning vote against the opposing interests."]
+    },
+    {
+      "symbol": "STRATEGY.3152",
+      "name": "Best for the country",
+      "synonyms": ["BEST-FOR-THE-COUNTRY"],
+      "rank": "C",
+      "test": [
+        "There is a consensus opinion on the bill. The consensus result ",
+        "contains stances reflecting the country's broad issue agenda."
+      ],
+      "test_code": "STRAT-BEST-FOR-COUNTRY",
+      "preamble": "PREAMBLE-BEST-FOR-THE-COUNTRY",
+      "protocol": "PROTOCOL-BEST-FOR-THE-COUNTRY",
+      "quotes": ["The needs of the country, in this case, must come first."],
+      "status": "Active",
+      "date_open": [4, 16, 1989],
+      "remarks": ["Take the broad view, over parochial interests."]
+    },
+    {
+      "symbol": "STRATEGY.3283",
+      "name": "Shifting alliances",
+      "synonyms": ["SHIFTING-ALLIANCES"],
+      "rank": "C",
+      "test": [
+        "The member has no credo stance on this bill.",
+        "There are constituencies on opposite sides of the issues.",
+        "One of the constituencies is in conflict with the member on another",
+        "issue, or one of the constituencies is in agreement with the member",
+        "on another issue. Then, the member sides with the constituency that",
+        "is ideologically closer.",
+        "The member lowers the importance of the other relationship."
+      ],
+      "test_code": "STRAT-SHIFTING-ALLIANCES",
+      "preamble": "PREAMBLE-SHIFTING-ALLIANCES",
+      "protocol": "PROTOCOL-SHIFTING-ALLIANCES",
+      "quotes": [
+        "I am voting with my good friends in (). I am sorry to disappoint",
+        "my many supporters in (). They know that I have fought many fights with them."
+      ],
+      "status": "Active",
+      "date_open": [4, 16, 1989],
+      "remarks": [
+        "Conflict resolution through changing relations.",
+        "When two constituencies are in conflict, try to see if one is more",
+        "valuable or compatible than the other. If so, shift their relative",
+        "importance by either lowering one or raising the other."
+      ]
+    },
+    {
+      "symbol": "STRATEGY.1291",
+      "name": "Inconsistent constituency",
+      "synonyms": ["INCONSISTENT-CONSTITUENCY"],
+      "rank": "C",
+      "test": [
+        "The same group has positions on both sides of the same bill and there",
+        "is a consensus of opinion on one side of the bill."
+      ],
+      "test_code": "STRAT-INCONSISTENT-CONSTITUENCY",
+      "preamble": "PREAMBLE-INCONSISTENT-CONSTITUENCY",
+      "protocol": "PROTOCOL-INCONSISTENT-CONSTITUENCY",
+      "example": ["VOTE", "BIRCHER", "RETAIN-GUN-CONTROL"],
+      "status": "Active",
+      "date_open": [4, 28, 1989],
+      "remarks": [
+        "Bill has aspects that provide conflict within a given",
+        "constituency. Member can make decision on other grounds and",
+        "couch explanation in terms of favorable aspects of decision."
+      ]
+    },
+    {
+      "symbol": "STRATEGY.2588",
+      "name": "Not good enough",
+      "synonyms": ["NOT-GOOD-ENOUGH"],
+      "rank": "C",
+      "test": [
+        "There is a majority opinion in favor of the bill. However, the importance of",
+        "the most important stance favoring the bill is greater than the most ",
+        "important consequence of the bill."
+      ],
+      "test_code": "STRAT-NOT-GOOD-ENOUGH",
+      "preamble": "PREAMBLE-NOT-GOOD-ENOUGH",
+      "protocol": "PROTOCOL-NOT-GOOD-ENOUGH",
+      "quotes": [
+        "I would have voted for a stronger bill.",
+        "This measure is a fraud. It has no teeth in it."
+      ],
+      "status": "Active",
+      "date_open": [4, 16, 1989],
+      "remarks": [
+        "Bill importance is less than my own stances would call for.",
+        "For example, personal stance of A, bill importance of C."
+      ]
+    },
+    {
+      "symbol": "STRATEGY.2684",
+      "name": "Balance the books",
+      "synonyms": ["BALANCE-THE-BOOKS"],
+      "rank": "C",
+      "test": [
+        "There is a majority opinion on this bill. The member's record",
+        "has positions that fall on both sides of the bill."
+      ],
+      "test_code": "STRAT-BALANCE-THE-BOOKS",
+      "preamble": "PREAMBLE-BALANCE-THE-BOOKS",
+      "protocol": "PROTOCOL-BALANCE-THE-BOOKS",
+      "quotes": [
+        "I know you are upset with this vote, but I have always been there in the",
+        " past, and I shall be there in the future.",
+        "I will make it up to you.",
+        "(point to specific past votes)"
+      ],
+      "status": "Active",
+      "date_open": [4, 16, 1989],
+      "remarks": ["Offset current vote with past or future votes."]
+    },
+    {
+      "symbol": "STRATEGY.274",
+      "name": "Simple Majority",
+      "synonyms": ["SIMPLE-MAJORITY", "MAJORITY"],
+      "rank": "D",
+      "test": [
+        "There is a majority of opinion on one side of the bill. The greater",
+        "number of stances constitutes a majority."
+      ],
+      "test_code": "STRAT-SIMPLE-MAJORITY",
+      "preamble": "PREAMBLE-SIMPLE-MAJORITY",
+      "protocol": "PROTOCOL-SIMPLE-MAJORITY",
+      "status": "Active",
+      "date_open": [2, 15, 1990],
+      "remarks": ["More stances on one side than another."]
+    },
+    {
+      "symbol": "STRATEGY.7685",
+      "name": "Normative decision",
+      "synonyms": ["NORMATIVE"],
+      "rank": "D",
+      "test": ["The normative issue stances all fall on one side of the bill."],
+      "test_code": "STRAT-NORMATIVE",
+      "preamble": "PREAMBLE-NORMATIVE",
+      "protocol": "PROTOCOL-NORMATIVE",
+      "example": ["VOTE", "SHAYS", "X3"],
+      "status": "Active",
+      "date_open": [4, 23, 1989],
+      "remarks": ["Decision reflects normative opinion on relevant issues."]
+    },
+    {
+      "symbol": "STRATEGY.323",
+      "name": "Deeper analysis",
+      "synonyms": ["DEEPER-ANALYSIS"],
+      "rank": "E",
+      "test": [
+        "This is a meta-strategy. First expand the bill stances through ",
+        "inference, then run through the preceding decision strategies again.",
+        "If that fails, then try a deeper level of inference. Inferencing is",
+        "triggered by the level of importance of the stances. Process stops",
+        "at the D level."
+      ],
+      "test_code": "STRAT-DEEPER-ANALYSIS",
+      "status": "Active",
+      "date_open": [2, 11, 1990],
+      "remarks": ["Consider the symbolic implication of the for/agn stances of the bill."]
+    },
+    {
+      "symbol": "STRATEGY.1113",
+      "name": "No decision",
+      "synonyms": ["NO-DECISION"],
+      "rank": "F",
+      "test": [
+        "Always true. If you have gotten this far, then there is no decision",
+        "strategy that is effective for this bill."
+      ],
+      "test_code": "STRAT-NO-DECISION",
+      "protocol": "PROTOCOL-NO-DECISION",
+      "no_second_try": true,
+      "status": "Active",
+      "date_open": [8, 22, 1989],
+      "remarks": ["No previous decision was triggered."]
+    },
+    {
+      "symbol": "STRATEGY.3156",
+      "name": "Mixed constituency",
+      "synonyms": ["MIXED-CONSTITUENCY"],
+      "rank": "X",
+      "test": ["District must be divided and there should be symmetry on stances."],
+      "preamble": "PREAMBLE-MIXED-CONSTITUENCY",
+      "protocol": "PROTOCOL-MIXED-CONSTITUENCY",
+      "status": "Active",
+      "date_open": [4, 16, 1989],
+      "remarks": ["E.g., rural/urban. can justify pro-rural vote to urbans by pointing to other constituency, and vice-versa."]
+    },
+    {
+      "symbol": "STRATEGY.3155",
+      "name": "Inoculation",
+      "synonyms": ["INOCULATION"],
+      "rank": "X",
+      "test": ["Low priority stances, pro or con."],
+      "test_code": "STRAT-INOCULATION",
+      "preamble": "PREAMBLE-INOCULATION",
+      "protocol": "PROTOCOL-INOCULATION",
+      "status": "Active",
+      "date_open": [4, 16, 1989],
+      "remarks": [
+        "Decision which may prove to be unpopular later on.",
+        "Need to begin laying groundwork for defense early on."
+      ]
+    },
+    {
+      "symbol": "STRATEGY.3157",
+      "name": "It couldn't pass",
+      "synonyms": ["IT-COULD-NOT-PASS"],
+      "rank": "X",
+      "test": [
+        "Bill has far higher importance (and low likelihood of passage)",
+        "but for issue stance consistent (but stronger than) with my own.",
+        "This is the flip side of not-good-enough."
+      ],
+      "test_code": "STRAT-COULD-NOT-PASS",
+      "preamble": "PREAMBLE-IT-COULD-NOT-PASS",
+      "protocol": "PROTOCOL-IT-COULD-NOT-PASS",
+      "quotes": ["Why waste a vote on a measure that has so little chance of passing."],
+      "status": "Active",
+      "date_open": [4, 16, 1989],
+      "remarks": [
+        "Do not waste a vote on a symbolic measure. Better to",
+        "build credibility and a consensus for the future."
+      ]
+    },
+    {
+      "symbol": "STRATEGY.3284",
+      "name": "Change of heart",
+      "synonyms": ["CHANGE-OF-HEART"],
+      "rank": "X",
+      "test": ["Credo importance is less than conflicting relation importance."],
+      "test_code": "STRAT-CHANGE-OF-HEART",
+      "preamble": "PREAMBLE-CHANGE-OF-HEART",
+      "protocol": "PROTOCOL-CHANGE-OF-HEART",
+      "quotes": ["A foolish consistency is the hobgoblin of small minds."],
+      "status": "Active",
+      "date_open": [4, 16, 1989],
+      "remarks": ["Reverse a credo/vote position on the record to accomodate conflict in constituencies."]
+    }
+  ]
+}

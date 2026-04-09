@@ -1,0 +1,2174 @@
+{
+  "metadata": {
+    "description": "Database of Congressional Members, including voting records and group relations."
+  },
+  "aliases": {
+    "AR": ["APPEND", "RELATIONS"],
+    "ER": ["EDIT", "RELATIONS"],
+    "ANV": ["APPEND", "NEW-VOTES"],
+    "HL": ["HEADERS", "LAST"],
+    "HC": ["HEADERS", "CURRENT"],
+    "AC": ["APPEND", "COMMITTEES"],
+    "AV": ["APPEND", "VOTES"],
+    "SHOW": "DISPLAY"
+  },
+  "members": [
+    {
+      "symbol": "MEMBER.1032",
+      "name": "Daniel Kahikina Akaka",
+      "party": "DEM",
+      "district": "HI-2",
+      "term_start": "1976",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-APPROPRIATIONS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "--"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "AGN"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"], ["RETAIN-GUN-CONTROL", "FOR"],
+        ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "FOR"], ["AID-ANGOLA-REB", "AGN"],
+        ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "AGN"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["CHILD-CARE", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1032", "MEMBER"], ["ACLU", "PRO", "B", "MEMBER.1032", "MEMBER"],
+        ["COPE", "PRO", "B", "MEMBER.1032", "MEMBER"], ["CFA", "PRO", "B", "MEMBER.1032", "MEMBER"],
+        ["LCV", "PRO", "C", "MEMBER.1032", "MEMBER"], ["ACU", "CON", "C", "MEMBER.1032", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1032", "MEMBER"], ["NSI", "CON", "C", "MEMBER.1032", "MEMBER"],
+        ["COC", "CON", "C", "MEMBER.1032", "MEMBER"], ["CEI", "CON", "C", "MEMBER.1032", "MEMBER"],
+        ["AGRICULTURE", "PRO", "B", "MEMBER.1032", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.1032", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1032", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1032", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1063",
+      "name": "Les AuCoin",
+      "english_short": "AuCoin",
+      "party": "DEM",
+      "district": "OR-1",
+      "term_start": "1974",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-APPROPRIATIONS"],
+      "credo": [
+        ["MX", "CON", "B", "MEMBER.1063", "MEMBER"], ["NUCLEAR-FREEZE", "PRO", "B", "MEMBER.1063", "MEMBER"],
+        ["SPENDING", "CON", "B", "MEMBER.1063", "MEMBER"], ["ENVIRONMENT", "PRO", "B", "MEMBER.1063", "MEMBER"]
+      ],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "AGN"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "--"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "FOR"],
+        ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"], ["RETAIN-GUN-CONTROL", "AGN"],
+        ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "FOR"], ["AID-ANGOLA-REB", "AGN"],
+        ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"], ["CAP-GAINS-CUT", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1063", "MEMBER"], ["ACLU", "PRO", "B", "MEMBER.1063", "MEMBER"],
+        ["COPE", "PRO", "C", "MEMBER.1063", "MEMBER"], ["CFA", "PRO", "C", "MEMBER.1063", "MEMBER"],
+        ["LCV", "PRO", "B", "MEMBER.1063", "MEMBER"], ["ACU", "CON", "C", "MEMBER.1063", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1063", "MEMBER"], ["NSI", "CON", "C", "MEMBER.1063", "MEMBER"],
+        ["COC", "PRO", "C", "MEMBER.1063", "MEMBER"], ["ACA", "CON", "C", "MEMBER.1063", "MEMBER"],
+        ["CSFC", "CON", "C", "MEMBER.1063", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.1063", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1063", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1063", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1031",
+      "name": "Druie Douglas Barnard",
+      "party": "DEM",
+      "district": "GA-10",
+      "term_start": "1976",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-BANKING"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "AGN"], ["RETAIN-GUN-CONTROL", "AGN"],
+        ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "AGN"], ["AID-ANGOLA-REB", "FOR"],
+        ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "AGN"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "AGN"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"],
+        ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "C", "MEMBER.1031", "MEMBER"], ["ACLU", "CON", "B", "MEMBER.1031", "MEMBER"],
+        ["COPE", "CON", "C", "MEMBER.1031", "MEMBER"], ["CFA", "CON", "C", "MEMBER.1031", "MEMBER"],
+        ["LCV", "CON", "C", "MEMBER.1031", "MEMBER"], ["ACU", "PRO", "C", "MEMBER.1031", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1031", "MEMBER"], ["NSI", "PRO", "B", "MEMBER.1031", "MEMBER"],
+        ["COC", "PRO", "C", "MEMBER.1031", "MEMBER"], ["CEI", "CON", "C", "MEMBER.1031", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1031", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1030",
+      "name": "Charles Edward Bennett",
+      "party": "DEM",
+      "district": "FL-3",
+      "term_start": "1948",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-ARMED-SERVICES", "HOUSE-MERCHANT-MARINE"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "AGN"], ["CAP-GAINS-CUT", "FOR"],
+        ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"],
+        ["BAN-POLYGRAPH", "AGN"], ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "AGN"],
+        ["LIMIT-SDI", "FOR"], ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"],
+        ["IMMIG-REFORM", "FOR"], ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"],
+        ["BAR-IMM-AMNESTY", "FOR"], ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "AGN"],
+        ["PASS-IMM-REFORM", "FOR"], ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"],
+        ["INCR-AID-TO-EL-SAL", "FOR"], ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CHILD-CARE", "FOR"],
+        ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "C", "MEMBER.1030", "MEMBER"], ["COPE", "PRO", "C", "MEMBER.1030", "MEMBER"],
+        ["LCV", "PRO", "C", "MEMBER.1030", "MEMBER"], ["ACU", "CON", "C", "MEMBER.1030", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1030", "MEMBER"], ["CEI", "CON", "C", "MEMBER.1030", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1030", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1030", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1040",
+      "name": "Corinne Claiborne Lindy Boggs",
+      "gender": "FEMALE",
+      "party": "DEM",
+      "district": "LA-2",
+      "term_start": "1973",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-APPROPRIATIONS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "FOR"],
+        ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"],
+        ["BAN-POLYGRAPH", "FOR"], ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"],
+        ["LIMIT-SDI", "FOR"], ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"],
+        ["IMMIG-REFORM", "AGN"], ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"],
+        ["BAR-IMM-AMNESTY", "AGN"], ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"],
+        ["PASS-IMM-REFORM", "FOR"], ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"],
+        ["INCR-AID-TO-EL-SAL", "--"], ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1040", "MEMBER"], ["COPE", "PRO", "B", "MEMBER.1040", "MEMBER"],
+        ["CFA", "PRO", "B", "MEMBER.1040", "MEMBER"], ["LCV", "PRO", "B", "MEMBER.1040", "MEMBER"],
+        ["ACU", "CON", "C", "MEMBER.1040", "MEMBER"], ["NTU", "CON", "C", "MEMBER.1040", "MEMBER"],
+        ["NSI", "CON", "C", "MEMBER.1040", "MEMBER"], ["COC", "CON", "C", "MEMBER.1040", "MEMBER"],
+        ["CEI", "CON", "B", "MEMBER.1040", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.1040", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1040", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1040", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1042",
+      "name": "Beverly Butcher Byron",
+      "gender": "FEMALE",
+      "party": "DEM",
+      "district": "MD-6",
+      "term_start": "1978",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-ARMED-SERVICES", "HOUSE-INTERIOR", "HOUSE-AGING"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "AGN"],
+        ["LMT-CLN-WATER-ACT", "FOR"], ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"],
+        ["BAN-POLYGRAPH", "FOR"], ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "FOR"],
+        ["LIMIT-SDI", "FOR"], ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"],
+        ["IMMIG-REFORM", "FOR"], ["CAP-TAX-CUT", "AGN"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"],
+        ["BAR-IMM-AMNESTY", "FOR"], ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"],
+        ["PASS-IMM-REFORM", "FOR"], ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"],
+        ["INCR-AID-TO-EL-SAL", "FOR"], ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CHILD-CARE", "FOR"],
+        ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "C", "MEMBER.1042", "MEMBER"], ["ACLU", "CON", "C", "MEMBER.1042", "MEMBER"],
+        ["COPE", "PRO", "C", "MEMBER.1042", "MEMBER"], ["ACU", "PRO", "B", "MEMBER.1042", "MEMBER"],
+        ["NSI", "PRO", "A", "MEMBER.1042", "MEMBER"], ["COC", "PRO", "C", "MEMBER.1042", "MEMBER"],
+        ["CEI", "PRO", "C", "MEMBER.1042", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.1042", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1042", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1042", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1029",
+      "name": "Thomas R. Carper",
+      "party": "DEM",
+      "district": "DE-AL",
+      "term_start": "1982",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-BANKING", "HOUSE-MERCHANT-MARINE"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "FOR"],
+        ["LMT-CLN-WATER-ACT", "FOR"], ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"],
+        ["BAN-POLYGRAPH", "FOR"], ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"],
+        ["LIMIT-SDI", "FOR"], ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"],
+        ["IMMIG-REFORM", "FOR"], ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"],
+        ["BAR-IMM-AMNESTY", "AGN"], ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"],
+        ["PASS-IMM-REFORM", "FOR"], ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"],
+        ["INCR-AID-TO-EL-SAL", "AGN"], ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CHILD-CARE", "FOR"],
+        ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "C", "MEMBER.1029", "MEMBER"], ["COPE", "PRO", "C", "MEMBER.1029", "MEMBER"],
+        ["ACU", "CON", "C", "MEMBER.1029", "MEMBER"], ["NTU", "PRO", "C", "MEMBER.1029", "MEMBER"],
+        ["NSI", "CON", "C", "MEMBER.1029", "MEMBER"], ["COC", "PRO", "C", "MEMBER.1029", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1029", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1029", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1029", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1047",
+      "name": "William Lacy Clay",
+      "party": "DEM",
+      "district": "MO-1",
+      "term_start": "1968",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-EDUCATION", "HOUSE-ADMINISTRATION"],
+      "issues": ["LIBERAL"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "FOR"],
+        ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"],
+        ["BAN-POLYGRAPH", "FOR"], ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"],
+        ["LIMIT-SDI", "--"], ["AID-ANGOLA-REB", "--"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "FOR"],
+        ["IMMIG-REFORM", "FOR"], ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"],
+        ["BAR-IMM-AMNESTY", "AGN"], ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"],
+        ["PASS-IMM-REFORM", "AGN"], ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"],
+        ["INCR-AID-TO-EL-SAL", "AGN"], ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CHILD-CARE", "AGN"],
+        ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["BLACKS", "PRO", "B", "MEMBER.1047", "MEMBER"], ["ADA", "PRO", "A", "MEMBER.1047", "MEMBER"],
+        ["ACLU", "PRO", "A", "MEMBER.1047", "MEMBER"], ["COPE", "PRO", "A", "MEMBER.1047", "MEMBER"],
+        ["CFA", "PRO", "B", "MEMBER.1047", "MEMBER"], ["LCV", "PRO", "A", "MEMBER.1047", "MEMBER"],
+        ["ACU", "CON", "B", "MEMBER.1047", "MEMBER"], ["NTU", "CON", "C", "MEMBER.1047", "MEMBER"],
+        ["NSI", "CON", "A", "MEMBER.1047", "MEMBER"], ["COC", "CON", "B", "MEMBER.1047", "MEMBER"],
+        ["CEI", "CON", "A", "MEMBER.1047", "MEMBER"], ["LABOR", "PRO", "A", "MEMBER.1047", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1047", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1047", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1047", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1043",
+      "name": "Silvio Ottavio Conte",
+      "party": "REP",
+      "district": "MA-1",
+      "term_start": "1958",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-APPROPRIATIONS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "AGN"],
+        ["LMT-CLN-WATER-ACT", "FOR"], ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "AGN"],
+        ["BAN-POLYGRAPH", "FOR"], ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"],
+        ["LIMIT-SDI", "FOR"], ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"],
+        ["IMMIG-REFORM", "FOR"], ["CAP-TAX-CUT", "AGN"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"],
+        ["BAR-IMM-AMNESTY", "AGN"], ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"],
+        ["PASS-IMM-REFORM", "FOR"], ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"],
+        ["INCR-AID-TO-EL-SAL", "AGN"], ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1043", "MEMBER"], ["ACLU", "PRO", "C", "MEMBER.1043", "MEMBER"],
+        ["COPE", "PRO", "C", "MEMBER.1043", "MEMBER"], ["CFA", "PRO", "A", "MEMBER.1043", "MEMBER"],
+        ["ACU", "CON", "C", "MEMBER.1043", "MEMBER"], ["NTU", "CON", "C", "MEMBER.1043", "MEMBER"],
+        ["NSI", "CON", "A", "MEMBER.1043", "MEMBER"], ["COC", "CON", "C", "MEMBER.1043", "MEMBER"],
+        ["CEI", "CON", "C", "MEMBER.1043", "MEMBER"], ["DEMOCRATS", "CON", "C", "MEMBER.1043", "MEMBER"],
+        ["REPUBLICANS", "PRO", "C", "MEMBER.1043", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1043", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.641",
+      "name": "James A. Courter",
+      "party": "REP",
+      "district": "NJ-12",
+      "term_start": "1978",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [11, 3, 1989],
+      "committees": ["HOUSE-ARMED-SERVICES", "HOUSE-AGING"],
+      "votes": [
+        ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "AGN"],
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "--"], ["LIMIT-IMPORTS", "AGN"], ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "CON", "B", "MEMBER.641", "MEMBER"], ["ACLU", "CON", "B", "MEMBER.641", "MEMBER"],
+        ["COPE", "CON", "B", "MEMBER.641", "MEMBER"], ["LCV", "PRO", "C", "MEMBER.641", "MEMBER"],
+        ["ACU", "PRO", "B", "MEMBER.641", "MEMBER"], ["NTU", "CON", "C", "MEMBER.641", "MEMBER"],
+        ["NSI", "PRO", "A", "MEMBER.641", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.641", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1033",
+      "name": "Larry E. Craig",
+      "party": "REP",
+      "district": "ID-1",
+      "term_start": "1980",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-INTERIOR", "HOUSE-PUBLIC-WORKS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "FOR"], ["LIMIT-IMPORTS", "AGN"], ["CAP-GAINS-CUT", "AGN"],
+        ["CAP-TAX-CUT", "AGN"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"],
+        ["BAR-IMM-AMNESTY", "FOR"], ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "AGN"],
+        ["PASS-IMM-REFORM", "AGN"], ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"],
+        ["INCR-AID-TO-EL-SAL", "FOR"], ["SUPP-NUCLEAR-FREEZE", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "AGN"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "CON", "B", "MEMBER.1033", "MEMBER"], ["ACLU", "CON", "B", "MEMBER.1033", "MEMBER"],
+        ["COPE", "CON", "B", "MEMBER.1033", "MEMBER"], ["CFA", "CON", "C", "MEMBER.1033", "MEMBER"],
+        ["LCV", "CON", "C", "MEMBER.1033", "MEMBER"], ["ACU", "PRO", "B", "MEMBER.1033", "MEMBER"],
+        ["NSI", "PRO", "A", "MEMBER.1033", "MEMBER"], ["COC", "PRO", "A", "MEMBER.1033", "MEMBER"],
+        ["CEI", "PRO", "B", "MEMBER.1033", "MEMBER"], ["DEMOCRATS", "CON", "C", "MEMBER.1033", "MEMBER"],
+        ["REPUBLICANS", "PRO", "C", "MEMBER.1033", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1023",
+      "name": "William Louis Dickinson",
+      "party": "REP",
+      "district": "AL-2",
+      "term_start": "1964",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-ARMED-SERVICES", "HOUSE-ADMINISTRATION"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "FOR"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "AGN"],
+        ["CAP-TAX-CUT", "AGN"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"],
+        ["BAR-IMM-AMNESTY", "FOR"], ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "AGN"],
+        ["PASS-IMM-REFORM", "AGN"], ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"],
+        ["INCR-AID-TO-EL-SAL", "FOR"], ["SUPP-NUCLEAR-FREEZE", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "AGN"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "B", "MEMBER.1023", "MEMBER"], ["ACLU", "CON", "C", "MEMBER.1023", "MEMBER"],
+        ["COPE", "CON", "B", "MEMBER.1023", "MEMBER"], ["CFA", "CON", "B", "MEMBER.1023", "MEMBER"],
+        ["LCV", "CON", "B", "MEMBER.1023", "MEMBER"], ["ACU", "PRO", "B", "MEMBER.1023", "MEMBER"],
+        ["NTU", "PRO", "C", "MEMBER.1023", "MEMBER"], ["NSI", "PRO", "A", "MEMBER.1023", "MEMBER"],
+        ["COC", "PRO", "B", "MEMBER.1023", "MEMBER"], ["CEI", "PRO", "C", "MEMBER.1023", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.1023", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.1023", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1044",
+      "name": "John D. Dingell",
+      "party": "DEM",
+      "district": "MI-16",
+      "term_start": "1955",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-ENERGY"],
+      "groups": ["AUTOMOBILE"],
+      "credo": [
+        ["GUN-CONTROL", "CON", "B", "MEMBER.1044", "MEMBER"], ["ENVIRONMENT", "PRO", "B", "MEMBER.1044", "MEMBER"],
+        ["DEREGULATION", "PRO", "C", "MEMBER.1044", "MEMBER"], ["CLEAN-AIR", "CON", "B", "MEMBER.1044", "MEMBER"]
+      ],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "FOR"],
+        ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "--"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "AGN"],
+        ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"], ["RETAIN-GUN-CONTROL", "AGN"],
+        ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"], ["AID-ANGOLA-REB", "AGN"],
+        ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"], ["CHILD-CARE", "FOR"],
+        ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["AUTO", "PRO", "A", "MEMBER.1044", "MEMBER"], ["ADA", "PRO", "B", "MEMBER.1044", "MEMBER"],
+        ["COPE", "PRO", "A", "MEMBER.1044", "MEMBER"], ["LCV", "PRO", "C", "MEMBER.1044", "MEMBER"],
+        ["ACU", "CON", "C", "MEMBER.1044", "MEMBER"], ["NTU", "CON", "C", "MEMBER.1044", "MEMBER"],
+        ["NSI", "CON", "B", "MEMBER.1044", "MEMBER"], ["COC", "CON", "B", "MEMBER.1044", "MEMBER"],
+        ["CEI", "CON", "B", "MEMBER.1044", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.1044", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1044", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1044", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1059",
+      "name": "Byron Leslie Dorgan",
+      "party": "DEM",
+      "district": "ND-AL",
+      "term_start": "1980",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-WAYS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "AGN"], ["CAP-GAINS-CUT", "FOR"],
+        ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"],
+        ["BAR-IMM-AMNESTY", "AGN"], ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"],
+        ["PASS-IMM-REFORM", "FOR"], ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"],
+        ["INCR-AID-TO-EL-SAL", "AGN"], ["SUPP-NUCLEAR-FREEZE", "FOR"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1059", "MEMBER"], ["ACLU", "PRO", "B", "MEMBER.1059", "MEMBER"],
+        ["COPE", "PRO", "B", "MEMBER.1059", "MEMBER"], ["ACU", "CON", "B", "MEMBER.1059", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1059", "MEMBER"], ["NSI", "CON", "A", "MEMBER.1059", "MEMBER"],
+        ["COC", "CON", "C", "MEMBER.1059", "MEMBER"], ["CEI", "CON", "C", "MEMBER.1059", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1059", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1059", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1059", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1062",
+      "name": "Glenn English",
+      "party": "DEM",
+      "district": "OK-6",
+      "term_start": "1974",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-AGRICULTURE", "HOUSE-GOVERNMENT-OPERATIONS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "AGN"], ["CAP-GAINS-CUT", "AGN"],
+        ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"], ["RPL-TOBAC-SUB", "AGN"],
+        ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"], ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"],
+        ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"], ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "AGN"],
+        ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "AGN"], ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "FOR"],
+        ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "C", "MEMBER.1062", "MEMBER"], ["ACLU", "CON", "C", "MEMBER.1062", "MEMBER"],
+        ["COPE", "CON", "C", "MEMBER.1062", "MEMBER"], ["CFA", "CON", "C", "MEMBER.1062", "MEMBER"],
+        ["LCV", "CON", "C", "MEMBER.1062", "MEMBER"], ["ACU", "PRO", "C", "MEMBER.1062", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1062", "MEMBER"], ["NSI", "PRO", "A", "MEMBER.1062", "MEMBER"],
+        ["COC", "PRO", "B", "MEMBER.1062", "MEMBER"], ["CEI", "CON", "C", "MEMBER.1062", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1062", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1062", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1062", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.639",
+      "name": "James J. Florio",
+      "party": "DEM",
+      "district": "NJ-1",
+      "term_start": "1974",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [11, 3, 1989],
+      "committees": ["HOUSE-ENERGY", "HOUSE-VETERANS", "HOUSE-AGING"],
+      "issues": ["SUPERFUND"],
+      "credo": [
+        ["TOXIC-WASTE", "PRO", "A", "MEMBER.639", "MEMBER"], ["ABORTION", "PRO", "C", "MEMBER.639", "MEMBER"]
+      ],
+      "votes": [
+        ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CHILD-CARE", "--"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.639", "MEMBER"], ["ACLU", "PRO", "C", "MEMBER.639", "MEMBER"],
+        ["COPE", "PRO", "A", "MEMBER.639", "MEMBER"], ["CFA", "PRO", "A", "MEMBER.639", "MEMBER"],
+        ["LCV", "PRO", "B", "MEMBER.639", "MEMBER"], ["ACU", "CON", "A", "MEMBER.639", "MEMBER"],
+        ["NTU", "CON", "B", "MEMBER.639", "MEMBER"], ["NSI", "CON", "A", "MEMBER.639", "MEMBER"],
+        ["COC", "CON", "B", "MEMBER.639", "MEMBER"], ["CEI", "CON", "B", "MEMBER.639", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.639", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1178",
+      "name": "Thomas S. Foley",
+      "party": "DEM",
+      "district": "WA-5",
+      "term_start": "1964",
+      "status": "Active",
+      "date_open": [8, 21, 1989],
+      "committees": ["SPEAKER"],
+      "votes": [
+        ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "--"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "FOR"], ["LIMIT-IMPORTS", "AGN"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CHILD-CARE", "--"], ["FLAG-BURNING", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1178", "MEMBER"], ["ACLU", "PRO", "B", "MEMBER.1178", "MEMBER"],
+        ["ACU", "CON", "C", "MEMBER.1178", "MEMBER"], ["NTU", "CON", "C", "MEMBER.1178", "MEMBER"],
+        ["NSI", "CON", "C", "MEMBER.1178", "MEMBER"], ["COC", "CON", "C", "MEMBER.1178", "MEMBER"],
+        ["CEI", "CON", "C", "MEMBER.1178", "MEMBER"], ["DEMOCRATS", "PRO", "B", "MEMBER.1178", "MEMBER"],
+        ["REPUBLICANS", "CON", "B", "MEMBER.1178", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1178", "MEMBER"],
+        ["NRA", "PRO", "A", "MEMBER.1178", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1045",
+      "name": "Bill Frenzel",
+      "party": "REP",
+      "district": "MN-3",
+      "term_start": "1970",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-BUDGET", "HOUSE-ADMINISTRATION", "HOUSE-WAYS"],
+      "issues": ["TRADE"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "AGN"], ["CAP-GAINS-CUT", "AGN"],
+        ["CAP-TAX-CUT", "AGN"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"],
+        ["BAR-IMM-AMNESTY", "FOR"], ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"],
+        ["PASS-IMM-REFORM", "FOR"], ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"],
+        ["INCR-AID-TO-EL-SAL", "FOR"], ["SUPP-NUCLEAR-FREEZE", "FOR"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "CON", "C", "MEMBER.1045", "MEMBER"], ["ACLU", "CON", "C", "MEMBER.1045", "MEMBER"],
+        ["COPE", "CON", "B", "MEMBER.1045", "MEMBER"], ["CFA", "CON", "B", "MEMBER.1045", "MEMBER"],
+        ["LCV", "CON", "C", "MEMBER.1045", "MEMBER"], ["NTU", "PRO", "B", "MEMBER.1045", "MEMBER"],
+        ["NSI", "PRO", "B", "MEMBER.1045", "MEMBER"], ["COC", "PRO", "A", "MEMBER.1045", "MEMBER"],
+        ["CEI", "PRO", "B", "MEMBER.1045", "MEMBER"], ["DEMOCRATS", "CON", "C", "MEMBER.1045", "MEMBER"],
+        ["REPUBLICANS", "PRO", "C", "MEMBER.1045", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.897",
+      "name": "Samuel Gejdenson",
+      "party": "DEM",
+      "district": "CT-2",
+      "term_start": "1980",
+      "status": "Active",
+      "date_open": [9, 21, 1988],
+      "committees": ["HOUSE-FOREIGN", "HOUSE-ADMINISTRATION", "HOUSE-INTERIOR"],
+      "groups": ["ADA", "ACLU", "CFA"],
+      "credo": [
+        ["DEATH-PENALTY", "CON", "B", "MEMBER.897", "MEMBER"], ["TRIDENT-II-MISSILE", "CON", "C", "MEMBER.897", "MEMBER"],
+        ["STEALTH", "PRO", "C", "MEMBER.897", "MEMBER"], ["B1", "CON", "C", "MEMBER.897", "MEMBER"],
+        ["HOUSING", "PRO", "C", "MEMBER.897", "MEMBER"], ["EDUCATION", "PRO", "C", "MEMBER.897", "MEMBER"],
+        ["HEALTH-CARE", "PRO", "C", "MEMBER.897", "MEMBER"]
+      ],
+      "votes": [
+        ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["PLANT-CLOSING", "FOR"], ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"],
+        ["BAR-IMM-AMNESTY", "AGN"], ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"],
+        ["PASS-IMM-REFORM", "AGN"], ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"],
+        ["INCR-AID-TO-EL-SAL", "AGN"], ["SUPP-NUCLEAR-FREEZE", "FOR"], ["DEFENSE-AUTHORIZATION", "FOR"],
+        ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"], ["REFLAGGING-SHIPS", "FOR"],
+        ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"], ["HOME-HEALTH-CARE", "FOR"],
+        ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["CHILD-CARE", "FOR"],
+        ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["LABOR", "PRO", "B", "MEMBER.897", "MEMBER"], ["CFA", "PRO", "B", "MEMBER.897", "MEMBER"],
+        ["ACU", "CON", "B", "MEMBER.897", "MEMBER"], ["NSI", "CON", "B", "MEMBER.897", "MEMBER"],
+        ["ADA", "PRO", "B", "MEMBER.897", "MEMBER"], ["ACLU", "PRO", "B", "MEMBER.897", "MEMBER"],
+        ["COPE", "PRO", "B", "MEMBER.897", "MEMBER"], ["LCV", "PRO", "B", "MEMBER.897", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.897", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.897", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.897", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.455",
+      "name": "Richard A. Gephardt",
+      "party": "DEM",
+      "district": "MO-3",
+      "term_start": "1976",
+      "status": "Active",
+      "date_open": [5, 29, 1990],
+      "committees": ["MAJORITY-LEADER"],
+      "issues": ["TRADE", "FARM", "TAX-REFORM"],
+      "credo": [
+        ["TAX-REFORM", "PRO", "B", "MEMBER.455", "MEMBER"], ["TRADE", "PRO", "B", "MEMBER.455", "MEMBER"],
+        ["TRADE-RESTRICTIONS", "PRO", "B", "MEMBER.455", "MEMBER"], ["ABORTION", "PRO", "B", "MEMBER.455", "MEMBER"],
+        ["FARM", "PRO", "B", "MEMBER.455", "MEMBER"]
+      ],
+      "votes": [
+        ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "--"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["DEFENSE-AUTHORIZATION", "--"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "--"],
+        ["REFLAGGING-SHIPS", "--"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["DEMOCRATS", "PRO", "B", "MEMBER.455", "MEMBER"], ["ADA", "PRO", "B", "MEMBER.455", "MEMBER"],
+        ["ACLU", "PRO", "C", "MEMBER.455", "MEMBER"], ["COPE", "PRO", "A", "MEMBER.455", "MEMBER"],
+        ["CFA", "PRO", "B", "MEMBER.455", "MEMBER"], ["LCV", "PRO", "B", "MEMBER.455", "MEMBER"],
+        ["ACU", "CON", "A", "MEMBER.455", "MEMBER"], ["NTU", "CON", "B", "MEMBER.455", "MEMBER"],
+        ["NSI", "CON", "B", "MEMBER.455", "MEMBER"], ["COC", "CON", "B", "MEMBER.455", "MEMBER"],
+        ["CEI", "CON", "B", "MEMBER.455", "MEMBER"], ["REPUBLICANS", "CON", "B", "MEMBER.455", "MEMBER"],
+        ["NEA", "PRO", "B", "MEMBER.455", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.3055",
+      "name": "Newt Gingrich",
+      "party": "REP",
+      "district": "GA-6",
+      "term_start": "1978",
+      "status": "Active",
+      "date_open": [5, 4, 1989],
+      "committees": ["HOUSE-ADMINISTRATION", "HOUSE-PUBLIC-WORKS"],
+      "groups": ["REPUBLICANS"],
+      "credo": [
+        ["DEREGULATION", "PRO", "B", "MEMBER.3055", "MEMBER"], ["SPENDING", "CON", "B", "MEMBER.3055", "MEMBER"],
+        ["FREE-ENTERPRISE", "PRO", "B", "MEMBER.3055", "MEMBER"], ["TAXES", "CON", "B", "MEMBER.3055", "MEMBER"],
+        ["DEFENSE-SPENDING", "PRO", "B", "MEMBER.3055", "MEMBER"], ["SDI", "PRO", "B", "MEMBER.3055", "MEMBER"]
+      ],
+      "votes": [
+        ["CAP-TAX-CUT", "AGN"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "AGN"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"], ["RPL-TOBAC-SUB", "AGN"],
+        ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "AGN"], ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"],
+        ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "AGN"], ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"],
+        ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"], ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"],
+        ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"], ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"],
+        ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"], ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "FOR"],
+        ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "AGN"], ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"],
+        ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "C", "MEMBER.3055", "MEMBER"], ["ACLU", "CON", "C", "MEMBER.3055", "MEMBER"],
+        ["COPE", "CON", "C", "MEMBER.3055", "MEMBER"], ["CFA", "CON", "C", "MEMBER.3055", "MEMBER"],
+        ["ACU", "PRO", "C", "MEMBER.3055", "MEMBER"], ["NSI", "PRO", "B", "MEMBER.3055", "MEMBER"],
+        ["COC", "PRO", "B", "MEMBER.3055", "MEMBER"], ["NRA", "PRO", "C", "MEMBER.3055", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.3055", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.3055", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1038",
+      "name": "Daniel Robert Glickman",
+      "party": "DEM",
+      "district": "KS-4",
+      "term_start": "1976",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-AGRICULTURE", "HOUSE-JUDICIARY"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "AGN"], ["CAP-GAINS-CUT", "FOR"],
+        ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"],
+        ["BAR-IMM-AMNESTY", "AGN"], ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"],
+        ["PASS-IMM-REFORM", "FOR"], ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"],
+        ["INCR-AID-TO-EL-SAL", "AGN"], ["SUPP-NUCLEAR-FREEZE", "FOR"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "C", "MEMBER.1038", "MEMBER"], ["ACLU", "PRO", "B", "MEMBER.1038", "MEMBER"],
+        ["COPE", "PRO", "B", "MEMBER.1038", "MEMBER"], ["CFA", "PRO", "C", "MEMBER.1038", "MEMBER"],
+        ["ACU", "CON", "C", "MEMBER.1038", "MEMBER"], ["NTU", "CON", "C", "MEMBER.1038", "MEMBER"],
+        ["NSI", "CON", "B", "MEMBER.1038", "MEMBER"], ["COC", "PRO", "C", "MEMBER.1038", "MEMBER"],
+        ["CEI", "CON", "C", "MEMBER.1038", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.1038", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1038", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1038", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1076",
+      "name": "Henry B. Gonzalez",
+      "party": "DEM",
+      "district": "TX-20",
+      "term_start": "1961",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-BANKING"],
+      "issues": ["HISPANICS"],
+      "groups": ["HISPANICS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "FOR"],
+        ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "AGN"],
+        ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"], ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"],
+        ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"], ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "AGN"],
+        ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "AGN"], ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"],
+        ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "A", "MEMBER.1076", "MEMBER"], ["ACLU", "PRO", "A", "MEMBER.1076", "MEMBER"],
+        ["COPE", "PRO", "A", "MEMBER.1076", "MEMBER"], ["CFA", "PRO", "B", "MEMBER.1076", "MEMBER"],
+        ["LCV", "PRO", "B", "MEMBER.1076", "MEMBER"], ["ACU", "CON", "A", "MEMBER.1076", "MEMBER"],
+        ["NTU", "CON", "B", "MEMBER.1076", "MEMBER"], ["NSI", "CON", "A", "MEMBER.1076", "MEMBER"],
+        ["COC", "CON", "B", "MEMBER.1076", "MEMBER"], ["CEI", "CON", "A", "MEMBER.1076", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1076", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1076", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1076", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1068",
+      "name": "William H. Gray",
+      "party": "DEM",
+      "district": "PA-2",
+      "term_start": "1978",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-APPROPRIATIONS"],
+      "issues": ["BLACKS", "FINANCE"],
+      "groups": ["BLACKS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "FOR"],
+        ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "--"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "AGN"],
+        ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"], ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"],
+        ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"], ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"],
+        ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"], ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"],
+        ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "A", "MEMBER.1068", "MEMBER"], ["ACLU", "PRO", "A", "MEMBER.1068", "MEMBER"],
+        ["COPE", "PRO", "A", "MEMBER.1068", "MEMBER"], ["LCV", "PRO", "B", "MEMBER.1068", "MEMBER"],
+        ["ACU", "CON", "A", "MEMBER.1068", "MEMBER"], ["NTU", "CON", "B", "MEMBER.1068", "MEMBER"],
+        ["NSI", "CON", "A", "MEMBER.1068", "MEMBER"], ["COC", "CON", "B", "MEMBER.1068", "MEMBER"],
+        ["CEI", "CON", "A", "MEMBER.1068", "MEMBER"], ["DEMOCRATS", "PRO", "B", "MEMBER.1068", "MEMBER"],
+        ["REPUBLICANS", "CON", "B", "MEMBER.1068", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1068", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1036",
+      "name": "Lee H. Hamilton",
+      "party": "DEM",
+      "district": "IN-9",
+      "term_start": "1964",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-FOREIGN"],
+      "issues": ["INTELLIGENCE"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "FOR"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "FOR"],
+        ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "AGN"],
+        ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"], ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"],
+        ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "FOR"], ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"],
+        ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"], ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"],
+        ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "C", "MEMBER.1036", "MEMBER"], ["ACLU", "PRO", "B", "MEMBER.1036", "MEMBER"],
+        ["COPE", "PRO", "C", "MEMBER.1036", "MEMBER"], ["CFA", "PRO", "B", "MEMBER.1036", "MEMBER"],
+        ["LCV", "PRO", "C", "MEMBER.1036", "MEMBER"], ["ACU", "CON", "C", "MEMBER.1036", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1036", "MEMBER"], ["NSI", "CON", "C", "MEMBER.1036", "MEMBER"],
+        ["COC", "PRO", "C", "MEMBER.1036", "MEMBER"], ["CEI", "CON", "C", "MEMBER.1036", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1036", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1036", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1036", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1026",
+      "name": "John Paul Hammerschmidt",
+      "party": "REP",
+      "district": "AR-3",
+      "term_start": "1966",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-PUBLIC-WORKS", "HOUSE-VETERANS-AFFAIRS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "--"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "AGN"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "AGN"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "B", "MEMBER.1026", "MEMBER"], ["ACLU", "CON", "A", "MEMBER.1026", "MEMBER"],
+        ["COPE", "CON", "B", "MEMBER.1026", "MEMBER"], ["CFA", "CON", "B", "MEMBER.1026", "MEMBER"],
+        ["LCV", "CON", "B", "MEMBER.1026", "MEMBER"], ["ACU", "PRO", "B", "MEMBER.1026", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1026", "MEMBER"], ["NSI", "PRO", "A", "MEMBER.1026", "MEMBER"],
+        ["COC", "PRO", "B", "MEMBER.1026", "MEMBER"], ["CEI", "PRO", "C", "MEMBER.1026", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.1026", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.1026", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1077",
+      "name": "James V. Hansen",
+      "party": "REP",
+      "district": "UT-1",
+      "term_start": "1980",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-ARMED-SERVICES", "HOUSE-INTERIOR"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "FOR"], ["LIMIT-IMPORTS", "AGN"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "AGN"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "--"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "AGN"], ["IMMIG-REFORM", "--"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "A", "MEMBER.1077", "MEMBER"], ["ACLU", "CON", "A", "MEMBER.1077", "MEMBER"],
+        ["COPE", "CON", "A", "MEMBER.1077", "MEMBER"], ["CFA", "CON", "B", "MEMBER.1077", "MEMBER"],
+        ["LCV", "CON", "B", "MEMBER.1077", "MEMBER"], ["ACU", "PRO", "A", "MEMBER.1077", "MEMBER"],
+        ["NSI", "PRO", "A", "MEMBER.1077", "MEMBER"], ["COC", "PRO", "B", "MEMBER.1077", "MEMBER"],
+        ["CEI", "PRO", "B", "MEMBER.1077", "MEMBER"], ["DEMOCRATS", "CON", "C", "MEMBER.1077", "MEMBER"],
+        ["REPUBLICANS", "PRO", "C", "MEMBER.1077", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1027",
+      "name": "Augustus F. Hawkins",
+      "party": "DEM",
+      "district": "CA-29",
+      "term_start": "1962",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-EDUCATION"],
+      "groups": ["BLACKS", "HISPANICS", "LABOR"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "--"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1027", "MEMBER"], ["ACLU", "PRO", "C", "MEMBER.1027", "MEMBER"],
+        ["COPE", "PRO", "A", "MEMBER.1027", "MEMBER"], ["CFA", "PRO", "B", "MEMBER.1027", "MEMBER"],
+        ["LCV", "PRO", "C", "MEMBER.1027", "MEMBER"], ["ACU", "CON", "A", "MEMBER.1027", "MEMBER"],
+        ["NTU", "CON", "B", "MEMBER.1027", "MEMBER"], ["NSI", "CON", "A", "MEMBER.1027", "MEMBER"],
+        ["COC", "CON", "B", "MEMBER.1027", "MEMBER"], ["CEI", "CON", "A", "MEMBER.1027", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1027", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1027", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1027", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1056",
+      "name": "Frank Horton",
+      "party": "REP",
+      "district": "NY-29",
+      "term_start": "1962",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-GOVERNMENT-OPERATIONS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "--"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "--"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1056", "MEMBER"], ["COPE", "PRO", "C", "MEMBER.1056", "MEMBER"],
+        ["LCV", "PRO", "C", "MEMBER.1056", "MEMBER"], ["ACU", "CON", "B", "MEMBER.1056", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1056", "MEMBER"], ["NSI", "CON", "C", "MEMBER.1056", "MEMBER"],
+        ["COC", "CON", "B", "MEMBER.1056", "MEMBER"], ["CEI", "CON", "B", "MEMBER.1056", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.1056", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1056", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1016",
+      "name": "Nancy Lee Johnson",
+      "gender": "FEMALE",
+      "party": "REP",
+      "district": "CT-6",
+      "term_start": "1982",
+      "status": "Active",
+      "date_open": [2, 18, 1989],
+      "committees": ["HOUSE-BUDGET", "HOUSE-PUBLIC-WORKS"],
+      "issues": ["ELDERLY", "CHILD-CARE", "TRADE-RESTRICTIONS"],
+      "groups": ["COC", "DEFENSE"],
+      "credo": [
+        ["ELDERLY", "PRO", "B", "MEMBER.1016", "MEMBER"], ["CHILD-CARE", "PRO", "B", "MEMBER.1016", "MEMBER"],
+        ["TRADE-RESTRICTIONS", "PRO", "C", "MEMBER.1016", "MEMBER"]
+      ],
+      "votes": [
+        ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["PLANT-CLOSING", "FOR"], ["CAP-TAX-CUT", "AGN"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"],
+        ["BAR-IMM-AMNESTY", "AGN"], ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"],
+        ["PASS-IMM-REFORM", "FOR"], ["CANCEL-MX-MISSILE", "--"], ["HALT-AID-TO-CONTRAS", "AGN"],
+        ["INCR-AID-TO-EL-SAL", "FOR"], ["SUPP-NUCLEAR-FREEZE", "FOR"], ["DEFENSE-AUTHORIZATION", "AGN"],
+        ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"], ["REFLAGGING-SHIPS", "AGN"],
+        ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"], ["HOME-HEALTH-CARE", "AGN"],
+        ["AIDS", "AGN"], ["LIMIT-IMPORTS", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["CHILD-CARE", "FOR"],
+        ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "C", "MEMBER.1016", "MEMBER"], ["CFA", "CON", "C", "MEMBER.1016", "MEMBER"],
+        ["LCV", "PRO", "C", "MEMBER.1016", "MEMBER"], ["COC", "PRO", "C", "MEMBER.1016", "MEMBER"],
+        ["REPUBLICANS", "PRO", "C", "MEMBER.1016", "MEMBER"], ["DEMOCRATS", "CON", "C", "MEMBER.1016", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1016", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1074",
+      "name": "Timothy Peter Johnson",
+      "party": "DEM",
+      "district": "SD-AL",
+      "term_start": "1986",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-AGRICULTURE", "HOUSE-VETERANS-AFFAIRS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1074", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1074", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1074", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1058",
+      "name": "Walter Berman Jones",
+      "party": "DEM",
+      "district": "NC-1",
+      "term_start": "1966",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-AGRICULTURE"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "--"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "--"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "C", "MEMBER.1058", "MEMBER"], ["COPE", "PRO", "C", "MEMBER.1058", "MEMBER"],
+        ["LCV", "CON", "C", "MEMBER.1058", "MEMBER"], ["ACU", "CON", "B", "MEMBER.1058", "MEMBER"],
+        ["NTU", "CON", "B", "MEMBER.1058", "MEMBER"], ["NSI", "CON", "A", "MEMBER.1058", "MEMBER"],
+        ["COC", "CON", "C", "MEMBER.1058", "MEMBER"], ["CEI", "CON", "B", "MEMBER.1058", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1058", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1058", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1058", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1087",
+      "name": "Marcy Kaptur",
+      "gender": "FEMALE",
+      "party": "DEM",
+      "district": "OH-9",
+      "term_start": "1982",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-BANKING", "HOUSE-BUDGET"],
+      "groups": ["WOMEN", "URBAN"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "C", "MEMBER.1087", "MEMBER"], ["ACLU", "PRO", "C", "MEMBER.1087", "MEMBER"],
+        ["COPE", "PRO", "A", "MEMBER.1087", "MEMBER"], ["ACU", "CON", "A", "MEMBER.1087", "MEMBER"],
+        ["NTU", "CON", "B", "MEMBER.1087", "MEMBER"], ["NSI", "CON", "A", "MEMBER.1087", "MEMBER"],
+        ["COC", "CON", "B", "MEMBER.1087", "MEMBER"], ["CEI", "CON", "B", "MEMBER.1087", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1087", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1087", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1087", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1082",
+      "name": "Robert William Kastenmeier",
+      "party": "DEM",
+      "district": "WI-2",
+      "term_start": "1958",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-JUDICIARY", "HOUSE-INTELLIGENCE"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "A", "MEMBER.1082", "MEMBER"], ["ACLU", "PRO", "A", "MEMBER.1082", "MEMBER"],
+        ["COPE", "PRO", "A", "MEMBER.1082", "MEMBER"], ["CFA", "PRO", "A", "MEMBER.1082", "MEMBER"],
+        ["LCV", "PRO", "A", "MEMBER.1082", "MEMBER"], ["ACU", "CON", "A", "MEMBER.1082", "MEMBER"],
+        ["NTU", "CON", "B", "MEMBER.1082", "MEMBER"], ["NSI", "CON", "A", "MEMBER.1082", "MEMBER"],
+        ["COC", "CON", "B", "MEMBER.1082", "MEMBER"], ["CEI", "CON", "B", "MEMBER.1082", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1082", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1082", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1082", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.709",
+      "name": "Barbara Kennelly",
+      "gender": "FEMALE",
+      "party": "DEM",
+      "district": "CT-1",
+      "term_start": "1982",
+      "status": "Active",
+      "date_open": [9, 21, 1988],
+      "committees": ["HOUSE-WAYS"],
+      "issues": ["DEFICIT", "MILITARY", "EDUCATION", "ELDERLY", "HEALTH-CARE"],
+      "groups": ["CFA", "ADA", "ACLU"],
+      "credo": [
+        ["WOMENS-RIGHTS", "PRO", "B", "MEMBER.709", "MEMBER"], ["CHILD-CARE", "PRO", "B", "MEMBER.709", "MEMBER"],
+        ["DEFICIT", "CON", "B", "MEMBER.709", "MEMBER"], ["MILITARY", "PRO", "B", "MEMBER.709", "MEMBER"],
+        ["EDUCATION", "PRO", "C", "MEMBER.709", "MEMBER"], ["ELDERLY", "PRO", "C", "MEMBER.709", "MEMBER"],
+        ["HEALTH-CARE", "PRO", "C", "MEMBER.709", "MEMBER"]
+      ],
+      "votes": [
+        ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["PLANT-CLOSING", "FOR"], ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"],
+        ["BAR-IMM-AMNESTY", "AGN"], ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"],
+        ["PASS-IMM-REFORM", "AGN"], ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"],
+        ["INCR-AID-TO-EL-SAL", "AGN"], ["SUPP-NUCLEAR-FREEZE", "FOR"], ["DEFENSE-AUTHORIZATION", "FOR"],
+        ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"], ["REFLAGGING-SHIPS", "AGN"],
+        ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"], ["HOME-HEALTH-CARE", "AGN"],
+        ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["CHILD-CARE", "FOR"],
+        ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.709", "MEMBER"], ["ACLU", "PRO", "B", "MEMBER.709", "MEMBER"],
+        ["COPE", "PRO", "B", "MEMBER.709", "MEMBER"], ["CFA", "PRO", "B", "MEMBER.709", "MEMBER"],
+        ["LCV", "PRO", "B", "MEMBER.709", "MEMBER"], ["ACU", "CON", "B", "MEMBER.709", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.709", "MEMBER"], ["NSI", "CON", "B", "MEMBER.709", "MEMBER"],
+        ["COC", "CON", "C", "MEMBER.709", "MEMBER"], ["CEI", "CON", "C", "MEMBER.709", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.709", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.709", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.709", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1064",
+      "name": "Mickey Leland",
+      "party": "DEM",
+      "district": "TX-18",
+      "term_start": "1978",
+      "term_end": "1989",
+      "status": "Active",
+      "date_open": [8, 21, 1989],
+      "committees": ["HOUSE-ENERGY"],
+      "issues": ["HUNGER", "ISRAEL"],
+      "groups": ["BLACKS", "POOR", "HISPANICS"],
+      "credo": [
+        ["HUNGER", "PRO", "A", "MEMBER.1064", "MEMBER"], ["HOMELESS", "PRO", "A", "MEMBER.1064", "MEMBER"],
+        ["HEALTH", "PRO", "B", "MEMBER.1064", "MEMBER"], ["HOUSING", "PRO", "B", "MEMBER.1064", "MEMBER"]
+      ],
+      "votes": [
+        ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "AGN"],
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "--"],
+        ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "--"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CHILD-CARE", "--"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "A", "MEMBER.1064", "MEMBER"], ["ACLU", "PRO", "A", "MEMBER.1064", "MEMBER"],
+        ["COPE", "PRO", "A", "MEMBER.1064", "MEMBER"], ["CFA", "PRO", "B", "MEMBER.1064", "MEMBER"],
+        ["LCV", "PRO", "B", "MEMBER.1064", "MEMBER"], ["ACU", "CON", "C", "MEMBER.1064", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1064", "MEMBER"], ["NSI", "CON", "C", "MEMBER.1064", "MEMBER"],
+        ["COC", "CON", "C", "MEMBER.1064", "MEMBER"], ["CEI", "CON", "C", "MEMBER.1064", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1064", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1064", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1064", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1048",
+      "name": "Ronald Charles Marlenee",
+      "party": "REP",
+      "district": "MT-2",
+      "term_start": "1976",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-AGRICULTURE", "HOUSE-INTERIOR"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "FOR"], ["LIMIT-IMPORTS", "AGN"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "AGN"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "AGN"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "A", "MEMBER.1048", "MEMBER"], ["ACLU", "CON", "A", "MEMBER.1048", "MEMBER"],
+        ["COPE", "CON", "B", "MEMBER.1048", "MEMBER"], ["CFA", "CON", "A", "MEMBER.1048", "MEMBER"],
+        ["LCV", "CON", "B", "MEMBER.1048", "MEMBER"], ["ACU", "PRO", "A", "MEMBER.1048", "MEMBER"],
+        ["NSI", "PRO", "A", "MEMBER.1048", "MEMBER"], ["COC", "PRO", "B", "MEMBER.1048", "MEMBER"],
+        ["CEI", "PRO", "B", "MEMBER.1048", "MEMBER"], ["DEMOCRATS", "CON", "C", "MEMBER.1048", "MEMBER"],
+        ["REPUBLICANS", "PRO", "C", "MEMBER.1048", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1067",
+      "name": "Joseph M. McDade",
+      "english_short": "McDade",
+      "party": "REP",
+      "district": "PA-10",
+      "term_start": "1962",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-APPROPRIATIONS"],
+      "issues": ["MODERATE"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "--"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "AGN"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "--"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "--"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "CON", "C", "MEMBER.1067", "MEMBER"], ["ACLU", "CON", "B", "MEMBER.1067", "MEMBER"],
+        ["COPE", "PRO", "C", "MEMBER.1067", "MEMBER"], ["CFA", "PRO", "B", "MEMBER.1067", "MEMBER"],
+        ["LCV", "CON", "C", "MEMBER.1067", "MEMBER"], ["ACU", "PRO", "C", "MEMBER.1067", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1067", "MEMBER"], ["NSI", "PRO", "B", "MEMBER.1067", "MEMBER"],
+        ["COC", "CON", "C", "MEMBER.1067", "MEMBER"], ["CEI", "CON", "B", "MEMBER.1067", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.1067", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.1067", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1067", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1034",
+      "name": "Robert H. Michel",
+      "party": "REP",
+      "district": "IL-18",
+      "term_start": "1956",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-MINORITY-LEADER"],
+      "groups": ["REPUBLICANS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "--"], ["LIMIT-IMPORTS", "AGN"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "AGN"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "AGN"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "CON", "A", "MEMBER.1034", "MEMBER"], ["ACLU", "CON", "A", "MEMBER.1034", "MEMBER"],
+        ["COPE", "CON", "B", "MEMBER.1034", "MEMBER"], ["CFA", "CON", "B", "MEMBER.1034", "MEMBER"],
+        ["LCV", "CON", "A", "MEMBER.1034", "MEMBER"], ["ACU", "PRO", "B", "MEMBER.1034", "MEMBER"],
+        ["NTU", "PRO", "C", "MEMBER.1034", "MEMBER"], ["NSI", "PRO", "A", "MEMBER.1034", "MEMBER"],
+        ["COC", "PRO", "B", "MEMBER.1034", "MEMBER"], ["CEI", "PRO", "B", "MEMBER.1034", "MEMBER"],
+        ["DEMOCRATS", "CON", "B", "MEMBER.1034", "MEMBER"], ["REPUBLICANS", "PRO", "B", "MEMBER.1034", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1034", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1060",
+      "name": "Clarence E. Miller",
+      "party": "REP",
+      "district": "OH-10",
+      "term_start": "1966",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-APPROPRIATIONS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "FOR"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "AGN"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "AGN"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "A", "MEMBER.1060", "MEMBER"], ["COPE", "CON", "B", "MEMBER.1060", "MEMBER"],
+        ["CFA", "CON", "A", "MEMBER.1060", "MEMBER"], ["LCV", "CON", "B", "MEMBER.1060", "MEMBER"],
+        ["ACU", "PRO", "B", "MEMBER.1060", "MEMBER"], ["NSI", "PRO", "A", "MEMBER.1060", "MEMBER"],
+        ["COC", "PRO", "B", "MEMBER.1060", "MEMBER"], ["CEI", "PRO", "C", "MEMBER.1060", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.1060", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.1060", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.872",
+      "name": "Bruce A. Morrison",
+      "party": "DEM",
+      "district": "CT-3",
+      "term_start": "1982",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [9, 21, 1988],
+      "committees": ["HOUSE-BANKING", "HOUSE-JUDICIARY"],
+      "issues": ["HOUSING", "ENVIRONMENT", "SOCIAL-SECURITY", "HEALTH-CARE", "BUDGET-DEFICIT"],
+      "groups": ["LEGAL-SERVICES", "ACLU", "LABOR", "ADA"],
+      "stance_sort_key": "EQUITY",
+      "credo": [
+        ["DEATH-PENALTY", "CON", "A", "MEMBER.872", "MEMBER"], ["HOUSING", "PRO", "B", "MEMBER.872", "MEMBER"],
+        ["ENVIRONMENT", "PRO", "B", "MEMBER.872", "MEMBER"], ["SOCIAL-SECURITY", "PRO", "B", "MEMBER.872", "MEMBER"],
+        ["HEALTH-CARE", "PRO", "B", "MEMBER.872", "MEMBER"], ["BUDGET-DEFICIT", "CON", "B", "MEMBER.872", "MEMBER"],
+        ["DRUGS", "PRO", "B", "MEMBER.872", "MEMBER"], ["GAY-RIGHTS", "PRO", "B", "MEMBER.872", "MEMBER"]
+      ],
+      "votes": [
+        ["LMT-CLN-WATER-ACT", "FOR"], ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "--"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["PLANT-CLOSING", "FOR"], ["CAP-TAX-CUT", "AGN"], ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"],
+        ["BAR-IMM-AMNESTY", "AGN"], ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"],
+        ["PASS-IMM-REFORM", "AGN"], ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"],
+        ["INCR-AID-TO-EL-SAL", "AGN"], ["SUPP-NUCLEAR-FREEZE", "FOR"], ["DEFENSE-AUTHORIZATION", "FOR"],
+        ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"], ["REFLAGGING-SHIPS", "AGN"],
+        ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"], ["HOME-HEALTH-CARE", "AGN"],
+        ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["CHILD-CARE", "FOR"],
+        ["FLAG-BURNING", "AGN"]
+      ],
+      "relations": [
+        ["LEGAL-SERVICES", "PRO", "A", "MEMBER.872", "MEMBER"], ["ACLU", "PRO", "B", "MEMBER.872", "MEMBER"],
+        ["LABOR", "PRO", "B", "MEMBER.872", "MEMBER"], ["ADA", "PRO", "C", "MEMBER.872", "MEMBER"],
+        ["NRA", "CON", "C", "MEMBER.872", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.872", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.872", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.872", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1039",
+      "name": "William Huston Natcher",
+      "party": "DEM",
+      "district": "KY-2",
+      "term_start": "1953",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-APPROPRIATIONS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "C", "MEMBER.1039", "MEMBER"], ["COPE", "PRO", "B", "MEMBER.1039", "MEMBER"],
+        ["CFA", "PRO", "B", "MEMBER.1039", "MEMBER"], ["LCV", "CON", "C", "MEMBER.1039", "MEMBER"],
+        ["ACU", "CON", "B", "MEMBER.1039", "MEMBER"], ["NTU", "CON", "B", "MEMBER.1039", "MEMBER"],
+        ["NSI", "CON", "B", "MEMBER.1039", "MEMBER"], ["COC", "CON", "B", "MEMBER.1039", "MEMBER"],
+        ["CEI", "CON", "A", "MEMBER.1039", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.1039", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1039", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1039", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1079",
+      "name": "Stan Parris",
+      "party": "REP",
+      "district": "VA-8",
+      "term_start": "1980",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-BANKING", "HOUSE-DC"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "FOR"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "--"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "AGN"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "CON", "B", "MEMBER.1079", "MEMBER"], ["ACLU", "CON", "A", "MEMBER.1079", "MEMBER"],
+        ["COPE", "CON", "B", "MEMBER.1079", "MEMBER"], ["CFA", "CON", "B", "MEMBER.1079", "MEMBER"],
+        ["LCV", "CON", "B", "MEMBER.1079", "MEMBER"], ["ACU", "PRO", "B", "MEMBER.1079", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1079", "MEMBER"], ["NSI", "PRO", "A", "MEMBER.1079", "MEMBER"],
+        ["COC", "PRO", "B", "MEMBER.1079", "MEMBER"], ["CEI", "PRO", "C", "MEMBER.1079", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.1079", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.1079", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1079", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1065",
+      "name": "Claude Denson Pepper",
+      "party": "DEM",
+      "district": "FL-18",
+      "term_start": "1962",
+      "term_end": "1989",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-RULES", "HOUSE-AGING"],
+      "issues": ["AGING"],
+      "groups": ["ELDERLY"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "--"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "AGN"],
+        ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"], ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "FOR"],
+        ["LMT-TEXT-IMP", "--"], ["LIMIT-SDI", "FOR"], ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"],
+        ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"], ["CHILD-CARE", "--"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1065", "MEMBER"], ["ACLU", "PRO", "B", "MEMBER.1065", "MEMBER"],
+        ["COPE", "PRO", "A", "MEMBER.1065", "MEMBER"], ["CFA", "PRO", "B", "MEMBER.1065", "MEMBER"],
+        ["LCV", "PRO", "C", "MEMBER.1065", "MEMBER"], ["ACU", "CON", "B", "MEMBER.1065", "MEMBER"],
+        ["NTU", "CON", "B", "MEMBER.1065", "MEMBER"], ["NSI", "PRO", "B", "MEMBER.1065", "MEMBER"],
+        ["COC", "CON", "B", "MEMBER.1065", "MEMBER"], ["CEI", "CON", "A", "MEMBER.1065", "MEMBER"],
+        ["ELDERLY", "PRO", "A", "MEMBER.1065", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.1065", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1065", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1065", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1075",
+      "name": "James Henry Quillen",
+      "party": "REP",
+      "district": "TN-1",
+      "term_start": "1962",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-RULES"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "--"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "AGN"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "AGN"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "B", "MEMBER.1075", "MEMBER"], ["ACLU", "CON", "A", "MEMBER.1075", "MEMBER"],
+        ["COPE", "CON", "B", "MEMBER.1075", "MEMBER"], ["CFA", "CON", "C", "MEMBER.1075", "MEMBER"],
+        ["LCV", "CON", "A", "MEMBER.1075", "MEMBER"], ["ACU", "PRO", "B", "MEMBER.1075", "MEMBER"],
+        ["NTU", "CON", "B", "MEMBER.1075", "MEMBER"], ["NSI", "PRO", "A", "MEMBER.1075", "MEMBER"],
+        ["COC", "PRO", "C", "MEMBER.1075", "MEMBER"], ["CEI", "CON", "C", "MEMBER.1075", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.1075", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.1075", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1081",
+      "name": "Nick Joe Rahall",
+      "party": "DEM",
+      "district": "WV-4",
+      "term_start": "1976",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-INTERIOR", "HOUSE-PUBLIC-WORKS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "--"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1081", "MEMBER"], ["COPE", "PRO", "B", "MEMBER.1081", "MEMBER"],
+        ["CFA", "PRO", "B", "MEMBER.1081", "MEMBER"], ["LCV", "PRO", "C", "MEMBER.1081", "MEMBER"],
+        ["ACU", "CON", "A", "MEMBER.1081", "MEMBER"], ["NTU", "CON", "B", "MEMBER.1081", "MEMBER"],
+        ["NSI", "CON", "A", "MEMBER.1081", "MEMBER"], ["COC", "CON", "B", "MEMBER.1081", "MEMBER"],
+        ["CEI", "CON", "A", "MEMBER.1081", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.1081", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1081", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1081", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1053",
+      "name": "Robert A. Roe",
+      "party": "DEM",
+      "district": "NJ-8",
+      "term_start": "1969",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-PUBLIC-WORKS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "--"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1053", "MEMBER"], ["ACLU", "PRO", "C", "MEMBER.1053", "MEMBER"],
+        ["COPE", "PRO", "A", "MEMBER.1053", "MEMBER"], ["CFA", "PRO", "B", "MEMBER.1053", "MEMBER"],
+        ["LCV", "PRO", "C", "MEMBER.1053", "MEMBER"], ["ACU", "CON", "A", "MEMBER.1053", "MEMBER"],
+        ["NTU", "CON", "B", "MEMBER.1053", "MEMBER"], ["NSI", "CON", "A", "MEMBER.1053", "MEMBER"],
+        ["COC", "CON", "B", "MEMBER.1053", "MEMBER"], ["CEI", "CON", "B", "MEMBER.1053", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1053", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1053", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1053", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1035",
+      "name": "Dan Rostenkowski",
+      "party": "DEM",
+      "district": "IL-8",
+      "term_start": "1958",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-WAYS"],
+      "issues": ["TAXES"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "--"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "AGN"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "--"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "--"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "--"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1035", "MEMBER"], ["ACLU", "PRO", "C", "MEMBER.1035", "MEMBER"],
+        ["COPE", "PRO", "B", "MEMBER.1035", "MEMBER"], ["LCV", "PRO", "A", "MEMBER.1035", "MEMBER"],
+        ["ACU", "CON", "B", "MEMBER.1035", "MEMBER"], ["NTU", "CON", "B", "MEMBER.1035", "MEMBER"],
+        ["NSI", "CON", "A", "MEMBER.1035", "MEMBER"], ["COC", "CON", "B", "MEMBER.1035", "MEMBER"],
+        ["CEI", "CON", "B", "MEMBER.1035", "MEMBER"], ["DEMOCRATS", "PRO", "B", "MEMBER.1035", "MEMBER"],
+        ["REPUBLICANS", "CON", "B", "MEMBER.1035", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1035", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.821",
+      "name": "John Grosvenor Rowland",
+      "party": "REP",
+      "district": "CT-5",
+      "term_start": "1984",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [2, 18, 1989],
+      "committees": ["HOUSE-ARMED-SERVICES", "HOUSE-VETERANS-AFFAIRS", "HOUSE-INTELLIGENCE"],
+      "issues": ["VETERANS", "POWS", "MIAS", "VIETNAM-TRADE-RELATIONS", "BUDGET-FREEZE", "BUDGET-DEFICIT", "DRUGS", "DEATH-PENALTY"],
+      "groups": ["NSI", "COC"],
+      "credo": [
+        ["VETERANS", "PRO", "B", "MEMBER.821", "MEMBER"], ["POWS", "PRO", "B", "MEMBER.821", "MEMBER"],
+        ["MIAS", "PRO", "B", "MEMBER.821", "MEMBER"], ["VIETNAM-TRADE-RELATIONS", "PRO", "B", "MEMBER.821", "MEMBER"],
+        ["BUDGET-FREEZE", "PRO", "B", "MEMBER.821", "MEMBER"], ["BUDGET-DEFICIT", "CON", "B", "MEMBER.821", "MEMBER"],
+        ["DRUGS", "PRO", "B", "MEMBER.821", "MEMBER"], ["DEATH-PENALTY", "PRO", "B", "MEMBER.821", "MEMBER"],
+        ["ABORTION", "CON", "B", "MEMBER.821", "MEMBER"]
+      ],
+      "votes": [
+        ["LMT-CLN-WATER-ACT", "FOR"], ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["PLANT-CLOSING", "AGN"], ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "FOR"],
+        ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"], ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "AGN"],
+        ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"], ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"],
+        ["LIMIT-IMPORTS", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "FOR"]
+      ],
+      "relations": [
+        ["ACLU", "CON", "C", "MEMBER.821", "MEMBER"], ["COPE", "CON", "C", "MEMBER.821", "MEMBER"],
+        ["ACU", "PRO", "C", "MEMBER.821", "MEMBER"], ["NSI", "PRO", "B", "MEMBER.821", "MEMBER"],
+        ["COC", "PRO", "B", "MEMBER.821", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.821", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.821", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.821", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1069",
+      "name": "Claudine Schneider",
+      "gender": "FEMALE",
+      "party": "REP",
+      "district": "RI-2",
+      "term_start": "1980",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-MERCHANT-MARINE", "HOUSE-SCIENCE", "HOUSE-AGING"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "--"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "--"],
+        ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "--"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "--"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1069", "MEMBER"], ["ACLU", "PRO", "C", "MEMBER.1069", "MEMBER"],
+        ["COPE", "PRO", "C", "MEMBER.1069", "MEMBER"], ["CFA", "PRO", "B", "MEMBER.1069", "MEMBER"],
+        ["ACU", "CON", "B", "MEMBER.1069", "MEMBER"], ["NTU", "CON", "C", "MEMBER.1069", "MEMBER"],
+        ["NSI", "CON", "A", "MEMBER.1069", "MEMBER"], ["COC", "CON", "C", "MEMBER.1069", "MEMBER"],
+        ["CEI", "CON", "C", "MEMBER.1069", "MEMBER"], ["DEMOCRATS", "CON", "C", "MEMBER.1069", "MEMBER"],
+        ["REPUBLICANS", "PRO", "C", "MEMBER.1069", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1069", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1028",
+      "name": "Patricia Scott Schroeder",
+      "gender": "FEMALE",
+      "party": "DEM",
+      "district": "CO-1",
+      "term_start": "1972",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-ARMED-SERVICES", "HOUSE-JUDICIARY"],
+      "groups": ["BLACKS", "HISPANICS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "A", "MEMBER.1028", "MEMBER"], ["ACLU", "PRO", "B", "MEMBER.1028", "MEMBER"],
+        ["COPE", "PRO", "C", "MEMBER.1028", "MEMBER"], ["CFA", "PRO", "A", "MEMBER.1028", "MEMBER"],
+        ["LCV", "PRO", "A", "MEMBER.1028", "MEMBER"], ["ACU", "CON", "A", "MEMBER.1028", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1028", "MEMBER"], ["NSI", "CON", "A", "MEMBER.1028", "MEMBER"],
+        ["COC", "CON", "C", "MEMBER.1028", "MEMBER"], ["CEI", "CON", "C", "MEMBER.1028", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1028", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1028", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1028", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.708",
+      "name": "Christopher Shays",
+      "party": "REP",
+      "district": "CT-4",
+      "term_start": "1987",
+      "status": "Active",
+      "date_open": [4, 14, 1989],
+      "issues": ["BUDGET-DEFICIT", "TRANSPORTATION", "HOUSING", "DRUGS", "CLEAN-WATER", "EMPLOYMENT"],
+      "credo": [
+        ["BUDGET-DEFICIT", "CON", "B", "MEMBER.708", "MEMBER"], ["TRANSPORTATION", "PRO", "B", "MEMBER.708", "MEMBER"],
+        ["HOUSING", "PRO", "B", "MEMBER.708", "MEMBER"], ["CLEAN-WATER", "PRO", "B", "MEMBER.708", "MEMBER"],
+        ["EMPLOYMENT", "PRO", "B", "MEMBER.708", "MEMBER"], ["SPENDING", "CON", "B", "MEMBER.708", "MEMBER"]
+      ],
+      "votes": [
+        ["PLANT-CLOSING", "AGN"], ["DEFENSE-AUTHORIZATION", "--"], ["SPACE-STATION", "FOR"],
+        ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"], ["REFLAGGING-SHIPS", "--"], ["HANDGUN-CONTROL", "AGN"],
+        ["CONTRA-AID2", "AGN"], ["STAR-WARS", "FOR"], ["HOME-HEALTH-CARE", "--"], ["AIDS", "AGN"],
+        ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "AGN"], ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"],
+        ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["DEMOCRATS", "CON", "C", "MEMBER.708", "MEMBER"], ["ADA", "PRO", "B", "MEMBER.708", "MEMBER"],
+        ["ACLU", "PRO", "C", "MEMBER.708", "MEMBER"], ["COPE", "PRO", "C", "MEMBER.708", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.708", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1054",
+      "name": "Joseph Richard Skeen",
+      "party": "REP",
+      "district": "NM-2",
+      "term_start": "1980",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-APPROPRIATIONS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "AGN"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "AGN"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "A", "MEMBER.1054", "MEMBER"], ["ACLU", "CON", "A", "MEMBER.1054", "MEMBER"],
+        ["COPE", "CON", "A", "MEMBER.1054", "MEMBER"], ["CFA", "CON", "A", "MEMBER.1054", "MEMBER"],
+        ["LCV", "CON", "A", "MEMBER.1054", "MEMBER"], ["ACU", "PRO", "B", "MEMBER.1054", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1054", "MEMBER"], ["NSI", "PRO", "A", "MEMBER.1054", "MEMBER"],
+        ["COC", "PRO", "B", "MEMBER.1054", "MEMBER"], ["CEI", "PRO", "C", "MEMBER.1054", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.1054", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.1054", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1037",
+      "name": "Neal Edward Smith",
+      "english_short": "Neal Smith",
+      "party": "DEM",
+      "district": "IA-4",
+      "term_start": "1958",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-APPROPRIATIONS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "--"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "AGN"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "C", "MEMBER.1037", "MEMBER"], ["ACLU", "PRO", "C", "MEMBER.1037", "MEMBER"],
+        ["COPE", "PRO", "B", "MEMBER.1037", "MEMBER"], ["LCV", "PRO", "C", "MEMBER.1037", "MEMBER"],
+        ["ACU", "CON", "B", "MEMBER.1037", "MEMBER"], ["NTU", "CON", "B", "MEMBER.1037", "MEMBER"],
+        ["NSI", "CON", "A", "MEMBER.1037", "MEMBER"], ["COC", "CON", "B", "MEMBER.1037", "MEMBER"],
+        ["CEI", "CON", "B", "MEMBER.1037", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.1037", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1037", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1037", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1078",
+      "name": "Peter Smith",
+      "party": "REP",
+      "district": "VT-AL",
+      "term_start": "1988",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-EDUCATION", "HOUSE-GOVERNMENT-OPERATIONS"],
+      "votes": [
+        ["CAP-GAINS-CUT", "AGN"], ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"]
+      ],
+      "relations": [
+        ["DEMOCRATS", "CON", "C", "MEMBER.1078", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1078", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1051",
+      "name": "Robert Clinton Smith",
+      "english_short": "Bob Smith",
+      "party": "REP",
+      "district": "NH-1",
+      "term_start": "1984",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-VETERANS-AFFAIRS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "FOR"], ["LIMIT-IMPORTS", "FOR"], ["CAP-GAINS-CUT", "AGN"],
+        ["LMT-CLN-WATER-ACT", "FOR"], ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"],
+        ["BAN-POLYGRAPH", "AGN"], ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "FOR"],
+        ["LIMIT-SDI", "AGN"], ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "AGN"],
+        ["IMMIG-REFORM", "AGN"], ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "CON", "A", "MEMBER.1051", "MEMBER"], ["ACLU", "CON", "A", "MEMBER.1051", "MEMBER"],
+        ["COPE", "CON", "B", "MEMBER.1051", "MEMBER"], ["CFA", "CON", "C", "MEMBER.1051", "MEMBER"],
+        ["LCV", "PRO", "C", "MEMBER.1051", "MEMBER"], ["ACU", "PRO", "A", "MEMBER.1051", "MEMBER"],
+        ["NTU", "PRO", "C", "MEMBER.1051", "MEMBER"], ["NSI", "PRO", "A", "MEMBER.1051", "MEMBER"],
+        ["COC", "PRO", "A", "MEMBER.1051", "MEMBER"], ["CEI", "PRO", "B", "MEMBER.1051", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.1051", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.1051", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1049",
+      "name": "Virginia Dodd Smith",
+      "english_short": "Ginnie Smith",
+      "gender": "FEMALE",
+      "party": "REP",
+      "district": "NE-3",
+      "term_start": "1974",
+      "term_end": "1990",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-APPROPRIATIONS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "FOR"], ["LIMIT-IMPORTS", "AGN"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "CON", "A", "MEMBER.1049", "MEMBER"], ["ACLU", "CON", "B", "MEMBER.1049", "MEMBER"],
+        ["COPE", "CON", "A", "MEMBER.1049", "MEMBER"], ["CFA", "CON", "C", "MEMBER.1049", "MEMBER"],
+        ["LCV", "CON", "B", "MEMBER.1049", "MEMBER"], ["ACU", "PRO", "C", "MEMBER.1049", "MEMBER"],
+        ["NTU", "PRO", "C", "MEMBER.1049", "MEMBER"], ["NSI", "PRO", "B", "MEMBER.1049", "MEMBER"],
+        ["COC", "PRO", "B", "MEMBER.1049", "MEMBER"], ["CEI", "PRO", "C", "MEMBER.1049", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.1049", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.1049", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1049", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1041",
+      "name": "Olympia J. Snowe",
+      "gender": "FEMALE",
+      "party": "REP",
+      "district": "ME-2",
+      "term_start": "1978",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-FOREIGN"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "C", "MEMBER.1041", "MEMBER"], ["COPE", "CON", "C", "MEMBER.1041", "MEMBER"],
+        ["CFA", "PRO", "C", "MEMBER.1041", "MEMBER"], ["LCV", "PRO", "C", "MEMBER.1041", "MEMBER"],
+        ["ACU", "CON", "C", "MEMBER.1041", "MEMBER"], ["NTU", "CON", "C", "MEMBER.1041", "MEMBER"],
+        ["NSI", "PRO", "C", "MEMBER.1041", "MEMBER"], ["COC", "PRO", "C", "MEMBER.1041", "MEMBER"],
+        ["CEI", "CON", "C", "MEMBER.1041", "MEMBER"], ["DEMOCRATS", "CON", "C", "MEMBER.1041", "MEMBER"],
+        ["REPUBLICANS", "PRO", "C", "MEMBER.1041", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1041", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1073",
+      "name": "Floyd D. Spence",
+      "party": "REP",
+      "district": "SC-2",
+      "term_start": "1970",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-ARMED-SERVICES", "HOUSE-AGING"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "--"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "--"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "AGN"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "AGN"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "--"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "A", "MEMBER.1073", "MEMBER"], ["ACLU", "CON", "A", "MEMBER.1073", "MEMBER"],
+        ["COPE", "CON", "B", "MEMBER.1073", "MEMBER"], ["CFA", "CON", "B", "MEMBER.1073", "MEMBER"],
+        ["LCV", "CON", "B", "MEMBER.1073", "MEMBER"], ["ACU", "PRO", "B", "MEMBER.1073", "MEMBER"],
+        ["NTU", "PRO", "C", "MEMBER.1073", "MEMBER"], ["NSI", "PRO", "A", "MEMBER.1073", "MEMBER"],
+        ["COC", "PRO", "B", "MEMBER.1073", "MEMBER"], ["CEI", "PRO", "C", "MEMBER.1073", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.1073", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.1073", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1061",
+      "name": "Louis Stokes",
+      "party": "DEM",
+      "district": "OH-21",
+      "term_start": "1968",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-APPROPRIATIONS"],
+      "issues": ["BLACKS"],
+      "groups": ["BLACKS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "--"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "--"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "--"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["BLACKS", "PRO", "A", "MEMBER.1061", "MEMBER"], ["ADA", "PRO", "A", "MEMBER.1061", "MEMBER"],
+        ["ACLU", "PRO", "A", "MEMBER.1061", "MEMBER"], ["COPE", "PRO", "A", "MEMBER.1061", "MEMBER"],
+        ["CFA", "PRO", "B", "MEMBER.1061", "MEMBER"], ["LCV", "PRO", "C", "MEMBER.1061", "MEMBER"],
+        ["ACU", "CON", "A", "MEMBER.1061", "MEMBER"], ["NTU", "CON", "B", "MEMBER.1061", "MEMBER"],
+        ["NSI", "CON", "A", "MEMBER.1061", "MEMBER"], ["COC", "CON", "B", "MEMBER.1061", "MEMBER"],
+        ["CEI", "CON", "A", "MEMBER.1061", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.1061", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1061", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1061", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1066",
+      "name": "Michael L. Synar",
+      "party": "DEM",
+      "district": "OK-2",
+      "term_start": "1978",
+      "status": "Active",
+      "date_open": [8, 21, 1989],
+      "committees": ["HOUSE-ENERGY", "HOUSE-JUDICIARY"],
+      "issues": ["INDIAN-AFFAIRS", "ENERGY-DEREGULATION", "FAIR-HOUSING", "BAN-TOBACCO"],
+      "groups": ["INDIANS", "FARM"],
+      "votes": [
+        ["LMT-CLN-WATER-ACT", "AGN"], ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CAP-TAX-CUT", "FOR"], ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"],
+        ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"], ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "AGN"],
+        ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"], ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"],
+        ["LIMIT-IMPORTS", "AGN"], ["CAP-GAINS-CUT", "FOR"], ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"],
+        ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1066", "MEMBER"], ["ACLU", "PRO", "B", "MEMBER.1066", "MEMBER"],
+        ["COPE", "PRO", "C", "MEMBER.1066", "MEMBER"], ["LCV", "PRO", "C", "MEMBER.1066", "MEMBER"],
+        ["ACU", "CON", "C", "MEMBER.1066", "MEMBER"], ["NTU", "CON", "C", "MEMBER.1066", "MEMBER"],
+        ["NSI", "CON", "B", "MEMBER.1066", "MEMBER"], ["COC", "CON", "B", "MEMBER.1066", "MEMBER"],
+        ["CEI", "CON", "C", "MEMBER.1066", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.1066", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1066", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1066", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1084",
+      "name": "Esteban Edward Torres",
+      "party": "DEM",
+      "district": "CA-34",
+      "term_start": "1982",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-BANKING", "HOUSE-SMALL-BUSINESS"],
+      "issues": ["HISPANICS"],
+      "groups": ["HISPANICS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "--"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1084", "MEMBER"], ["ACLU", "PRO", "B", "MEMBER.1084", "MEMBER"],
+        ["COPE", "PRO", "A", "MEMBER.1084", "MEMBER"], ["CFA", "PRO", "B", "MEMBER.1084", "MEMBER"],
+        ["LCV", "PRO", "C", "MEMBER.1084", "MEMBER"], ["ACU", "CON", "A", "MEMBER.1084", "MEMBER"],
+        ["NTU", "CON", "B", "MEMBER.1084", "MEMBER"], ["NSI", "CON", "A", "MEMBER.1084", "MEMBER"],
+        ["COC", "CON", "B", "MEMBER.1084", "MEMBER"], ["CEI", "CON", "B", "MEMBER.1084", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1084", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1084", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1084", "MEMBER"], ["HISPANICS", "PRO", "A", "MEMBER.1084", "MEMBER"],
+        ["BLACKS", "PRO", "B", "MEMBER.1084", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1086",
+      "name": "Robert G. Torricelli",
+      "party": "DEM",
+      "district": "NJ-9",
+      "term_start": "1982",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-FOREIGN", "HOUSE-SCIENCE"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "FOR"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "FOR"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"], ["BRADY-BILL", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1086", "MEMBER"], ["ACLU", "PRO", "C", "MEMBER.1086", "MEMBER"],
+        ["COPE", "PRO", "A", "MEMBER.1086", "MEMBER"], ["CFA", "PRO", "B", "MEMBER.1086", "MEMBER"],
+        ["LCV", "PRO", "C", "MEMBER.1086", "MEMBER"], ["ACU", "CON", "A", "MEMBER.1086", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1086", "MEMBER"], ["NSI", "CON", "A", "MEMBER.1086", "MEMBER"],
+        ["COC", "CON", "B", "MEMBER.1086", "MEMBER"], ["CEI", "CON", "B", "MEMBER.1086", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1086", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1086", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1086", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1025",
+      "name": "Morris K. Udall",
+      "party": "DEM",
+      "district": "AZ-2",
+      "term_start": "1961",
+      "term_end": "1991",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-FOREIGN"],
+      "issues": ["PROGRESSIVE"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "FOR"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "FOR"], ["HANDGUN-CONTROL", "AGN"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "--"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "AGN"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "AGN"],
+        ["OK-SCHOOL-PRAY", "AGN"], ["LIMIT-ABORTIONS", "AGN"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "FOR"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "AGN"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "B", "MEMBER.1025", "MEMBER"], ["ACLU", "PRO", "A", "MEMBER.1025", "MEMBER"],
+        ["COPE", "PRO", "B", "MEMBER.1025", "MEMBER"], ["LCV", "PRO", "C", "MEMBER.1025", "MEMBER"],
+        ["ACU", "CON", "B", "MEMBER.1025", "MEMBER"], ["NTU", "CON", "B", "MEMBER.1025", "MEMBER"],
+        ["NSI", "CON", "B", "MEMBER.1025", "MEMBER"], ["COC", "CON", "B", "MEMBER.1025", "MEMBER"],
+        ["CEI", "CON", "B", "MEMBER.1025", "MEMBER"], ["DEMOCRATS", "PRO", "C", "MEMBER.1025", "MEMBER"],
+        ["REPUBLICANS", "CON", "C", "MEMBER.1025", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1025", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1050",
+      "name": "Barbara F. Vucanovich",
+      "gender": "FEMALE",
+      "party": "REP",
+      "district": "NV-2",
+      "term_start": "1982",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-ADMINISTRATION", "HOUSE-INTERIOR"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "AGN"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "FOR"], ["LIMIT-IMPORTS", "AGN"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "AGN"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "AGN"], ["PASS-IMM-REFORM", "FOR"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "AGN"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "FOR"],
+        ["RPL-TOBAC-SUB", "FOR"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "AGN"], ["IMMIG-REFORM", "FOR"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "A", "MEMBER.1050", "MEMBER"], ["ACLU", "CON", "A", "MEMBER.1050", "MEMBER"],
+        ["COPE", "CON", "A", "MEMBER.1050", "MEMBER"], ["CFA", "CON", "C", "MEMBER.1050", "MEMBER"],
+        ["LCV", "CON", "A", "MEMBER.1050", "MEMBER"], ["ACU", "PRO", "B", "MEMBER.1050", "MEMBER"],
+        ["NSI", "PRO", "A", "MEMBER.1050", "MEMBER"], ["COC", "PRO", "A", "MEMBER.1050", "MEMBER"],
+        ["CEI", "PRO", "C", "MEMBER.1050", "MEMBER"], ["DEMOCRATS", "CON", "C", "MEMBER.1050", "MEMBER"],
+        ["REPUBLICANS", "PRO", "C", "MEMBER.1050", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1046",
+      "name": "Jamie L. Whitten",
+      "party": "DEM",
+      "district": "MS-1",
+      "term_start": "1941",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-APPROPRIATIONS"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "FOR"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "AGN"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "FOR"], ["STAR-WARS", "FOR"],
+        ["HOME-HEALTH-CARE", "FOR"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "FOR"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "--"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "FOR"], ["HALT-AID-TO-CONTRAS", "FOR"], ["INCR-AID-TO-EL-SAL", "AGN"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "AGN"], ["BAN-POLYGRAPH", "AGN"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "AGN"], ["LMT-TEXT-IMP", "FOR"], ["LIMIT-SDI", "FOR"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "FOR"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "FOR"], ["FLAG-BURNING", "FOR"]
+      ],
+      "relations": [
+        ["ADA", "PRO", "C", "MEMBER.1046", "MEMBER"], ["COPE", "CON", "C", "MEMBER.1046", "MEMBER"],
+        ["CFA", "PRO", "C", "MEMBER.1046", "MEMBER"], ["LCV", "CON", "B", "MEMBER.1046", "MEMBER"],
+        ["ACU", "CON", "B", "MEMBER.1046", "MEMBER"], ["NTU", "CON", "B", "MEMBER.1046", "MEMBER"],
+        ["COC", "CON", "B", "MEMBER.1046", "MEMBER"], ["CEI", "CON", "B", "MEMBER.1046", "MEMBER"],
+        ["DEMOCRATS", "PRO", "C", "MEMBER.1046", "MEMBER"], ["REPUBLICANS", "CON", "C", "MEMBER.1046", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1046", "MEMBER"]
+      ]
+    },
+    {
+      "symbol": "MEMBER.1024",
+      "name": "Don Young",
+      "party": "REP",
+      "district": "AK-AL",
+      "term_start": "1973",
+      "status": "Active",
+      "date_open": [9, 19, 1989],
+      "committees": ["HOUSE-INTERIOR"],
+      "votes": [
+        ["DEFENSE-AUTHORIZATION", "AGN"], ["SPACE-STATION", "AGN"], ["CIVIL-RIGHTS-RESTORATION-ACT", "FOR"],
+        ["REFLAGGING-SHIPS", "--"], ["HANDGUN-CONTROL", "FOR"], ["CONTRA-AID2", "AGN"], ["STAR-WARS", "AGN"],
+        ["HOME-HEALTH-CARE", "AGN"], ["AIDS", "AGN"], ["LIMIT-IMPORTS", "FOR"], ["CAP-TAX-CUT", "AGN"],
+        ["EXTEND-SS-BENEFIT", "AGN"], ["ESTAB-DOM-CONTENT", "FOR"], ["BAR-IMM-AMNESTY", "FOR"],
+        ["OK-SCHOOL-PRAY", "FOR"], ["LIMIT-ABORTIONS", "FOR"], ["APPROVE-ERA", "FOR"], ["PASS-IMM-REFORM", "AGN"],
+        ["CANCEL-MX-MISSILE", "AGN"], ["HALT-AID-TO-CONTRAS", "AGN"], ["INCR-AID-TO-EL-SAL", "FOR"],
+        ["SUPP-NUCLEAR-FREEZE", "FOR"], ["CAP-GAINS-CUT", "AGN"], ["LMT-CLN-WATER-ACT", "AGN"],
+        ["RPL-TOBAC-SUB", "AGN"], ["GRM-RDMN-DEF-RED", "FOR"], ["BAN-POLYGRAPH", "FOR"],
+        ["RETAIN-GUN-CONTROL", "AGN"], ["CONTRA-AID", "FOR"], ["LMT-TEXT-IMP", "AGN"], ["LIMIT-SDI", "AGN"],
+        ["AID-ANGOLA-REB", "FOR"], ["TAX-REFORM", "AGN"], ["S-AFRICA-SANC", "FOR"], ["IMMIG-REFORM", "AGN"],
+        ["CHILD-CARE", "AGN"], ["FLAG-BURNING", "FOR"], ["BRADY-BILL", "AGN"]
+      ],
+      "relations": [
+        ["ADA", "CON", "B", "MEMBER.1024", "MEMBER"], ["ACLU", "CON", "B", "MEMBER.1024", "MEMBER"],
+        ["COPE", "CON", "C", "MEMBER.1024", "MEMBER"], ["CFA", "CON", "B", "MEMBER.1024", "MEMBER"],
+        ["LCV", "CON", "B", "MEMBER.1024", "MEMBER"], ["ACU", "PRO", "C", "MEMBER.1024", "MEMBER"],
+        ["NTU", "CON", "C", "MEMBER.1024", "MEMBER"], ["NSI", "PRO", "A", "MEMBER.1024", "MEMBER"],
+        ["COC", "PRO", "C", "MEMBER.1024", "MEMBER"], ["CEI", "CON", "C", "MEMBER.1024", "MEMBER"],
+        ["DEMOCRATS", "CON", "C", "MEMBER.1024", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.1024", "MEMBER"],
+        ["COUNTRY", "PRO", "C", "MEMBER.1024", "MEMBER"]
+      ]
+    }
+  ]
+}

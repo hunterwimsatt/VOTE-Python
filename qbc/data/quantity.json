@@ -1,0 +1,721 @@
+{
+  "quantity": [
+    {
+      "symbol": "QUANTITY1031",
+      "kind": "quantity",
+      "name": "Accounts Payable",
+      "synonyms": [
+        "AP"
+      ],
+      "importance": "C",
+      "norm": "LOW",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY1056",
+      "kind": "quantity",
+      "name": "Accounts Receivable",
+      "synonyms": [
+        "AR"
+      ],
+      "importance": "C",
+      "norm": "HIGH",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY884",
+      "kind": "quantity",
+      "name": "Age",
+      "importance": "B",
+      "norm": "LOW",
+      "dimension": [
+        "YEARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY1564",
+      "kind": "quantity",
+      "name": "Assets",
+      "importance": "B",
+      "norm": "HIGH",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY729",
+      "kind": "quantity",
+      "name": "Calories",
+      "importance": "B",
+      "norm": "LOW",
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY96",
+      "kind": "quantity",
+      "name": "Cash-Position",
+      "importance": "B",
+      "norm": "HIGH",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        6,
+        1,
+        1996
+      ]
+    },
+    {
+      "symbol": "QUANTITY754",
+      "kind": "quantity",
+      "name": "Cholesterol",
+      "importance": "C",
+      "norm": "LOW",
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY826",
+      "kind": "quantity",
+      "name": "Cost of Goods Sold",
+      "synonyms": [
+        "COGS"
+      ],
+      "importance": "B",
+      "norm": "LOW",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        8,
+        17,
+        1994
+      ]
+    },
+    {
+      "symbol": "QUANTITY97",
+      "kind": "quantity",
+      "name": "Debt",
+      "importance": "B",
+      "norm": "LOW",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        6,
+        1,
+        1996
+      ]
+    },
+    {
+      "symbol": "QUANTITY98",
+      "kind": "quantity",
+      "name": "Debt/Equity",
+      "importance": "B",
+      "formula": [
+        "DEBT",
+        "/",
+        "EQUITY"
+      ],
+      "status": "Active",
+      "date_open": [
+        6,
+        1,
+        1996
+      ]
+    },
+    {
+      "symbol": "QUANTITY743",
+      "kind": "quantity",
+      "name": "Earnings per Share",
+      "synonyms": [
+        "EPS",
+        "EARNINGS-PER-SHARE"
+      ],
+      "importance": "A",
+      "norm": "HIGH",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "formula": [
+        "EARNINGS",
+        "/",
+        "SHARES"
+      ],
+      "status": "Active",
+      "date_open": [
+        8,
+        18,
+        1994
+      ]
+    },
+    {
+      "symbol": "QUANTITY895",
+      "kind": "quantity",
+      "name": "Equity",
+      "importance": "B",
+      "formula": [
+        "ASSETS",
+        "-",
+        "LIABILITIES"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY785",
+      "kind": "quantity",
+      "name": "Expenses",
+      "importance": "A",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "formula": [
+        "OVERHEAD",
+        "+",
+        "COGS"
+      ],
+      "status": "Active",
+      "date_open": [
+        8,
+        18,
+        1994
+      ]
+    },
+    {
+      "symbol": "QUANTITY779",
+      "kind": "quantity",
+      "name": "Fat",
+      "importance": "B",
+      "norm": "LOW",
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY829",
+      "kind": "quantity",
+      "name": "Fiber",
+      "importance": "C",
+      "norm": "HIGH",
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY1077",
+      "kind": "quantity",
+      "name": "Gallon",
+      "importance": "C",
+      "norm": "LOW",
+      "dimension": [
+        "VOLUME"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY909",
+      "kind": "quantity",
+      "name": "Hour",
+      "importance": "C",
+      "dimension": [
+        "TIME"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY920",
+      "kind": "quantity",
+      "name": "Liabilities",
+      "importance": "B",
+      "norm": "LOW",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY1006",
+      "kind": "quantity",
+      "name": "Loans",
+      "importance": "C",
+      "norm": "HIGH",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY959",
+      "kind": "quantity",
+      "name": "Miles",
+      "importance": "B",
+      "norm": "HIGH",
+      "dimension": [
+        "DISTANCE"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY1102",
+      "kind": "quantity",
+      "name": "Miles per gallon",
+      "synonyms": [
+        "MPG"
+      ],
+      "importance": "B",
+      "formula": [
+        "MILES",
+        "/",
+        "GALLON"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY1127",
+      "kind": "quantity",
+      "name": "Miles per hour",
+      "synonyms": [
+        "MPH"
+      ],
+      "importance": "B",
+      "dimension": [
+        "SPEED"
+      ],
+      "formula": [
+        "MILES",
+        "/",
+        "HOUR"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY1151",
+      "kind": "quantity",
+      "name": "Non-performing Assets",
+      "synonyms": [
+        "NPA"
+      ],
+      "importance": "C",
+      "norm": "LOW",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY693",
+      "kind": "quantity",
+      "name": "Outstanding Shares",
+      "synonyms": [
+        "SHARES",
+        "OUTSTANDING-SHARES"
+      ],
+      "importance": "C",
+      "status": "Active",
+      "date_open": [
+        8,
+        18,
+        1994
+      ]
+    },
+    {
+      "symbol": "QUANTITY801",
+      "kind": "quantity",
+      "name": "Overhead",
+      "importance": "B",
+      "norm": "LOW",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        8,
+        17,
+        1994
+      ]
+    },
+    {
+      "symbol": "QUANTITY619",
+      "kind": "quantity",
+      "name": "Price",
+      "importance": "A",
+      "norm": "HIGH",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        8,
+        17,
+        1994
+      ]
+    },
+    {
+      "symbol": "QUANTITY1036",
+      "kind": "quantity",
+      "name": "Price-to-earnings",
+      "synonyms": [
+        "P-E"
+      ],
+      "importance": "B",
+      "formula": [
+        "PPS",
+        "/",
+        "EPS"
+      ],
+      "status": "Active",
+      "date_open": [
+        8,
+        17,
+        1994
+      ]
+    },
+    {
+      "symbol": "QUANTITY776",
+      "kind": "quantity",
+      "name": "Profit",
+      "synonyms": [
+        "EARNINGS"
+      ],
+      "importance": "A",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "formula": [
+        "REVENUE",
+        "-",
+        "EXPENSES"
+      ],
+      "status": "Active",
+      "date_open": [
+        8,
+        17,
+        1994
+      ]
+    },
+    {
+      "symbol": "QUANTITY100",
+      "kind": "quantity",
+      "name": "Profits-growth-rate",
+      "importance": "B",
+      "status": "Active",
+      "date_open": [
+        6,
+        1,
+        1996
+      ]
+    },
+    {
+      "symbol": "QUANTITY81",
+      "kind": "quantity",
+      "name": "R&D-Expenses",
+      "importance": "B",
+      "norm": "LOW",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        6,
+        1,
+        1996
+      ]
+    },
+    {
+      "symbol": "QUANTITY1188",
+      "kind": "quantity",
+      "name": "Ratio1",
+      "importance": "C",
+      "formula": [
+        "EQUITY",
+        "+",
+        "RESERVES",
+        "/",
+        "LOANS",
+        "+",
+        "SLOC"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY970",
+      "kind": "quantity",
+      "name": "Reserves",
+      "importance": "C",
+      "norm": "LOW",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY1663",
+      "kind": "quantity",
+      "name": "Return on Assets",
+      "synonyms": [
+        "ROA"
+      ],
+      "importance": "B",
+      "formula": [
+        "EARNINGS",
+        "/",
+        "ASSETS"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY669",
+      "kind": "quantity",
+      "name": "Revenue",
+      "synonyms": [
+        "REVENUES"
+      ],
+      "importance": "A",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "formula": [
+        "PRICE",
+        "VOLUME"
+      ],
+      "status": "Active",
+      "date_open": [
+        8,
+        17,
+        1994
+      ]
+    },
+    {
+      "symbol": "QUANTITY668",
+      "kind": "quantity",
+      "name": "Share Price",
+      "synonyms": [
+        "PPS",
+        "SHARE-PRICE"
+      ],
+      "importance": "B",
+      "norm": "HIGH",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        8,
+        18,
+        1994
+      ]
+    },
+    {
+      "symbol": "QUANTITY101",
+      "kind": "quantity",
+      "name": "Short-term-debt",
+      "importance": "B",
+      "norm": "LOW",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        6,
+        1,
+        1996
+      ]
+    },
+    {
+      "symbol": "QUANTITY804",
+      "kind": "quantity",
+      "name": "Sodium",
+      "importance": "C",
+      "norm": "LOW",
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY1114",
+      "kind": "quantity",
+      "name": "Standby Letters of Credit",
+      "synonyms": [
+        "SLOC"
+      ],
+      "importance": "C",
+      "norm": "HIGH",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY1539",
+      "kind": "quantity",
+      "name": "Temperature",
+      "importance": "C",
+      "norm": "HIGH",
+      "dimension": [
+        "DEGREES"
+      ],
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY644",
+      "kind": "quantity",
+      "name": "Volume",
+      "importance": "B",
+      "norm": "HIGH",
+      "status": "Active",
+      "date_open": [
+        8,
+        17,
+        1994
+      ]
+    },
+    {
+      "symbol": "QUANTITY854",
+      "kind": "quantity",
+      "name": "Weight",
+      "importance": "B",
+      "norm": "LOW",
+      "status": "Active",
+      "date_open": [
+        1,
+        2,
+        1995
+      ]
+    },
+    {
+      "symbol": "QUANTITY102",
+      "kind": "quantity",
+      "name": "long-term-debt",
+      "importance": "B",
+      "norm": "HIGH",
+      "dimension": [
+        "DOLLARS"
+      ],
+      "status": "Active",
+      "date_open": [
+        6,
+        1,
+        1996
+      ]
+    }
+  ]
+}
