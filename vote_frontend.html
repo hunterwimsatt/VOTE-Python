@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>VOTE Simulator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #080d18;
+    --surface: #0d1525;
+    --surface2: #131e30;
+    --border: rgba(100,160,255,0.1);
+    --border-hover: rgba(100,160,255,0.22);
+    --accent: #5ab4ff;
+    --accent-dim2: rgba(90,180,255,0.06);
+    --text: #d6e4f7;
+    --text-muted: #5a7a9e;
+    --text-dim: #2a3d56;
+    --yea: #5ab4ff;
+    --yea-bg: rgba(90,180,255,0.08);
+    --nay: #f06080;
+    --nay-bg: rgba(240,96,128,0.08);
+    --abs: #7a9ab8;
+    --abs-bg: rgba(122,154,184,0.08);
+    --radius: 6px;
+    --mono: 'DM Mono', monospace;
+    --sans: 'DM Sans', sans-serif;
+  }
+
+  html { font-family: var(--sans); background: var(--bg); color: var(--text); min-height: 100vh; }
+  body { display: flex; flex-direction: column; min-height: 100vh; }
+
+  .shell { max-width: 780px; margin: 0 auto; padding: 3rem 2rem 4rem; flex: 1; }
+
+  .hdr { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 3rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+  .hdr-tag { font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em; color: var(--accent); text-transform: uppercase; margin-bottom: 6px; }
+  .hdr-title { font-family: var(--mono); font-size: 22px; font-weight: 400; color: var(--text); }
+  .hdr-title em { color: var(--accent); font-style: normal; }
+  .hdr-desc { font-size: 13px; color: var(--text-muted); margin-top: 5px; }
+  .hdr-badge { font-family: var(--mono); font-size: 11px; padding: 4px 10px; border: 1px solid var(--border); border-radius: 20px; color: var(--text-muted); white-space: nowrap; }
+
+  .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 1rem; overflow: hidden; }
+  .panel-head { display: flex; align-items: center; gap: 8px; padding: 10px 16px; border-bottom: 1px solid var(--border); }
+  .panel-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); flex-shrink: 0; transition: background 0.3s; }
+  .panel-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; color: var(--text-muted); text-transform: uppercase; }
+  .panel-body { padding: 1rem; }
+
+  .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.08em; color: var(--text-muted); text-transform: uppercase; }
+  .field input { background: var(--surface2); border: 1px solid var(--border); border-radius: var(--radius); padding: 9px 12px; font-family: var(--mono); font-size: 13px; color: var(--text); outline: none; transition: border-color 0.15s; width: 100%; }
+  .field input::placeholder { color: var(--text-dim); }
+  .field input:focus { border-color: rgba(90,180,255,0.5); }
+
+  .toggles { display: flex; gap: 8px; flex-wrap: wrap; }
+  .toggle-label { display: flex; align-items: center; gap: 8px; padding: 7px 12px; border: 1px solid var(--border); border-radius: var(--radius); cursor: pointer; font-family: var(--mono); font-size: 12px; color: var(--text-muted); transition: all 0.15s; user-select: none; }
+  .toggle-label:hover { border-color: var(--border-hover); color: var(--text); }
+  .toggle-label input { display: none; }
+  .toggle-label.active { border-color: rgba(90,180,255,0.5); color: var(--accent); background: var(--accent-dim2); }
+  .toggle-check { width: 14px; height: 14px; border: 1px solid currentColor; border-radius: 3px; display: flex; align-items: center; justify-content: center; font-size: 9px; flex-shrink: 0; }
+
+  .actions { display: flex; align-items: center; gap: 12px; margin-top: 1rem; }
+  .btn-run { font-family: var(--mono); font-size: 13px; padding: 10px 20px; background: var(--accent); color: #080d18; border: none; border-radius: var(--radius); cursor: pointer; font-weight: 500; letter-spacing: 0.02em; transition: opacity 0.15s, transform 0.1s; display: flex; align-items: center; gap: 8px; }
+  .btn-run:hover { opacity: 0.88; }
+  .btn-run:active { transform: scale(0.98); }
+  .btn-run:disabled { opacity: 0.3; cursor: not-allowed; }
+  .btn-sec { font-family: var(--mono); font-size: 12px; padding: 10px 16px; background: transparent; color: var(--text-muted); border: 1px solid var(--border); border-radius: var(--radius); cursor: pointer; transition: all 0.15s; }
+  .btn-sec:hover { border-color: var(--border-hover); color: var(--text); }
+
+  .spinner { width: 13px; height: 13px; border: 2px solid rgba(8,13,24,0.3); border-top-color: #080d18; border-radius: 50%; animation: spin 0.7s linear infinite; flex-shrink: 0; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .out-panel { display: none; margin-top: 1.5rem; }
+  .out-panel.visible { display: block; }
+
+  /* Result */
+  .vote-hero { display: flex; align-items: center; gap: 16px; padding: 0.25rem 0 1rem; animation: fadeUp 0.3s ease both; }
+  @keyframes fadeUp { from { opacity:0; transform: translateY(8px); } to { opacity:1; transform: translateY(0); } }
+
+  .vote-badge { font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; padding: 5px 14px; border-radius: 20px; font-weight: 500; text-transform: uppercase; flex-shrink: 0; }
+  .vote-badge.yea { background: var(--yea-bg); color: var(--yea); border: 1px solid rgba(90,180,255,0.3); }
+  .vote-badge.nay { background: var(--nay-bg); color: var(--nay); border: 1px solid rgba(240,96,96,0.3); }
+  .vote-badge.abs { background: var(--abs-bg); color: var(--abs); border: 1px solid rgba(143,160,176,0.3); }
+
+  .vote-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .vote-chip { font-family: var(--mono); font-size: 11px; padding: 3px 10px; background: var(--surface2); border: 1px solid var(--border); border-radius: 20px; color: var(--text-muted); }
+  .vote-chip span { color: var(--text); }
+
+  .explanation { background: var(--accent-dim2); border: 1px solid rgba(90,180,255,0.12); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 12px; font-size: 14px; color: var(--text); line-height: 1.75; animation: fadeUp 0.35s 0.05s ease both; }
+  .explanation strong { font-weight: 500; }
+  .explanation .hi-yea { color: var(--yea); }
+  .explanation .hi-nay { color: var(--nay); }
+  .explanation .hi-abs { color: var(--abs); }
+
+  .divider { height: 1px; background: var(--border); margin: 12px 0; }
+
+  .trace-toggle { font-family: var(--mono); font-size: 11px; color: var(--text-muted); background: none; border: none; cursor: pointer; padding: 0; letter-spacing: 0.06em; text-transform: uppercase; display: flex; align-items: center; gap: 6px; transition: color 0.15s; }
+  .trace-toggle:hover { color: var(--text); }
+  .trace-block { background: var(--surface2); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; font-family: var(--mono); font-size: 11.5px; color: var(--text-muted); line-height: 1.7; max-height: 280px; overflow-y: auto; white-space: pre-wrap; word-break: break-all; margin-top: 8px; display: none; }
+  .trace-block.open { display: block; animation: fadeUp 0.2s ease both; }
+  .trace-block::-webkit-scrollbar { width: 4px; }
+  .trace-block::-webkit-scrollbar-thumb { background: var(--border-hover); border-radius: 2px; }
+
+  .err-block { background: var(--nay-bg); border: 1px solid rgba(240,96,96,0.25); border-radius: var(--radius); padding: 12px 14px; font-family: var(--mono); font-size: 12px; color: var(--nay); line-height: 1.6; }
+
+  footer { border-top: 1px solid var(--border); padding: 1rem 2rem; }
+  .ft-txt { font-family: var(--mono); font-size: 11px; color: var(--text-dim); }
+
+  @media (max-width: 560px) {
+    .shell { padding: 1.5rem 1rem 3rem; }
+    .fields { grid-template-columns: 1fr; }
+    .hdr { flex-direction: column; gap: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="shell">
+  <header class="hdr">
+    <div class="hdr-left">
+      <div class="hdr-tag">simulation</div>
+      <div class="hdr-title"><em>VOTE</em> in Python</div>
+      <div class="hdr-desc">Professor Slade's VOTE System — Python Migration</div>
+    </div>
+    <div class="hdr-badge" id="server-status">connecting…</div>
+  </header>
+
+  <div class="panel">
+    <div class="panel-head"><div class="panel-dot"></div><div class="panel-label">Inputs</div></div>
+    <div class="panel-body">
+      <div class="fields">
+        <div class="field">
+          <div class="field-label">Member</div>
+          <input type="text" id="member" placeholder="UDALL · Morris K. Udall · surname" autocomplete="off" />
+        </div>
+        <div class="field">
+          <div class="field-label">Bill</div>
+          <input type="text" id="bill" placeholder="HR-2978 · bill number · name" autocomplete="off" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head"><div class="panel-dot"></div><div class="panel-label">Options</div></div>
+    <div class="panel-body">
+      <div class="toggles">
+        <label class="toggle-label" id="lbl-quiet">
+          <input type="checkbox" id="opt-quiet" />
+          <span class="toggle-check" id="chk-quiet"></span>
+          Quiet mode
+        </label>
+        <label class="toggle-label" id="lbl-diagnose">
+          <input type="checkbox" id="opt-diagnose" />
+          <span class="toggle-check" id="chk-diagnose"></span>
+          Diagnose
+        </label>
+      </div>
+      <div style="margin-top:10px;font-family:var(--mono);font-size:11px;color:var(--text-dim);line-height:1.6">
+        quiet — suppress stance/strategy trace &nbsp;·&nbsp; diagnose — print full signal diagnostics
+      </div>
+    </div>
+  </div>
+
+  <div class="actions">
+    <button class="btn-run" id="run-btn" onclick="runSim()">
+      <span id="btn-label">→ run simulation</span>
+    </button>
+    <button class="btn-sec" onclick="clearAll()">clear</button>
+  </div>
+
+  <div class="out-panel" id="out-panel">
+    <div class="panel">
+      <div class="panel-head">
+        <div class="panel-dot" id="out-dot"></div>
+        <div class="panel-label" id="out-label">Result</div>
+      </div>
+      <div class="panel-body" id="out-body"></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span class="ft-txt">served by vote_server.py · <span id="api-url"></span></span>
+</footer>
+
+<script>
+const API = window.location.origin;
+document.getElementById('api-url').textContent = API;
+
+// Ping server
+fetch(API + '/api/vote', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({})
+}).then(r => {
+  setStatus('online', 'server online');
+}).catch(() => {
+  setStatus('offline', 'server offline');
+});
+
+function setStatus(state, text) {
+  const el = document.getElementById('server-status');
+  el.textContent = text;
+  el.style.color = state === 'online' ? 'var(--accent)' : 'var(--nay)';
+  el.style.borderColor = state === 'online' ? 'rgba(90,180,255,0.4)' : 'rgba(240,96,128,0.3)';
+}
+
+['quiet','diagnose'].forEach(key => {
+  const lbl = document.getElementById('lbl-' + key);
+  const chk = document.getElementById('opt-' + key);
+  const box = document.getElementById('chk-' + key);
+  lbl.addEventListener('click', () => {
+    chk.checked = !chk.checked;
+    lbl.classList.toggle('active', chk.checked);
+    box.textContent = chk.checked ? '✓' : '';
+  });
+});
+
+['member','bill'].forEach(id => {
+  document.getElementById(id).addEventListener('keydown', e => { if (e.key === 'Enter') runSim(); });
+});
+
+function parseDecision(text) {
+  const r = { member: null, bill: null, result: null, strategy: null };
+  text.split('\n').forEach(line => {
+    const l = line.trim();
+    if (l.startsWith('Member:'))   r.member   = l.slice(7).trim();
+    if (l.startsWith('Bill:'))     r.bill     = l.slice(5).trim();
+    if (l.startsWith('Result:'))   r.result   = l.slice(7).trim();
+    if (l.startsWith('Strategy:')) r.strategy = l.slice(9).trim();
+  });
+  return r;
+}
+
+function voteClass(r) {
+  if (!r) return 'abs';
+  const u = r.toUpperCase();
+  if (u.includes('YEA') || u.includes('FOR') || u.includes('YES')) return 'yea';
+  if (u.includes('NAY') || u.includes('AGN') || u.includes('NO'))  return 'nay';
+  return 'abs';
+}
+
+function buildExplanation(dec, cls) {
+  const member   = dec.member   ? `<strong>${esc(dec.member)}</strong>`   : 'The member';
+  const bill     = dec.bill     ? `<strong>${esc(dec.bill)}</strong>`     : 'the bill';
+  const strategy = dec.strategy ? ` The deciding strategy was <strong>${esc(dec.strategy)}</strong>.` : '';
+  const voteSpan = cls === 'yea'
+    ? '<span class="hi-yea">voted YEA</span>'
+    : cls === 'nay'
+    ? '<span class="hi-nay">voted NAY</span>'
+    : `<span class="hi-abs">returned ${esc(dec.result || 'no result')}</span>`;
+  return `${member} ${voteSpan} on ${bill}.${strategy}`;
+}
+
+async function runSim() {
+  const member   = document.getElementById('member').value.trim();
+  const bill     = document.getElementById('bill').value.trim();
+  const quiet    = document.getElementById('opt-quiet').checked;
+  const diagnose = document.getElementById('opt-diagnose').checked;
+  const btn      = document.getElementById('run-btn');
+  const label    = document.getElementById('btn-label');
+  const outPanel = document.getElementById('out-panel');
+  const outBody  = document.getElementById('out-body');
+  const outDot   = document.getElementById('out-dot');
+  const outLabel = document.getElementById('out-label');
+
+  if (!member || !bill) {
+    showResult('error', null, null, 'Both member and bill are required.');
+    return;
+  }
+
+  btn.disabled = true;
+  label.innerHTML = '<span class="spinner"></span> simulating…';
+
+  let data;
+  try {
+    const res = await fetch(API + '/api/vote', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ member, bill, quiet, diagnose }),
+    });
+    data = await res.json();
+  } catch (e) {
+    btn.disabled = false;
+    label.textContent = '→ run simulation';
+    showResult('error', null, null, 'Could not reach the server. Is vote_server.py running?');
+    return;
+  }
+
+  btn.disabled = false;
+  label.textContent = '→ run simulation';
+
+  if (data.error) {
+    showResult('error', null, null, data.error);
+    return;
+  }
+
+  const output = data.output || '';
+  const dec    = parseDecision(output);
+  const cls    = voteClass(dec.result);
+
+  showResult(cls, dec, output, null);
+}
+
+function showResult(cls, dec, rawOutput, errMsg) {
+  const outPanel = document.getElementById('out-panel');
+  const outBody  = document.getElementById('out-body');
+  const outDot   = document.getElementById('out-dot');
+  const outLabel = document.getElementById('out-label');
+
+  if (cls === 'error') {
+    outDot.style.background = 'var(--nay)';
+    outLabel.textContent = 'Error';
+    outBody.innerHTML = `<div class="err-block">${esc(errMsg)}</div>`;
+    outPanel.classList.add('visible');
+    return;
+  }
+
+  outDot.style.background = cls === 'yea' ? 'var(--yea)' : cls === 'nay' ? 'var(--nay)' : 'var(--abs)';
+  outLabel.textContent = 'Result';
+
+  const chips = [
+    dec.member   ? `<span class="vote-chip">member <span>${esc(dec.member)}</span></span>`     : '',
+    dec.bill     ? `<span class="vote-chip">bill <span>${esc(dec.bill)}</span></span>`         : '',
+    dec.strategy ? `<span class="vote-chip">strategy <span>${esc(dec.strategy)}</span></span>` : '',
+  ].filter(Boolean).join('');
+
+  const badgeLabel = cls === 'yea' ? 'YEA' : cls === 'nay' ? 'NAY' : esc(dec.result || 'ABSTAIN');
+  const hasRaw = rawOutput && rawOutput.trim();
+  const tid = 'trace-' + Date.now();
+  const tgid = 'tgl-' + Date.now();
+
+  outBody.innerHTML = `
+    <div class="vote-hero">
+      <span class="vote-badge ${cls}">${badgeLabel}</span>
+      <div class="vote-chips">${chips}</div>
+    </div>
+
+    <div class="explanation">${buildExplanation(dec, cls)}</div>
+
+    ${hasRaw ? `
+      <div class="divider"></div>
+      <button class="trace-toggle" id="${tgid}" onclick="toggleTrace('${tid}','${tgid}')">
+        <span id="arr-${tid}">▶</span> raw output
+      </button>
+      <div class="trace-block" id="${tid}">${esc(rawOutput)}</div>
+    ` : ''}
+  `;
+
+  outPanel.classList.add('visible');
+  outPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+function toggleTrace(traceId, toggleId) {
+  const block = document.getElementById(traceId);
+  const open  = block.classList.toggle('open');
+  document.getElementById('arr-' + traceId).textContent = open ? '▼' : '▶';
+}
+
+function clearAll() {
+  document.getElementById('member').value = '';
+  document.getElementById('bill').value = '';
+  ['quiet','diagnose'].forEach(key => {
+    document.getElementById('opt-' + key).checked = false;
+    document.getElementById('lbl-' + key).classList.remove('active');
+    document.getElementById('chk-' + key).textContent = '';
+  });
+  document.getElementById('out-panel').classList.remove('visible');
+  document.getElementById('out-body').innerHTML = '';
+}
+
+function esc(s) {
+  return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+</script>
+</body>
+</html>
