@@ -97,6 +97,9 @@ class Decision:
                 print(f"Reasons:  {self.reason}")
             if self.downside:
                 print(f"Downside: {self.downside}")
+            if self.explanation:
+                print("Explanation:")
+                print(self.explanation)
         else:
             print("Status:   No decision reached yet.")
         print("-" * 25)

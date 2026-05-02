@@ -321,7 +321,7 @@
       "relations": [
         ["ADA", "CON", "B", "MEMBER.641", "MEMBER"], ["ACLU", "CON", "B", "MEMBER.641", "MEMBER"],
         ["COPE", "CON", "B", "MEMBER.641", "MEMBER"], ["LCV", "PRO", "C", "MEMBER.641", "MEMBER"],
-        ["ACU", "PRO", "B", "MEMBER.641", "MEMBER"], ["NTU", "CON", "C", "MEMBER.641", "MEMBER"],
+        ["ACU", "PRO", "B", "MEMBER.641", "MEMBER"], ["NTU", "PRO", "C", "MEMBER.641", "MEMBER"],
         ["NSI", "PRO", "A", "MEMBER.641", "MEMBER"], ["REPUBLICANS", "PRO", "C", "MEMBER.641", "MEMBER"]
       ]
     },
@@ -1871,7 +1871,7 @@
       "relations": [
         ["ADA", "CON", "C", "MEMBER.1041", "MEMBER"], ["COPE", "CON", "C", "MEMBER.1041", "MEMBER"],
         ["CFA", "PRO", "C", "MEMBER.1041", "MEMBER"], ["LCV", "PRO", "C", "MEMBER.1041", "MEMBER"],
-        ["ACU", "CON", "C", "MEMBER.1041", "MEMBER"], ["NTU", "CON", "C", "MEMBER.1041", "MEMBER"],
+        ["ACU", "CON", "C", "MEMBER.1041", "MEMBER"], ["NTU", "PRO", "C", "MEMBER.1041", "MEMBER"],
         ["NSI", "PRO", "C", "MEMBER.1041", "MEMBER"], ["COC", "PRO", "C", "MEMBER.1041", "MEMBER"],
         ["CEI", "CON", "C", "MEMBER.1041", "MEMBER"], ["DEMOCRATS", "CON", "C", "MEMBER.1041", "MEMBER"],
         ["REPUBLICANS", "PRO", "C", "MEMBER.1041", "MEMBER"], ["COUNTRY", "PRO", "C", "MEMBER.1041", "MEMBER"]

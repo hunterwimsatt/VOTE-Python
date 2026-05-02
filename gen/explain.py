@@ -30,7 +30,7 @@ def explain_to_audience(decision, group_id=None):
     if sarcasm():
         return sarcastic_explanation(decision)
 
-    lead = preamble(decision)
+    decision.explanation_preamble = preamble(decision)
     rationale = english_rationale(decision)
     audience = f" Audience focus: {group_id}." if group_id else ""
-    return f"{lead}\n{rationale}{audience}"
+    return f"{rationale}{audience}"

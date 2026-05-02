@@ -113,11 +113,13 @@ class Database:
             # Default sort by name or symbol
             def default_key(x):
                 if isinstance(x, dict):
-                    return x.get('name', x.get('symbol', ''))
-                return getattr(x, 'name', getattr(x, 'symbol', ''))
+                    return x.get('sort_key', x.get('rank', x.get('name', x.get('symbol', ''))))
+                if hasattr(x, 'get_sort_key'):
+                    return x.get_sort_key()
+                return getattr(x, 'sort_key', getattr(x, 'rank', getattr(x, 'name', getattr(x, 'symbol', ''))))
             key_func = default_key
 
-        self.all_items.sort(key=key_func)
+        self.all_items = self._lisp_msort(self.all_items, key_func)
 
         # Update the 'index' attribute on all items (1-based to match Lisp UI)
         for i, item in enumerate(self.all_items):
@@ -125,6 +127,49 @@ class Database:
                 item.index = i
             elif isinstance(item, dict):
                 item['index'] = i
+
+    def _lisp_inorder(self, left, right, key_func):
+        left_key = key_func(left)
+        right_key = key_func(right)
+
+        if left_key is None:
+            left_key = ""
+        if right_key is None:
+            right_key = ""
+
+        if isinstance(left_key, (int, float)) and isinstance(right_key, (int, float)):
+            return left_key < right_key
+
+        return str(left_key) < str(right_key)
+
+    def _lisp_msort(self, items, key_func):
+        def smerge(left, right):
+            if not left:
+                return list(right)
+            if not right:
+                return list(left)
+            if self._lisp_inorder(left[0], right[0], key_func):
+                return [left[0]] + smerge(left[1:], right)
+            return [right[0]] + smerge(left, right[1:])
+
+        def sort_add(x, tmplist):
+            if not tmplist:
+                return [x]
+            if not tmplist[0]:
+                return [x] + tmplist[1:]
+            return [None] + sort_add(smerge(x, tmplist[0]), tmplist[1:])
+
+        def sort2(lst, tmplist):
+            if not lst:
+                return sort3(tmplist, [])
+            return sort2(lst[1:], sort_add([lst[0]], tmplist))
+
+        def sort3(lst, tmplist):
+            if not lst:
+                return tmplist
+            return sort3(lst[1:], smerge(lst[0], tmplist))
+
+        return sort2(list(items or []), [])
 
     def remove_item(self, predicate):
         """

@@ -39,16 +39,20 @@ def gen_get_feature(obj, feature, default=None):
 
 
 def gen_pronoun(obj, case="NOM"):
-    person = str(gen_get_feature(obj, "person", "3")).upper()
-    number = "SING" if singular(obj) else "PLUR"
-    gender = str(gen_get_feature(obj, "gender", "ANY")).upper()
+    """
+    Lisp parity (per gen-pronoun in lisp/gen/nouns.lisp, updated 3/9/2022):
+    The current Lisp implementation hardcodes male/singular/third/human and
+    ignores the underlying object's actual features. Mirror that behavior
+    here so that members are always referred to with male singular pronouns
+    ("he"/"him"/"his"). Plural objects still degrade gracefully via the
+    pronoun_alist lookups below.
+    """
     case = str(case).upper()
-
-    key = (person, number, gender, case)
-    if key in pronoun_alist:
-        return pronoun_alist[key]
-    key2 = (person, number, "ANY", case)
-    return pronoun_alist.get(key2, "they" if case == "NOM" else "them")
+    if obj is not None and not singular(obj):
+        key_plur = ("3", "PLUR", "ANY", case)
+        return pronoun_alist.get(key_plur, "they" if case == "NOM" else "them")
+    key = ("3", "SING", "MALE", case)
+    return pronoun_alist.get(key, "he" if case == "NOM" else "him")
 
 
 def gen_np(obj, case="NOM"):

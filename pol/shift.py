@@ -24,32 +24,53 @@ def divided_groups(decision):
     no_credo = getattr(decision, "MI_credo", None) is None
     beliefs = getattr(getattr(decision, "member", None), "credo", []) or []
 
-    fors = _remove_intersection(group_for, group_agn)
-    agns = _remove_intersection(group_agn, group_for)
+    fors = _remove_intersection(group_for, group_agn, decision)
+    agns = _remove_intersection(group_agn, group_for, decision)
 
     if fors and agns and no_credo and beliefs:
         return resolve_credo_conflicts(decision, fors=fors, agns=agns)
     return None
 
 
-def _remove_intersection(left, right):
-    return [s for s in (left or []) if not any(stance_relation_alike(s, r) for r in (right or []))]
+def _remove_intersection(left, right, decision):
+    return [s for s in (left or []) if not any(stance_relation_alike(s, r, decision) for r in (right or []))]
 
 
 def equal_stance_rel_import(st1, st2):
     return _stance_importance(st1) == _stance_importance(st2)
 
 
-def stance_relation_alike(st1, st2):
+def _relation_side(decision, stance):
+    member = getattr(decision, "member", None)
+    if not member:
+        return ""
+    rels = getattr(member, "relations", []) or []
+    group_symbol = str(stance[3]).upper() if isinstance(stance, (list, tuple)) and len(stance) > 3 else ""
+    for rel in rels:
+        if isinstance(rel, dict):
+            target = rel.get("target") or rel.get("group")
+            side = rel.get("side")
+        elif isinstance(rel, (list, tuple)):
+            target = rel[0] if len(rel) > 0 else None
+            side = rel[1] if len(rel) > 1 else None
+        else:
+            target = getattr(rel, "target", getattr(rel, "group", None))
+            side = getattr(rel, "side", None)
+        if target and str(target).upper() == group_symbol:
+            return str(side or "").upper()
+    return ""
+
+
+def stance_relation_alike(st1, st2, decision):
     if not (isinstance(st1, (list, tuple)) and isinstance(st2, (list, tuple))):
         return False
     source1 = str(st1[3]).upper() if len(st1) > 3 else ""
     source2 = str(st2[3]).upper() if len(st2) > 3 else ""
-    db1 = str(st1[4]).upper() if len(st1) > 4 else ""
-    db2 = str(st2[4]).upper() if len(st2) > 4 else ""
-    side1 = _stance_side(st1)
-    side2 = _stance_side(st2)
-    return source1 == source2 and db1 == db2 and side1 == side2
+    side1 = _relation_side(decision, st1)
+    side2 = _relation_side(decision, st2)
+    if not side1 or not side2:
+        return False
+    return source1 == source2 and side1 == side2
 
 
 def stance_opposite(s1, s2):
@@ -99,11 +120,27 @@ def _lookup_group_stances(decision, group_symbol):
         return []
 
     key = str(group_symbol or "").upper()
+    if not key:
+        return []
+    # LISP parity: `get-node` resolves a name through a hash bucket and
+    # `get-node-from-list` prefers the entry whose `synonyms` list contains
+    # the lookup name.  In our data, e.g. `'COPE` matches both AFL-CIO
+    # (keyword-only, no stances) and the Committee on Political Education
+    # group (synonym, has stances). The LISP semantics select the latter.
+    fallback = None
     for group in groups_db.all_items:
         symbol = str(getattr(group, "symbol", "")).upper()
         name = str(getattr(group, "name", "")).upper()
-        if key and key in {symbol, name}:
+        synonyms = [str(s).upper() for s in (getattr(group, "synonyms_list", []) or [])]
+        keywords = [str(s).upper() for s in (getattr(group, "keywords", []) or [])]
+        if key == symbol:
             return list(getattr(group, "stances", []) or [])
+        if key in synonyms or key == name:
+            return list(getattr(group, "stances", []) or [])
+        if key in keywords and fallback is None:
+            fallback = group
+    if fallback is not None:
+        return list(getattr(fallback, "stances", []) or [])
     return []
 
 

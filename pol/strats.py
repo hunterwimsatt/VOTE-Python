@@ -21,6 +21,13 @@ def _stance_issue(stance):
     return ""
 
 
+def _stance_side(stance):
+    if isinstance(stance, (list, tuple)) and len(stance) > 1:
+        side = str(stance[1]).upper()
+        return {"FOR": "PRO", "AGN": "CON"}.get(side, side)
+    return ""
+
+
 def _stance_source(stance):
     if isinstance(stance, (list, tuple)) and len(stance) > 3:
         return str(stance[3]).upper()
@@ -48,6 +55,123 @@ def _top_importance(stances, default="D"):
         if value == best:
             return label
     return default
+
+
+_issue_synonym_index_cache = {}
+
+
+def _build_issue_synonym_index(decision):
+    """LISP `reveal-issue` resolves a stance's issue symbol through the issue
+    database's synonym table.  Two stances whose issue tokens are different
+    synonyms of the same canonical issue (e.g. `BILL-OF-RIGHTS` and
+    `CONSTITUTION` -> ISSUE.2591) are considered to match.  Build a
+    canonical-symbol lookup so `_stances_match` mirrors that behaviour."""
+    manager = getattr(decision, "manager", None) or getattr(decision, "_manager", None)
+    if manager is None:
+        return None
+    cached = _issue_synonym_index_cache.get(id(manager))
+    if cached is not None:
+        return cached
+    issues_db = getattr(manager, "databases", {}).get("ISSUES") if manager else None
+    if not issues_db:
+        return None
+    index = {}
+    for issue in getattr(issues_db, "all_items", []) or []:
+        symbol = str(getattr(issue, "symbol", "") or "").upper()
+        if not symbol:
+            continue
+        index[symbol] = symbol
+        name = str(getattr(issue, "name", "") or "").upper()
+        if name:
+            index.setdefault(name, symbol)
+        synonyms = getattr(issue, "synonyms_list", None)
+        if synonyms is None:
+            synonyms = getattr(issue, "synonyms", []) or []
+        for syn in synonyms:
+            key = str(syn or "").upper()
+            if key:
+                index.setdefault(key, symbol)
+    _issue_synonym_index_cache[id(manager)] = index
+    return index
+
+
+def _resolve_issue_symbol(decision, token):
+    if not token:
+        return ""
+    key = str(token).upper()
+    index = _build_issue_synonym_index(decision)
+    if not index:
+        return key
+    return index.get(key, key)
+
+
+def _stances_match(stance_a, stance_b, decision=None):
+    if decision is not None:
+        a = _resolve_issue_symbol(decision, _stance_issue(stance_a))
+        b = _resolve_issue_symbol(decision, _stance_issue(stance_b))
+    else:
+        a = _stance_issue(stance_a)
+        b = _stance_issue(stance_b)
+    return a == b and _stance_side(stance_a) == _stance_side(stance_b)
+
+
+def _firm_decision(decision, side, reasons=None, downside=None):
+    decision.result = str(side).upper() if side else None
+    decision.reason = list(reasons or [])
+    decision.downside = list(downside or [])
+    return True
+
+
+def _set_decision_outcome(decision, side):
+    side = str(side).upper() if side else None
+    if side == "FOR":
+        reasons = getattr(decision, "for_stances", []) or []
+        downside = getattr(decision, "agn_stances", []) or []
+    elif side == "AGN":
+        reasons = getattr(decision, "agn_stances", []) or []
+        downside = getattr(decision, "for_stances", []) or []
+    else:
+        reasons = []
+        downside = []
+    return _firm_decision(decision, side, reasons, downside)
+
+
+def _get_mi_level(decision, side):
+    stances = getattr(decision, "for_stances", []) if side == "FOR" else getattr(decision, "agn_stances", [])
+    return _top_importance(stances or [], default="D")
+
+
+def _get_mi_bill_level(decision, side):
+    bill = getattr(decision, "bill", None)
+    if not bill:
+        return None
+    stances = getattr(bill, "stance_for", []) if side == "FOR" else getattr(bill, "stance_agn", [])
+    return _top_importance(stances or [], default=None)
+
+
+def _match_con_rel_stances_for_agn(decision, side):
+    bill = getattr(decision, "bill", None)
+    member = getattr(decision, "member", None)
+    if not bill or not member:
+        return []
+    bill_stances = getattr(bill, "stance_for", []) if side == "FOR" else getattr(bill, "stance_agn", [])
+    con_rel_stances = getattr(member, "con_rel_stances", []) or []
+    matches = []
+    for bill_stance in bill_stances or []:
+        for rel_stance in con_rel_stances:
+            if _stances_match(bill_stance, rel_stance, decision):
+                matches.append(rel_stance)
+    return matches
+
+
+def _update_con_rel_stances(decision):
+    decision.con_rel_for_stances = _match_con_rel_stances_for_agn(decision, "FOR")
+    decision.con_rel_agn_stances = _match_con_rel_stances_for_agn(decision, "AGN")
+
+
+def _get_mi_con_rel_level(decision, side):
+    stances = getattr(decision, "con_rel_for_stances", []) if side == "FOR" else getattr(decision, "con_rel_agn_stances", [])
+    return _top_importance(stances or [], default=None)
 
 
 def majority(decision):
@@ -85,7 +209,11 @@ def strat_popular(decision, strat=None):
 
 
 def strat_inconsistent_constituency(decision, strat=None):
-    return bool(divided_groups(decision)) and consensus(decision) is not None
+    source_conflicts = getattr(decision, "split_group", []) or []
+    result = consensus(decision)
+    if source_conflicts and result:
+        return _set_decision_outcome(decision, result)
+    return False
 
 
 def strat_non_partisan(decision, strat=None):
@@ -102,23 +230,33 @@ def strat_non_partisan(decision, strat=None):
     opposing_groups = getattr(decision, "group_agn", []) if credo_side == "FOR" else getattr(decision, "group_for", [])
     party_token = "DEMOCRATS" if party.startswith("DEM") else "REPUBLICANS"
     party_conflict = any(_stance_source(s) == party_token for s in (opposing_groups or []))
-    return party_conflict and _top_importance(credo_stances) == "A"
+    if party_conflict and _top_importance(credo_stances) == "A":
+        return _set_decision_outcome(decision, credo_side)
+    return False
 
 
 def strat_not_constitutional(decision, strat=None):
     _, agn_stances = _stances(decision)
     if consensus(decision) != "AGN":
         return False
-    return any(_stance_issue(s) == "CONSTITUTION" for s in agn_stances)
+    if any(_stance_issue(s) == "CONSTITUTION" for s in agn_stances):
+        return _set_decision_outcome(decision, "AGN")
+    return False
 
 
 def strat_unimportant_bill(decision, strat=None):
     bill = getattr(decision, "bill", None)
-    return str(getattr(bill, "importance", "C")).upper() == "C" and consensus(decision) is not None
+    result = consensus(decision)
+    if str(getattr(bill, "importance", "C")).upper() == "C" and result:
+        return _set_decision_outcome(decision, result)
+    return False
 
 
 def strat_balance_the_books(decision, strat=None):
-    return majority(decision) is not None and bool(getattr(decision, "split_record", False))
+    result = majority(decision)
+    if result and bool(getattr(decision, "split_record", False)):
+        return _set_decision_outcome(decision, result)
+    return False
 
 
 def strat_best_for_country(decision, strat=None):
@@ -130,12 +268,15 @@ def strat_best_for_country(decision, strat=None):
     country_for = any(_stance_source(s) == "COUNTRY" for s in group_for)
     country_agn = any(_stance_source(s) == "COUNTRY" for s in group_agn)
     if result == "FOR":
-        return country_for and not country_agn
-    return country_agn and not country_for
+        return _set_decision_outcome(decision, result) if country_for and not country_agn else False
+    return _set_decision_outcome(decision, result) if country_agn and not country_for else False
 
 
 def strat_change_of_heart(decision, strat=None):
-    return majority(decision) is not None and bool(getattr(decision, "split_credo", False))
+    result = majority(decision)
+    if result and bool(getattr(decision, "split_credo", False)):
+        return _set_decision_outcome(decision, result)
+    return False
 
 
 def strat_inoculation(decision, strat=None):
@@ -147,7 +288,9 @@ def strat_inoculation(decision, strat=None):
     if not (group_for and group_agn):
         return False
     combined = group_for + group_agn
-    return _importance_value(_top_importance(combined, default="D")) < _importance_value("B")
+    if _importance_value(_top_importance(combined, default="D")) < _importance_value("B"):
+        return _set_decision_outcome(decision, result)
+    return False
 
 
 def strat_could_not_pass(decision, strat=None):
@@ -158,10 +301,14 @@ def strat_could_not_pass(decision, strat=None):
     if isinstance(tally, (list, tuple)):
         # Common shape from translated data: ["PASSED"|"FAILED", FOR_COUNT, AGN_COUNT, ...]
         if len(tally) >= 3 and isinstance(tally[1], (int, float)) and isinstance(tally[2], (int, float)):
-            return tally[2] != 0 and (tally[1] / tally[2]) < 1
+            if tally[2] != 0 and (tally[1] / tally[2]) < 1:
+                return _set_decision_outcome(decision, "AGN")
+            return False
         # Fallback shape: [FOR_COUNT, AGN_COUNT]
         if len(tally) >= 2 and isinstance(tally[0], (int, float)) and isinstance(tally[1], (int, float)):
-            return tally[1] != 0 and (tally[0] / tally[1]) < 1
+            if tally[1] != 0 and (tally[0] / tally[1]) < 1:
+                return _set_decision_outcome(decision, "AGN")
+            return False
     return False
 
 
@@ -169,19 +316,22 @@ def strat_minimize_adverse_effects(decision, strat=None):
     result = majority(decision)
     if not result:
         return False
-    up_stances = getattr(decision, "for_stances", []) if result == "FOR" else getattr(decision, "agn_stances", [])
-    down_stances = getattr(decision, "agn_stances", []) if result == "FOR" else getattr(decision, "for_stances", [])
-    return _importance_value(_top_importance(up_stances, default="D")) > _importance_value(_top_importance(down_stances, default="D"))
+    up_level = _get_mi_level(decision, result)
+    down_level = _get_mi_level(decision, "AGN" if result == "FOR" else "FOR")
+    if _importance_value(up_level) > _importance_value(down_level):
+        return _set_decision_outcome(decision, result)
+    return False
 
 
 def strat_not_good_enough(decision, strat=None):
     result = majority(decision)
     if result != "FOR":
         return False
-    up_stances = getattr(decision, "for_stances", []) or []
-    bill = getattr(decision, "bill", None)
-    bill_for = getattr(bill, "stance_for", []) or []
-    return _importance_value(_top_importance(up_stances, default="D")) > _importance_value(_top_importance(bill_for, default="D"))
+    up_level = _get_mi_level(decision, "FOR")
+    bill_level = _get_mi_bill_level(decision, "FOR")
+    if bill_level and _importance_value(up_level) > _importance_value(bill_level):
+        return _set_decision_outcome(decision, "AGN")
+    return False
 
 
 def strat_partisan(decision, strat=None):
@@ -189,39 +339,28 @@ def strat_partisan(decision, strat=None):
     result = majority(decision)
     if not member or not result:
         return False
-    con_rels = getattr(member, "con_rel_stances", []) or []
-    if not con_rels:
-        return False
-
-    side = "CON" if result == "FOR" else "PRO"
-    bill_stances = getattr(getattr(decision, "bill", None), "stance_for", []) if result == "FOR" else getattr(getattr(decision, "bill", None), "stance_agn", [])
-    matched = []
-    for rel_stance in con_rels:
-        if not isinstance(rel_stance, (list, tuple)) or len(rel_stance) < 2:
-            continue
-        if str(rel_stance[1]).upper() != side:
-            continue
-        rel_issue = _stance_issue(rel_stance)
-        for bill_stance in bill_stances or []:
-            if _stance_issue(bill_stance) == rel_issue:
-                matched.append(rel_stance)
-                break
-
-    if not matched:
-        return False
-
-    up_stances = getattr(decision, "for_stances", []) if result == "FOR" else getattr(decision, "agn_stances", [])
-    return _importance_value(_top_importance(up_stances, default="D")) < _importance_value(_top_importance(matched, default="D"))
+    _update_con_rel_stances(decision)
+    mi_up = _get_mi_level(decision, result)
+    opposite = "AGN" if result == "FOR" else "FOR"
+    mi_con = _get_mi_con_rel_level(decision, opposite)
+    if mi_con and _importance_value(mi_up) < _importance_value(mi_con):
+        return _set_decision_outcome(decision, result)
+    return False
 
 
 def strat_shifting_alliances(decision, strat=None):
     result = divided_groups(decision)
     setattr(decision, "_shifting_alliances_result", result)
-    return result is not None
+    if result is not None:
+        return _set_decision_outcome(decision, result)
+    return False
 
 
 def strat_simple_consensus(decision, strat=None):
-    return consensus(decision) is not None
+    result = consensus(decision)
+    if result:
+        return _set_decision_outcome(decision, result)
+    return False
 
 
 def strat_deeper_analysis(decision, strat=None):
@@ -233,17 +372,24 @@ def strat_deeper_analysis2(decision, strat=None):
 
 
 def strat_simple_majority(decision, strat=None):
-    return majority(decision) is not None
+    result = majority(decision)
+    if result:
+        return _set_decision_outcome(decision, result)
+    return False
 
 
 def strat_normative(decision, strat=None):
     for_norms = getattr(decision, "for_bnorms", []) or []
     agn_norms = getattr(decision, "agn_bnorms", []) or []
-    return (not for_norms and bool(agn_norms)) or (not agn_norms and bool(for_norms))
+    if not for_norms and agn_norms:
+        return _firm_decision(decision, "AGN", agn_norms, [])
+    if not agn_norms and for_norms:
+        return _firm_decision(decision, "FOR", for_norms, [])
+    return False
 
 
 def strat_no_decision(decision, strat=None):
-    return True
+    return _firm_decision(decision, None, [], [])
 
 
 def strat_party(decision, strat=None):

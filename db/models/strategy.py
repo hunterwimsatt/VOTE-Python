@@ -16,6 +16,7 @@ class Strategy:
         self.date_closed = self._parse_date(kwargs.get('date_closed'))
 
         self.name = kwargs.get('name', '')
+        self.sort_key = kwargs.get('sort_key')
         self.synonyms_list = kwargs.get('synonyms', [])
         self.rank = kwargs.get('rank', 'C')
 
@@ -53,7 +54,11 @@ class Strategy:
         return names
 
     def get_sort_key(self):
-        return f"{self.rank}:{self.name}" if self.rank else (self.name or self.symbol or '')
+        if self.sort_key:
+            return self.sort_key
+        if self.rank:
+            return self.rank
+        return self.name or self.symbol or ''
 
     def print_header(self):
         stat_char = " " if str(self.status).upper().startswith(('A', 'O')) else str(self.status)[:1]

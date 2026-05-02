@@ -2,6 +2,7 @@ import random
 
 
 context = None
+_pick_mode = None
 
 plural_alist = {
     "person": "people",
@@ -21,7 +22,16 @@ record = "RECORD"
 regular_verb_alist = {}
 regular_e_verb_alist = {}
 irregular_tense_alist = {
-    "be": {"past": "was", "past_plur": "were", "past_participle": "been", "gerund": "being", "third": "is"},
+    "be": {
+        "past": "was",
+        "past_plur": "were",
+        "past_participle": "been",
+        "gerund": "being",
+        "third": "is",
+        "first_sing": "am",
+        "plur": "are",
+        "second": "are",
+    },
     "have": {"past": "had", "past_participle": "had", "gerund": "having", "third": "has"},
     "do": {"past": "did", "past_participle": "done", "gerund": "doing", "third": "does"},
 }
@@ -49,7 +59,15 @@ bill_np = None
 issue_np = None
 
 
+def set_pick_mode(mode):
+    """Set deterministic mode for gen_pick_one (e.g., 'first' or None)."""
+    global _pick_mode
+    _pick_mode = mode
+
+
 def gen_pick_one(*choices):
     if not choices:
         return None
+    if _pick_mode == "first":
+        return choices[0]
     return random.choice(list(choices))

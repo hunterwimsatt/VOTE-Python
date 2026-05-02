@@ -16,6 +16,7 @@
     --border: rgba(100,160,255,0.1);
     --border-hover: rgba(100,160,255,0.22);
     --accent: #5ab4ff;
+    --accent-dim: rgba(90,180,255,0.16);
     --accent-dim2: rgba(90,180,255,0.06);
     --text: #d6e4f7;
     --text-muted: #5a7a9e;
@@ -34,9 +35,9 @@
   html { font-family: var(--sans); background: var(--bg); color: var(--text); min-height: 100vh; }
   body { display: flex; flex-direction: column; min-height: 100vh; }
 
-  .shell { max-width: 780px; margin: 0 auto; padding: 3rem 2rem 4rem; flex: 1; }
+  .shell { max-width: 820px; margin: 0 auto; padding: 3rem 2rem 4rem; flex: 1; width: 100%; }
 
-  .hdr { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 3rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+  .hdr { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 3rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); gap: 1rem; }
   .hdr-tag { font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em; color: var(--accent); text-transform: uppercase; margin-bottom: 6px; }
   .hdr-title { font-family: var(--mono); font-size: 22px; font-weight: 400; color: var(--text); }
   .hdr-title em { color: var(--accent); font-style: normal; }
@@ -78,7 +79,7 @@
   .out-panel.visible { display: block; }
 
   /* Result */
-  .vote-hero { display: flex; align-items: center; gap: 16px; padding: 0.25rem 0 1rem; animation: fadeUp 0.3s ease both; }
+  .vote-hero { display: flex; align-items: center; gap: 16px; padding: 0.25rem 0 1rem; flex-wrap: wrap; animation: fadeUp 0.3s ease both; }
   @keyframes fadeUp { from { opacity:0; transform: translateY(8px); } to { opacity:1; transform: translateY(0); } }
 
   .vote-badge { font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; padding: 5px 14px; border-radius: 20px; font-weight: 500; text-transform: uppercase; flex-shrink: 0; }
@@ -90,30 +91,48 @@
   .vote-chip { font-family: var(--mono); font-size: 11px; padding: 3px 10px; background: var(--surface2); border: 1px solid var(--border); border-radius: 20px; color: var(--text-muted); }
   .vote-chip span { color: var(--text); }
 
-  .explanation { background: var(--accent-dim2); border: 1px solid rgba(90,180,255,0.12); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 12px; font-size: 14px; color: var(--text); line-height: 1.75; animation: fadeUp 0.35s 0.05s ease both; }
-  .explanation strong { font-weight: 500; }
-  .explanation .hi-yea { color: var(--yea); }
-  .explanation .hi-nay { color: var(--nay); }
-  .explanation .hi-abs { color: var(--abs); }
+  .summary { background: var(--accent-dim2); border: 1px solid rgba(90,180,255,0.12); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 12px; font-size: 14px; color: var(--text); line-height: 1.75; animation: fadeUp 0.35s 0.05s ease both; }
+  .summary strong { font-weight: 500; }
+  .summary .hi-yea { color: var(--yea); }
+  .summary .hi-nay { color: var(--nay); }
+  .summary .hi-abs { color: var(--abs); }
 
   .divider { height: 1px; background: var(--border); margin: 12px 0; }
 
-  .trace-toggle { font-family: var(--mono); font-size: 11px; color: var(--text-muted); background: none; border: none; cursor: pointer; padding: 0; letter-spacing: 0.06em; text-transform: uppercase; display: flex; align-items: center; gap: 6px; transition: color 0.15s; }
-  .trace-toggle:hover { color: var(--text); }
-  .trace-block { background: var(--surface2); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; font-family: var(--mono); font-size: 11.5px; color: var(--text-muted); line-height: 1.7; max-height: 280px; overflow-y: auto; white-space: pre-wrap; word-break: break-all; margin-top: 8px; display: none; }
-  .trace-block.open { display: block; animation: fadeUp 0.2s ease both; }
-  .trace-block::-webkit-scrollbar { width: 4px; }
-  .trace-block::-webkit-scrollbar-thumb { background: var(--border-hover); border-radius: 2px; }
+  /* Collapsible disclosures */
+  .disclose { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface2); margin-top: 10px; overflow: hidden; transition: border-color 0.15s; }
+  .disclose:hover { border-color: var(--border-hover); }
+  .disclose-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 14px; cursor: pointer; user-select: none; font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); transition: color 0.15s; }
+  .disclose-head:hover { color: var(--text); }
+  .disclose-head.open { color: var(--accent); border-bottom: 1px solid var(--border); }
+  .disclose-head .left { display: flex; align-items: center; gap: 8px; }
+  .disclose-head .arr { display: inline-block; transition: transform 0.18s; font-size: 9px; color: inherit; }
+  .disclose-head.open .arr { transform: rotate(90deg); }
+  .disclose-head .meta { font-size: 10px; color: var(--text-dim); letter-spacing: 0.04em; text-transform: none; }
+  .disclose-body { display: none; padding: 14px 16px; }
+  .disclose-body.open { display: block; animation: fadeUp 0.18s ease both; }
+
+  /* Rationale */
+  .rationale-intro { font-size: 12px; color: var(--text-muted); margin-bottom: 12px; line-height: 1.7; font-family: var(--mono); letter-spacing: 0.02em; }
+  .rationale-body { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; font-size: 14px; color: var(--text); line-height: 1.75; }
+  .rationale-body p { margin: 0; }
+  .rationale-body p + p { margin-top: 0.85em; }
+
+  /* Raw trace */
+  .trace-block { font-family: var(--mono); font-size: 11.5px; color: var(--text-muted); line-height: 1.65; max-height: 380px; overflow: auto; white-space: pre; }
+  .trace-block::-webkit-scrollbar { width: 6px; height: 6px; }
+  .trace-block::-webkit-scrollbar-thumb { background: var(--border-hover); border-radius: 3px; }
 
   .err-block { background: var(--nay-bg); border: 1px solid rgba(240,96,96,0.25); border-radius: var(--radius); padding: 12px 14px; font-family: var(--mono); font-size: 12px; color: var(--nay); line-height: 1.6; }
 
   footer { border-top: 1px solid var(--border); padding: 1rem 2rem; }
   .ft-txt { font-family: var(--mono); font-size: 11px; color: var(--text-dim); }
 
-  @media (max-width: 560px) {
+  @media (max-width: 600px) {
     .shell { padding: 1.5rem 1rem 3rem; }
     .fields { grid-template-columns: 1fr; }
     .hdr { flex-direction: column; gap: 10px; }
+    .vote-hero { gap: 10px; }
   }
 </style>
 </head>
@@ -124,9 +143,9 @@
     <div class="hdr-left">
       <div class="hdr-tag">simulation</div>
       <div class="hdr-title"><em>VOTE</em> in Python</div>
-      <div class="hdr-desc">Professor Slade's VOTE System — Python Migration</div>
+      <div class="hdr-desc">Stephen Slade's VOTE program &mdash; Python migration</div>
     </div>
-    <div class="hdr-badge" id="server-status">connecting…</div>
+    <div class="hdr-badge" id="server-status">connecting&hellip;</div>
   </header>
 
   <div class="panel">
@@ -135,11 +154,11 @@
       <div class="fields">
         <div class="field">
           <div class="field-label">Member</div>
-          <input type="text" id="member" placeholder="UDALL · Morris K. Udall · surname" autocomplete="off" />
+          <input type="text" id="member" placeholder="UDALL &middot; Morris K. Udall &middot; MEMBER.1025" autocomplete="off" />
         </div>
         <div class="field">
           <div class="field-label">Bill</div>
-          <input type="text" id="bill" placeholder="HR-2978 · bill number · name" autocomplete="off" />
+          <input type="text" id="bill" placeholder="HR-2978 &middot; Flag Desecration &middot; BILL.155" autocomplete="off" />
         </div>
       </div>
     </div>
@@ -152,23 +171,18 @@
         <label class="toggle-label" id="lbl-quiet">
           <input type="checkbox" id="opt-quiet" />
           <span class="toggle-check" id="chk-quiet"></span>
-          Quiet mode
-        </label>
-        <label class="toggle-label" id="lbl-diagnose">
-          <input type="checkbox" id="opt-diagnose" />
-          <span class="toggle-check" id="chk-diagnose"></span>
-          Diagnose
+          Basic mode
         </label>
       </div>
       <div style="margin-top:10px;font-family:var(--mono);font-size:11px;color:var(--text-dim);line-height:1.6">
-        quiet — suppress stance/strategy trace &nbsp;·&nbsp; diagnose — print full signal diagnostics
+        basic &mdash; raw output panel shows the compact summary instead of the full LISP-style verbose trace
       </div>
     </div>
   </div>
 
   <div class="actions">
     <button class="btn-run" id="run-btn" onclick="runSim()">
-      <span id="btn-label">→ run simulation</span>
+      <span id="btn-label">&rarr; run simulation</span>
     </button>
     <button class="btn-sec" onclick="clearAll()">clear</button>
   </div>
@@ -185,39 +199,41 @@
 </div>
 
 <footer>
-  <span class="ft-txt">served by vote_server.py · <span id="api-url"></span></span>
+  <span class="ft-txt">served by vote_server.py &middot; <span id="api-url"></span></span>
 </footer>
 
 <script>
 const API = window.location.origin;
 document.getElementById('api-url').textContent = API;
 
-// Ping server
-fetch(API + '/api/vote', {
-  method: 'POST',
-  headers: { 'Content-Type': 'application/json' },
-  body: JSON.stringify({})
-}).then(r => {
-  setStatus('online', 'server online');
-}).catch(() => {
-  setStatus('offline', 'server offline');
-});
+// Health ping
+fetch(API + '/api/health')
+  .then(r => r.json())
+  .then(d => {
+    if (d.ok) {
+      setStatus('online', `online &middot; ${d.members} members &middot; ${d.bills} bills`);
+    } else {
+      setStatus('offline', 'server error');
+    }
+  })
+  .catch(() => setStatus('offline', 'server offline'));
 
-function setStatus(state, text) {
+function setStatus(state, html) {
   const el = document.getElementById('server-status');
-  el.textContent = text;
+  el.innerHTML = html;
   el.style.color = state === 'online' ? 'var(--accent)' : 'var(--nay)';
   el.style.borderColor = state === 'online' ? 'rgba(90,180,255,0.4)' : 'rgba(240,96,128,0.3)';
 }
 
-['quiet','diagnose'].forEach(key => {
+// Toggle wiring
+['quiet'].forEach(key => {
   const lbl = document.getElementById('lbl-' + key);
   const chk = document.getElementById('opt-' + key);
   const box = document.getElementById('chk-' + key);
   lbl.addEventListener('click', () => {
     chk.checked = !chk.checked;
     lbl.classList.toggle('active', chk.checked);
-    box.textContent = chk.checked ? '✓' : '';
+    box.textContent = chk.checked ? '\u2713' : '';
   });
 });
 
@@ -225,115 +241,131 @@ function setStatus(state, text) {
   document.getElementById(id).addEventListener('keydown', e => { if (e.key === 'Enter') runSim(); });
 });
 
-function parseDecision(text) {
-  const r = { member: null, bill: null, result: null, strategy: null };
-  text.split('\n').forEach(line => {
-    const l = line.trim();
-    if (l.startsWith('Member:'))   r.member   = l.slice(7).trim();
-    if (l.startsWith('Bill:'))     r.bill     = l.slice(5).trim();
-    if (l.startsWith('Result:'))   r.result   = l.slice(7).trim();
-    if (l.startsWith('Strategy:')) r.strategy = l.slice(9).trim();
-  });
-  return r;
-}
-
 function voteClass(r) {
   if (!r) return 'abs';
-  const u = r.toUpperCase();
-  if (u.includes('YEA') || u.includes('FOR') || u.includes('YES')) return 'yea';
-  if (u.includes('NAY') || u.includes('AGN') || u.includes('NO'))  return 'nay';
+  const u = String(r).toUpperCase();
+  if (u === 'YEA' || u === 'FOR' || u === 'YES') return 'yea';
+  if (u === 'NAY' || u === 'AGN' || u === 'NO')  return 'nay';
   return 'abs';
 }
 
-function buildExplanation(dec, cls) {
-  const member   = dec.member   ? `<strong>${esc(dec.member)}</strong>`   : 'The member';
-  const bill     = dec.bill     ? `<strong>${esc(dec.bill)}</strong>`     : 'the bill';
-  const strategy = dec.strategy ? ` The deciding strategy was <strong>${esc(dec.strategy)}</strong>.` : '';
-  const voteSpan = cls === 'yea'
-    ? '<span class="hi-yea">voted YEA</span>'
-    : cls === 'nay'
-    ? '<span class="hi-nay">voted NAY</span>'
-    : `<span class="hi-abs">returned ${esc(dec.result || 'no result')}</span>`;
-  return `${member} ${voteSpan} on ${bill}.${strategy}`;
+function buildSummary(data) {
+  const cls = data.vote_class || voteClass(data.result);
+  const memberName = data.member && (data.member.name || data.member.symbol) || 'The member';
+  const billName   = data.bill && (data.bill.name || data.bill.bnumber || data.bill.symbol) || 'this bill';
+  const memberHTML = `<strong>${esc(memberName)}</strong>`;
+  const billHTML   = `<strong>${esc(billName)}</strong>`;
+  const strategy   = data.strategy ? ` The deciding strategy was <strong>${esc(data.strategy)}</strong>.` : '';
+  let voteSpan;
+  if (cls === 'yea')      voteSpan = '<span class="hi-yea">voted YEA</span>';
+  else if (cls === 'nay') voteSpan = '<span class="hi-nay">voted NAY</span>';
+  else                    voteSpan = `<span class="hi-abs">returned ${esc(data.result || 'no result')}</span>`;
+  return `${memberHTML} ${voteSpan} on ${billHTML}.${strategy}`;
+}
+
+// The LISP / Python English rationale is hard-wrapped at column 60 with
+// loose mid-sentence newlines, so we un-wrap into flowing paragraphs.
+// Blank lines (`\n\n`) are preserved as real paragraph breaks; everything
+// else is treated as a soft wrap and collapsed to a single space.
+function paragraphsFromRationale(text) {
+  if (!text) return [];
+  const norm = text.replace(/\r/g, '').trim();
+  if (!norm) return [];
+  return norm
+    .split(/\n\s*\n+/)
+    .map(p => p.replace(/-\n/g, '-').replace(/\s*\n\s*/g, ' ').replace(/\s+/g, ' ').trim())
+    .filter(Boolean);
 }
 
 async function runSim() {
-  const member   = document.getElementById('member').value.trim();
-  const bill     = document.getElementById('bill').value.trim();
-  const quiet    = document.getElementById('opt-quiet').checked;
-  const diagnose = document.getElementById('opt-diagnose').checked;
-  const btn      = document.getElementById('run-btn');
-  const label    = document.getElementById('btn-label');
-  const outPanel = document.getElementById('out-panel');
-  const outBody  = document.getElementById('out-body');
-  const outDot   = document.getElementById('out-dot');
-  const outLabel = document.getElementById('out-label');
+  const member = document.getElementById('member').value.trim();
+  const bill   = document.getElementById('bill').value.trim();
+  const quiet  = document.getElementById('opt-quiet').checked;
+  const btn    = document.getElementById('run-btn');
+  const label  = document.getElementById('btn-label');
 
   if (!member || !bill) {
-    showResult('error', null, null, 'Both member and bill are required.');
+    showError('Both member and bill are required.');
     return;
   }
 
   btn.disabled = true;
-  label.innerHTML = '<span class="spinner"></span> simulating…';
+  label.innerHTML = '<span class="spinner"></span> simulating&hellip;';
 
   let data;
   try {
     const res = await fetch(API + '/api/vote', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ member, bill, quiet, diagnose }),
+      body: JSON.stringify({ member, bill, quiet }),
     });
     data = await res.json();
   } catch (e) {
     btn.disabled = false;
-    label.textContent = '→ run simulation';
-    showResult('error', null, null, 'Could not reach the server. Is vote_server.py running?');
+    label.textContent = '\u2192 run simulation';
+    showError('Could not reach the server. Is vote_server.py running?');
     return;
   }
 
   btn.disabled = false;
-  label.textContent = '→ run simulation';
+  label.textContent = '\u2192 run simulation';
 
-  if (data.error) {
-    showResult('error', null, null, data.error);
+  if (!data || data.error) {
+    showError((data && data.error) || 'Simulation failed.');
     return;
   }
 
-  const output = data.output || '';
-  const dec    = parseDecision(output);
-  const cls    = voteClass(dec.result);
-
-  showResult(cls, dec, output, null);
+  showResult(data);
 }
 
-function showResult(cls, dec, rawOutput, errMsg) {
+function showError(msg) {
+  const outPanel = document.getElementById('out-panel');
+  const outBody  = document.getElementById('out-body');
+  const outDot   = document.getElementById('out-dot');
+  const outLabel = document.getElementById('out-label');
+  outDot.style.background = 'var(--nay)';
+  outLabel.textContent = 'Error';
+  outBody.innerHTML = `<div class="err-block">${esc(msg)}</div>`;
+  outPanel.classList.add('visible');
+}
+
+function showResult(data) {
   const outPanel = document.getElementById('out-panel');
   const outBody  = document.getElementById('out-body');
   const outDot   = document.getElementById('out-dot');
   const outLabel = document.getElementById('out-label');
 
-  if (cls === 'error') {
-    outDot.style.background = 'var(--nay)';
-    outLabel.textContent = 'Error';
-    outBody.innerHTML = `<div class="err-block">${esc(errMsg)}</div>`;
-    outPanel.classList.add('visible');
-    return;
-  }
-
+  const cls = data.vote_class || voteClass(data.result);
   outDot.style.background = cls === 'yea' ? 'var(--yea)' : cls === 'nay' ? 'var(--nay)' : 'var(--abs)';
   outLabel.textContent = 'Result';
 
+  const m = data.member || {};
+  const b = data.bill   || {};
+  const memberLabel = m.name ? (m.symbol ? `${m.name} (${m.symbol})` : m.name) : (m.symbol || '');
+  const billLabel   = b.bnumber ? (b.name ? `${b.bnumber} \u00b7 ${b.name}` : b.bnumber) : (b.name || b.symbol || '');
+
   const chips = [
-    dec.member   ? `<span class="vote-chip">member <span>${esc(dec.member)}</span></span>`     : '',
-    dec.bill     ? `<span class="vote-chip">bill <span>${esc(dec.bill)}</span></span>`         : '',
-    dec.strategy ? `<span class="vote-chip">strategy <span>${esc(dec.strategy)}</span></span>` : '',
+    memberLabel  ? `<span class="vote-chip">member <span>${esc(memberLabel)}</span></span>`     : '',
+    billLabel    ? `<span class="vote-chip">bill <span>${esc(billLabel)}</span></span>`         : '',
+    data.strategy? `<span class="vote-chip">strategy <span>${esc(data.strategy)}</span></span>` : '',
   ].filter(Boolean).join('');
 
-  const badgeLabel = cls === 'yea' ? 'YEA' : cls === 'nay' ? 'NAY' : esc(dec.result || 'ABSTAIN');
-  const hasRaw = rawOutput && rawOutput.trim();
-  const tid = 'trace-' + Date.now();
-  const tgid = 'tgl-' + Date.now();
+  const badgeLabel = cls === 'yea' ? 'YEA' : cls === 'nay' ? 'NAY' : esc(data.result || 'ABSTAIN');
+
+  // Rationale: render as one block, preserving paragraph breaks and
+  // un-wrapping the LISP-style 60-column hard wrap into flowing prose.
+  const paragraphs = paragraphsFromRationale(data.explanation);
+  const rationaleHTML = paragraphs.length
+    ? `
+      <div class="rationale-intro">Generated by the LISP-equivalent english-rationale generator.</div>
+      <div class="rationale-body">${paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}</div>
+    `
+    : `<div class="rationale-intro">No rationale was produced for this decision.</div>`;
+
+  const trace = data.trace || data.output || '';
+  const ratMeta = paragraphs.length
+    ? `${paragraphs.length} paragraph${paragraphs.length === 1 ? '' : 's'}`
+    : 'empty';
 
   outBody.innerHTML = `
     <div class="vote-hero">
@@ -341,31 +373,55 @@ function showResult(cls, dec, rawOutput, errMsg) {
       <div class="vote-chips">${chips}</div>
     </div>
 
-    <div class="explanation">${buildExplanation(dec, cls)}</div>
+    <div class="summary">${buildSummary(data)}</div>
 
-    ${hasRaw ? `
-      <div class="divider"></div>
-      <button class="trace-toggle" id="${tgid}" onclick="toggleTrace('${tid}','${tgid}')">
-        <span id="arr-${tid}">▶</span> raw output
-      </button>
-      <div class="trace-block" id="${tid}">${esc(rawOutput)}</div>
+    <div class="disclose" id="disc-rat">
+      <div class="disclose-head" onclick="toggleDisc('disc-rat')">
+        <div class="left"><span class="arr">&#9656;</span><span>English rationale</span></div>
+        <span class="meta">${ratMeta}</span>
+      </div>
+      <div class="disclose-body">${rationaleHTML}</div>
+    </div>
+
+    ${trace ? `
+      <div class="disclose" id="disc-tr">
+        <div class="disclose-head" onclick="toggleDisc('disc-tr')">
+          <div class="left"><span class="arr">&#9656;</span><span>Verbose trace (LISP-equivalent)</span></div>
+          <span class="meta">${trace.split('\n').length} lines</span>
+        </div>
+        <div class="disclose-body"><div class="trace-block">${esc(trace)}</div></div>
+      </div>
     ` : ''}
   `;
 
   outPanel.classList.add('visible');
+
+  // Auto-open the rationale on first render so users see it without clicking.
+  setTimeout(() => {
+    const head = document.querySelector('#disc-rat .disclose-head');
+    const body = document.querySelector('#disc-rat .disclose-body');
+    if (head && body && !head.classList.contains('open')) {
+      head.classList.add('open');
+      body.classList.add('open');
+    }
+  }, 60);
+
   outPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 
-function toggleTrace(traceId, toggleId) {
-  const block = document.getElementById(traceId);
-  const open  = block.classList.toggle('open');
-  document.getElementById('arr-' + traceId).textContent = open ? '▼' : '▶';
+function toggleDisc(id) {
+  const root = document.getElementById(id);
+  if (!root) return;
+  const head = root.querySelector('.disclose-head');
+  const body = root.querySelector('.disclose-body');
+  const open = head.classList.toggle('open');
+  body.classList.toggle('open', open);
 }
 
 function clearAll() {
   document.getElementById('member').value = '';
   document.getElementById('bill').value = '';
-  ['quiet','diagnose'].forEach(key => {
+  ['quiet'].forEach(key => {
     document.getElementById('opt-' + key).checked = false;
     document.getElementById('lbl-' + key).classList.remove('active');
     document.getElementById('chk-' + key).textContent = '';
@@ -375,7 +431,7 @@ function clearAll() {
 }
 
 function esc(s) {
-  return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 }
 </script>
 </body>

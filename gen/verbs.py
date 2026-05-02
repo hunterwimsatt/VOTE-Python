@@ -16,6 +16,15 @@ def conjugate_verb(person_number_tense, verb):
     tense = str(person_number_tense[2]).lower() if len(person_number_tense) > 2 else "present"
     verb = str(verb or "").lower()
 
+    if not person:
+        person = "3"
+    if not number or number in {"UNSPEC", "ANY"}:
+        number = "SING"
+    elif number in {"PLURAL", "P"}:
+        number = "PLUR"
+    elif number in {"SINGULAR", "S"}:
+        number = "SING"
+
     irr = irregular_verb_alists(verb)
     if irr:
         if tense == "past":
@@ -26,6 +35,12 @@ def conjugate_verb(person_number_tense, verb):
             return irr.get("past_participle", verb)
         if tense == "gerund":
             return irr.get("gerund", verb + "ing")
+        if person == "1" and number == "SING" and "first_sing" in irr:
+            return irr["first_sing"]
+        if person == "2" and "second" in irr:
+            return irr["second"]
+        if number == "PLUR" and "plur" in irr:
+            return irr["plur"]
         if person == "3" and number == "SING":
             return irr.get("third", verb + "s")
         return verb
@@ -68,6 +83,19 @@ def gen_verb(subject, verb, passive=False, tense="present", gerund=False):
     if isinstance(subject, dict):
         person = str(subject.get("person", "3")).upper()
         number = str(subject.get("number", "SING")).upper()
+
+    if not person:
+        person = "3"
+    # Lisp parity: gen-get-feature returns 'unspec when no number is set;
+    # English noun phrases default to singular. Treat unset/empty/unspec
+    # as SING so 3rd-person singular agreement applies (e.g., "Country
+    # supports" rather than "Country support").
+    if not number or number in {"UNSPEC", "ANY"}:
+        number = "SING"
+    elif number in {"PLURAL", "P"}:
+        number = "PLUR"
+    elif number in {"SINGULAR", "S"}:
+        number = "SING"
 
     if passive:
         participle = conjugate_verb((person, number, "past_participle"), verb)
