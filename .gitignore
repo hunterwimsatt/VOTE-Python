@@ -1,0 +1,46 @@
+# --- Python bytecode / build artifacts -----------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Distribution / packaging --------------------------------------------
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# --- Virtual environments -------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# --- Editor / IDE ---------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- Test / coverage / cache ---------------------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# --- VOTE-specific scratch / generated files -----------------------------
+parity_report.csv
+output*.txt
+explanations_*.txt
+*_trace.txt
+
+# Diagnostic scratch scripts (single-letter underscore prefix is
+# convention for transient debug helpers).
+_*.py
